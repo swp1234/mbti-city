@@ -339,5 +339,9 @@
     "burnoutTest": "职业倦怠测试",
     "stressResponse": "压力反应",
     "anxietyType": "焦虑类型"
+  },
+  "head": {
+    "title": "MBTI城市测试 | DopaBrain",
+    "description": "你的MBTI对应哪座城市？免费在线测试，8道旅行场景题找到你的世界城市！立即尝试！"
   }
 }

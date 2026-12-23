@@ -339,5 +339,9 @@
     "copied": "복사됨!",
     "text": "나의 MBTI 도시는 {city} ({mbti})!",
     "cta": "당신도 확인해보세요!"
+  },
+  "head": {
+    "title": "MBTI 도시 테스트 | DopaBrain",
+    "description": "당신의 MBTI에 맞는 도시는? 무료 온라인 테스트로 8개 여행 시나리오를 통해 나만의 세계 도시를 찾아보세요!"
   }
 }

@@ -339,5 +339,9 @@
     "copied": "Copied!",
     "text": "My MBTI city is {city} ({mbti})!",
     "cta": "Find yours!"
+  },
+  "head": {
+    "title": "MBTI City Match - 8 Travel Scenarios | DopaBrain",
+    "description": "Answer eight travel-scenario questions and get one fictional MBTI-inspired city match. Private choices, transparent four-axis scoring."
   }
 }

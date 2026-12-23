@@ -339,5 +339,9 @@
     "burnoutTest": "バーンアウトテスト",
     "stressResponse": "ストレス反応",
     "anxietyType": "不安タイプ"
+  },
+  "head": {
+    "title": "MBTI都市診断 | DopaBrain",
+    "description": "あなたのMBTIに合う都市は？8つの旅行シナリオで理想の都市を見つけよう！無料オンラインテスト！"
   }
 }

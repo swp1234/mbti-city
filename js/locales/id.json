@@ -339,5 +339,9 @@
     "burnoutTest": "Tes Burnout",
     "stressResponse": "Respons Stres",
     "anxietyType": "Tipe Kecemasan"
+  },
+  "head": {
+    "title": "Tes Kota MBTI | DopaBrain",
+    "description": "Kota mana yang cocok dengan MBTI Anda? Tes gratis dengan 8 skenario perjalanan. Coba sekarang!"
   }
 }

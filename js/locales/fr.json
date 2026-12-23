@@ -339,5 +339,9 @@
     "burnoutTest": "Test de Burnout",
     "stressResponse": "Réponse au Stress",
     "anxietyType": "Type d'Anxiété"
+  },
+  "head": {
+    "title": "Test Ville MBTI | DopaBrain",
+    "description": "Quelle ville correspond à votre MBTI ? Test gratuit avec 8 scénarios de voyage. Essayez maintenant !"
   }
 }

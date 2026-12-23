@@ -339,5 +339,9 @@
     "burnoutTest": "Tükenmişlik Testi",
     "stressResponse": "Stres Tepkisi",
     "anxietyType": "Kaygı Tipi"
+  },
+  "head": {
+    "title": "MBTI Şehir Testi | DopaBrain",
+    "description": "Hangi şehir MBTI tipinizle eşleşiyor? 8 seyahat senaryolu ücretsiz test. Hemen deneyin!"
   }
 }
