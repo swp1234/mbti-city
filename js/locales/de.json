@@ -343,5 +343,10 @@
   "head": {
     "title": "MBTI-Stadt-Test | DopaBrain",
     "description": "Welche Stadt passt zu deinem MBTI? Kostenloser Online-Test mit 8 Reiseszenarien. Jetzt ausprobieren!"
+  },
+  "help": {
+    "title": "Wie acht Antworten zu einer von 16 Städten führen",
+    "p1": "Zu jedem Buchstabenpaar gibt es zwei Fragen: wie du erkundest und Abende verbringst (E/I), was dir auffällt (S/N), wie du entscheidest (T/F) und wie du planst (J/P). Die vier Buchstaben führen zu einer von 16 Städten.",
+    "p2": "Nimm das Ergebnis als Gesprächsstoff fürs Reisen, nicht als Umzugstipp. Vergleiche mit deiner Reisebegleitung: Plant ihr unterschiedlich, klärt früh, was gebucht wird und was offen bleibt."
   }
 }

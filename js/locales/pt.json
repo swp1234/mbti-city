@@ -343,5 +343,10 @@
   "head": {
     "title": "Teste de Cidade MBTI | DopaBrain",
     "description": "Qual cidade combina com seu MBTI? Teste grátis com 8 cenários de viagem. Descubra sua cidade!"
+  },
+  "help": {
+    "title": "Como oito respostas levam a uma de 16 cidades",
+    "p1": "Há duas perguntas para cada par de letras: como você explora e passa a noite (E/I), o que chama sua atenção (S/N), como decide (T/F) e como planeja (J/P). As quatro letras apontam para uma de 16 cidades.",
+    "p2": "Use o resultado como conversa de viagem, não como conselho de mudança. Compare com quem viaja com você: se vocês diferem no planejamento, combinem cedo o que reservar e o que deixar livre."
   }
 }

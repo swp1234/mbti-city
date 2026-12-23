@@ -343,5 +343,10 @@
   "head": {
     "title": "MBTI Şehir Testi | DopaBrain",
     "description": "Hangi şehir MBTI tipinizle eşleşiyor? 8 seyahat senaryolu ücretsiz test. Hemen deneyin!"
+  },
+  "help": {
+    "title": "Sekiz yanıt 16 şehirden birine nasıl ulaşır",
+    "p1": "Her harf çifti için iki soru vardır: şehri nasıl keşfedip akşamı nasıl geçirdiğiniz (E/I), neyin dikkatinizi çektiği (S/N), nasıl karar verdiğiniz (T/F) ve nasıl plan yaptığınız (J/P). Dört harf 16 şehirden birini gösterir.",
+    "p2": "Sonucu taşınma önerisi değil, seyahat sohbeti olarak görün. Yol arkadaşınızla yanıtları karşılaştırın: planlamada ayrışıyorsanız neyin ayrılacağını, neyin açık kalacağını baştan konuşun."
   }
 }

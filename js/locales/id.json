@@ -343,5 +343,10 @@
   "head": {
     "title": "Tes Kota MBTI | DopaBrain",
     "description": "Kota mana yang cocok dengan MBTI Anda? Tes gratis dengan 8 skenario perjalanan. Coba sekarang!"
+  },
+  "help": {
+    "title": "Bagaimana delapan jawaban menuju satu dari 16 kota",
+    "p1": "Ada dua pertanyaan untuk tiap pasangan huruf: cara menjelajah dan menghabiskan malam (E/I), hal yang menarik perhatian (S/N), cara memutuskan (T/F), dan cara merencanakan (J/P). Empat huruf itu mengarah ke satu dari 16 kota.",
+    "p2": "Anggap hasilnya bahan obrolan perjalanan, bukan saran pindah. Bandingkan jawaban dengan teman seperjalanan: jika cara merencanakan berbeda, sepakati lebih awal apa yang dipesan dan apa yang dibiarkan bebas."
   }
 }

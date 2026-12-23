@@ -343,5 +343,10 @@
   "head": {
     "title": "MBTI City Match - 8 Travel Scenarios | DopaBrain",
     "description": "Answer eight travel-scenario questions and get one fictional MBTI-inspired city match. Private choices, transparent four-axis scoring."
+  },
+  "help": {
+    "title": "How eight answers become one of 16 cities",
+    "p1": "Two questions cover each pair of letters: how you explore and spend evenings (E or I), what catches your eye (S or N), how you decide (T or F) and how you plan (J or P). The four letters point to one of 16 cities.",
+    "p2": "Use the match as a travel conversation, not a relocation plan. Compare your answers with the person you travel with: a difference on the planning questions is a good reason to agree early on what to book and what to leave open."
   }
 }

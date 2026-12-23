@@ -343,5 +343,10 @@
   "head": {
     "title": "Test de Ciudad MBTI | DopaBrain",
     "description": "¿Qué ciudad coincide con tu MBTI? Test gratis con 8 escenarios de viaje. ¡Descubre tu ciudad perfecta!"
+  },
+  "help": {
+    "title": "Cómo ocho respuestas llevan a una de 16 ciudades",
+    "p1": "Hay dos preguntas por cada par de letras: cómo exploras y pasas la noche (E/I), qué te llama la atención (S/N), cómo decides (T/F) y cómo planificas (J/P). Las cuatro letras apuntan a una de 16 ciudades.",
+    "p2": "Tómalo como tema de conversación viajera, no como consejo para mudarte. Compara respuestas con quien viajas: si diferís al planificar, conviene acordar pronto qué reservar y qué dejar abierto."
   }
 }

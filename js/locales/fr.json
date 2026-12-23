@@ -343,5 +343,10 @@
   "head": {
     "title": "Test Ville MBTI | DopaBrain",
     "description": "Quelle ville correspond à votre MBTI ? Test gratuit avec 8 scénarios de voyage. Essayez maintenant !"
+  },
+  "help": {
+    "title": "Comment huit réponses mènent à l’une des 16 villes",
+    "p1": "Deux questions portent sur chaque paire de lettres : votre façon d’explorer et de passer la soirée (E/I), ce qui attire votre regard (S/N), votre façon de décider (T/F) et de planifier (J/P). Les quatre lettres désignent l’une des 16 villes.",
+    "p2": "Voyez-y un sujet de conversation de voyage, pas un conseil de déménagement. Comparez avec la personne qui vous accompagne : si vous planifiez différemment, décidez tôt de ce qu’il faut réserver et de ce qui reste libre."
   }
 }
