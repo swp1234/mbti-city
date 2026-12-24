@@ -393,7 +393,7 @@
   "note": {
     "title": "Playful match, not a diagnosis",
     "text": "This independent activity is not an official MBTI assessment and cannot determine where you should live. It maps only the eight choices you make here.",
-    "rule": "Rule: each pair of letters has two questions, and the answer you choose gives one letter 1 or 2 points. The higher total wins; ties go to E, S, T or J.",
+    "rule": "Rule: each pair of letters has two questions, and the answer you choose gives one letter 1 or 2 points. The higher total wins; in a tie, your answer to the later question decides.",
     "resultTitle": "Keep the result in context",
     "resultText": "This city is a creative label for your answers, not psychological, relocation or travel advice."
   },
@@ -891,7 +891,7 @@
     "why": "Why you got this city",
     "score": "Points for each letter",
     "almost": "The city you nearly got",
-    "tie": "Two letters had the same points. Ties go to E, S, T or J. Decided the other way, this would be your city.",
+    "tie": "Two letters had the same points. In a tie the later answer decides. Decided the other way, this would be your city.",
     "close": "One letter was settled by a single point. Had it gone the other way, this would be your city.",
     "there": "There, your morning would start here",
     "odd": "The answer that went another way",
@@ -899,7 +899,7 @@
     "packTitle": "One thing before you go",
     "same": "Both answers agree",
     "near": "Split, decided by 1 point",
-    "even": "A tie, so the first letter counts",
+    "even": "A tie, so the later answer decides",
     "noTitle": "There is no day plan yet",
     "noText": "You came in with four letters, so there are no answers to read. Answer the eight questions to get a morning, midday and evening, plus the city you nearly got.",
     "noBtn": "Answer the eight questions"

@@ -61,7 +61,7 @@
       }
     },
     "q3": {
-      "text": "Ein Einheimischer empfiehlt zwei Restaurants. Wie entscheidest du?",
+      "text": "Jemand aus der Stadt empfiehlt dir zwei Restaurants. Wie entscheidest du?",
       "options": {
         "0": {
           "icon": "⭐",
@@ -73,11 +73,11 @@
         },
         "2": {
           "icon": "💕",
-          "text": "Das mit dem besseren Ambiente und Stimmung"
+          "text": "Das mit dem schöneren Ambiente"
         },
         "3": {
           "icon": "🤗",
-          "text": "Ihr persönlicher Favorit, den sie wirklich lieben"
+          "text": "Das, wo die Person selbst am liebsten isst"
         }
       }
     },
@@ -98,7 +98,7 @@
         },
         "3": {
           "icon": "🌊",
-          "text": "Kein Plan ist der beste Plan — wohin der Wind weht"
+          "text": "Kein Plan ist der beste Plan: dahin, wohin der Wind weht"
         }
       }
     },
@@ -111,7 +111,7 @@
         },
         "1": {
           "icon": "🍽️",
-          "text": "Abendessen mit lokalen Freunden"
+          "text": "Abendessen mit Freunden, die hier leben"
         },
         "2": {
           "icon": "🌙",
@@ -124,7 +124,7 @@
       }
     },
     "q6": {
-      "text": "Beim Spaziergang — was fällt dir zuerst auf?",
+      "text": "Was fällt dir beim Spaziergang zuerst auf?",
       "options": {
         "0": {
           "icon": "🏗️",
@@ -145,7 +145,7 @@
       }
     },
     "q7": {
-      "text": "Du siehst einen kämpfenden Straßenkünstler. Was tust du?",
+      "text": "Du siehst Straßenkunst, bei der kaum jemand stehen bleibt. Was tust du?",
       "options": {
         "0": {
           "icon": "🧐",
@@ -161,7 +161,7 @@
         },
         "3": {
           "icon": "👏",
-          "text": "Anhalten und ihre Bemühungen aufrichtig würdigen"
+          "text": "Stehen bleiben und die Mühe ehrlich würdigen"
         }
       }
     },
@@ -174,7 +174,7 @@
         },
         "1": {
           "icon": "📞",
-          "text": "Die Airline wegen Entschädigungsrichtlinien kontaktieren"
+          "text": "Die Airline nach einer Entschädigung fragen"
         },
         "2": {
           "icon": "🏙️",
@@ -393,7 +393,7 @@
   "note": {
     "title": "Spielerische Zuordnung, keine Diagnose",
     "text": "Diese unabhängige Aktivität ist kein offizieller MBTI-Test und bestimmt nicht, wo du leben solltest. Sie ordnet nur deine acht Antworten einer Stadtgeschichte zu.",
-    "rule": "Regel: Zu jedem Buchstabenpaar gibt es zwei Fragen, und deine Antwort gibt einem Buchstaben 1 oder 2 Punkte. Die höhere Summe gewinnt; bei Gleichstand zählt E, S, T oder J.",
+    "rule": "Regel: Zu jedem Buchstabenpaar gibt es zwei Fragen, und deine Antwort gibt einem Buchstaben 1 oder 2 Punkte. Die höhere Summe gewinnt; bei Gleichstand entscheidet deine Antwort auf die spätere Frage.",
     "resultTitle": "Ergebnis richtig einordnen",
     "resultText": "Die Stadt ist ein kreatives Etikett für deine Antworten, keine psychologische, Umzugs- oder Reiseberatung."
   },
@@ -891,7 +891,7 @@
     "why": "Warum diese Stadt",
     "score": "Punkte je Buchstabe",
     "almost": "Die Stadt, die es fast geworden wäre",
-    "tie": "Zwei Buchstaben hatten gleich viele Punkte. Bei Gleichstand zählt E, S, T oder J. Andersherum entschieden, wäre es diese Stadt.",
+    "tie": "Zwei Buchstaben hatten gleich viele Punkte. Bei Gleichstand entscheidet die spätere Antwort. Andersherum wäre es diese Stadt geworden.",
     "close": "Ein Buchstabe wurde mit nur einem Punkt entschieden. Andersherum wäre es diese Stadt geworden.",
     "there": "Dort würde dein Morgen hier beginnen",
     "odd": "Die Antwort, die aus der Reihe fiel",
@@ -899,7 +899,7 @@
     "packTitle": "Eine Sache vor der Abreise",
     "same": "Beide Antworten sind sich einig",
     "near": "Geteilt, 1 Punkt Unterschied",
-    "even": "Gleichstand, der erste Buchstabe zählt",
+    "even": "Gleichstand, die spätere Antwort entscheidet",
     "noTitle": "Noch gibt es keinen Tagesplan",
     "noText": "Du hast nur vier Buchstaben gewählt, deshalb gibt es keine Antworten zum Auswerten. Beantworte die acht Fragen, dann bekommst du Morgen, Mittag und Abend und die Stadt, die es fast geworden wäre.",
     "noBtn": "Acht Fragen beantworten"

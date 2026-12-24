@@ -19,28 +19,28 @@
   },
   "questions": {
     "q1": {
-      "text": "Yeni bir şehre vardınız. Nasıl keşfedersiniz?",
+      "text": "Yeni bir şehre vardın. Nasıl keşfedersin?",
       "options": {
         "0": {
           "icon": "🗣️",
-          "text": "Yerel halkla sohbet edip favori mekanlarını sorun"
+          "text": "Yerel halkla sohbet eder, sevdikleri yerleri sorarım"
         },
         "1": {
           "icon": "👫",
-          "text": "Seyahat arkadaşlarıyla sokaklara çıkın, enerji dolu"
+          "text": "Yol arkadaşlarımla enerji dolu sokaklara çıkarım"
         },
         "2": {
           "icon": "🎧",
-          "text": "Kulaklığı takın ve tek başınıza dolaşın"
+          "text": "Kulaklığımı takar, tek başıma sessizce dolaşırım"
         },
         "3": {
           "icon": "📖",
-          "text": "Bir kafede oturup şehrin atmosferini yavaşça hissedin"
+          "text": "Bir kafede oturur, şehrin havasını yavaş yavaş hissederim"
         }
       }
     },
     "q2": {
-      "text": "Ne tür bir mahalle ilginizi çeker?",
+      "text": "Ne tür bir mahalle ilgini çeker?",
       "options": {
         "0": {
           "icon": "🏛️",
@@ -48,11 +48,11 @@
         },
         "1": {
           "icon": "🍜",
-          "text": "Yerel yemek mekanları ve yaşanmış sokaklar"
+          "text": "Yerel lokantalar ve gündelik hayatın aktığı sokaklar"
         },
         "2": {
           "icon": "🎨",
-          "text": "Galeriler ve bağımsız kitapçılarla sanat bölgeleri"
+          "text": "Galerileri ve bağımsız kitapçıları olan sanat semtleri"
         },
         "3": {
           "icon": "🚀",
@@ -61,74 +61,74 @@
       }
     },
     "q3": {
-      "text": "Bir yerel iki restoran öneriyor. Nasıl seçersiniz?",
+      "text": "Şehirde yaşayan biri iki restoran öneriyor. Hangisine gidersin?",
       "options": {
         "0": {
           "icon": "⭐",
-          "text": "Daha yüksek puanlı ve doğrulanmış yorumları olan"
+          "text": "Puanı daha yüksek, yorumları doğrulanmış olana"
         },
         "1": {
           "icon": "📊",
-          "text": "Paraya en iyi değer ve verimli hizmet"
+          "text": "Fiyatına değen, hızlı yemek yenen yere"
         },
         "2": {
           "icon": "💕",
-          "text": "Daha iyi ambiyans ve atmosfere sahip olan"
+          "text": "Havası ve ortamı daha güzel olana"
         },
         "3": {
           "icon": "🤗",
-          "text": "Kişisel favorileri, gerçekten sevdikleri yer"
+          "text": "O kişinin gerçekten sevdiği, hep gittiği yere"
         }
       }
     },
     "q4": {
-      "text": "Seyahat planlama tarzınız nedir?",
+      "text": "Seyahat planlama tarzın nasıl?",
       "options": {
         "0": {
           "icon": "📋",
-          "text": "Zaman dilimli tam program, her şey haritalanmış"
+          "text": "Saat saat hazırlanmış eksiksiz bir programım olur"
         },
         "1": {
           "icon": "📍",
-          "text": "Önemli noktalar işaretli, geri kalanı esnek"
+          "text": "Önemli yerler belli, gerisi esnek"
         },
         "2": {
           "icon": "🎲",
-          "text": "Kabaca yön belirle, anında karar ver"
+          "text": "Kabaca yönü belirler, o anda karar veririm"
         },
         "3": {
           "icon": "🌊",
-          "text": "Plan yapmamak en iyi plan — rüzgar nereye götürürse"
+          "text": "Plan yapmamak en iyi plan — rüzgâr nereye götürürse"
         }
       }
     },
     "q5": {
-      "text": "Yeni bir şehirde mükemmel akşamınız?",
+      "text": "Yeni bir şehirde mükemmel akşamın nasıl olur?",
       "options": {
         "0": {
           "icon": "🎉",
-          "text": "Yerel bir bara gidip yeni insanlarla tanışın"
+          "text": "Yerel bir barda yeni insanlarla tanışmak"
         },
         "1": {
           "icon": "🍽️",
-          "text": "Yerel arkadaşlarla akşam yemeği"
+          "text": "Oralı arkadaşlarla akşam yemeği"
         },
         "2": {
           "icon": "🌙",
-          "text": "Bir çatıdan gece manzarasını tek başına izleyin"
+          "text": "Bir çatıdan gece manzarasını tek başıma izlemek"
         },
         "3": {
           "icon": "📝",
-          "text": "Otelde sessizce günlük yazın"
+          "text": "Otelde sessizce günlük yazmak"
         }
       }
     },
     "q6": {
-      "text": "Sokakta yürürken ilk dikkatinizi ne çeker?",
+      "text": "Sokakta yürürken ilk dikkatini ne çeker?",
       "options": {
         "0": {
           "icon": "🏗️",
-          "text": "Mimari stil ve bina yapıları"
+          "text": "Binaların mimari tarzı ve yapısı"
         },
         "1": {
           "icon": "🛍️",
@@ -136,7 +136,7 @@
         },
         "2": {
           "icon": "🌈",
-          "text": "Gizli duvar resimleri ve sokak sanatı"
+          "text": "Duvar resimleri ve sokak sanatı gibi gizli güzellikler"
         },
         "3": {
           "icon": "✨",
@@ -145,44 +145,44 @@
       }
     },
     "q7": {
-      "text": "Zorlunan bir sokak sanatçısı görüyorsunuz. Ne yaparsınız?",
+      "text": "Zorlanan bir sokak sanatçısı görüyorsun. Ne yaparsın?",
       "options": {
         "0": {
           "icon": "🧐",
-          "text": "Performans kalitesini değerlendirin, sonra bahşiş kararı verin"
+          "text": "Performansın kalitesine bakar, bahşişe sonra karar veririm"
         },
         "1": {
           "icon": "💡",
-          "text": "Daha iyi bir konum veya yaklaşım önerin"
+          "text": "Daha iyi bir yer veya yöntem önermek isterim"
         },
         "2": {
           "icon": "💰",
-          "text": "Cesaretlendirici bir gülümsemeyle bahşiş bırakın"
+          "text": "Cesaret veren bir gülümsemeyle bahşiş bırakırım"
         },
         "3": {
           "icon": "👏",
-          "text": "Durun ve çabalarını gerçekten takdir edin"
+          "text": "Durur, gösteriyi içtenlikle izlerim"
         }
       }
     },
     "q8": {
-      "text": "Uçuşunuz 6 saat ertelendi. Ne yaparsınız?",
+      "text": "Uçuşun 6 saat ertelendi. Ne yaparsın?",
       "options": {
         "0": {
           "icon": "📅",
-          "text": "Hemen alternatif uçuş arayın ve yeniden rezervasyon yapın"
+          "text": "Hemen başka uçuş arar, programı yeniden düzenlerim"
         },
         "1": {
           "icon": "📞",
-          "text": "Tazminat politikaları hakkında havayolu ile iletişime geçin"
+          "text": "Havayolunu arar, tazminat kurallarını sorarım"
         },
         "2": {
           "icon": "🏙️",
-          "text": "Havalimanından çıkın ve yakın şehri keşfedin"
+          "text": "Havalimanından çıkar, yakındaki şehri keşfederim"
         },
         "3": {
           "icon": "🎵",
-          "text": "Müzikle lounge'da rahatlayın ve boş zamanın tadını çıkarın"
+          "text": "Lounge'da müzik dinler, boş zamanın tadını çıkarırım"
         }
       }
     }
@@ -319,7 +319,7 @@
     "passionate": "Tutkulu"
   },
   "share": {
-    "title": "Sonuçlarınızı Paylaşın",
+    "title": "Sonucunu Paylaş",
     "copyLink": "Bağlantıyı Kopyala",
     "copied": "Kopyalandı!",
     "text": "MBTI şehrim {city} ({mbti})!",
@@ -339,7 +339,7 @@
     },
     "animal_personality": {
       "name": "Hayvan Kişilik Testi",
-      "line": "İç hayvanınızı bulun"
+      "line": "İçindeki hayvanı bul"
     },
     "kpop_position": {
       "name": "K-POP Pozisyon Testi",
@@ -352,8 +352,8 @@
   },
   "help": {
     "title": "Sekiz yanıt 16 şehirden birine nasıl ulaşır",
-    "p1": "Her harf çifti için iki soru vardır: şehri nasıl keşfedip akşamı nasıl geçirdiğiniz (E/I), neyin dikkatinizi çektiği (S/N), nasıl karar verdiğiniz (T/F) ve nasıl plan yaptığınız (J/P). Dört harf 16 şehirden birini gösterir.",
-    "p2": "Sonucu taşınma önerisi değil, seyahat sohbeti olarak görün. Yol arkadaşınızla yanıtları karşılaştırın: planlamada ayrışıyorsanız neyin ayrılacağını, neyin açık kalacağını baştan konuşun."
+    "p1": "Her harf çifti için iki soru vardır: şehri nasıl keşfedip akşamı nasıl geçirdiğin (E/I), neyin dikkatini çektiği (S/N), nasıl karar verdiğin (T/F) ve nasıl plan yaptığın (J/P). Dört harf 16 şehirden birini gösterir.",
+    "p2": "Sonucu taşınma önerisi değil, seyahat sohbeti olarak gör. Yol arkadaşınla cevapları karşılaştır: planlamada ayrışıyorsanız neyin ayırtılacağını, neyin açık kalacağını baştan konuşun."
   },
   "v2": {
     "know": "Dört harfimi zaten biliyorum",
@@ -391,11 +391,11 @@
     "letters": "Dört harfin"
   },
   "note": {
-    "title": "Eğlencelik eşleşme, tanı değil",
-    "text": "Bu bağımsız etkinlik resmi bir MBTI değerlendirmesi değildir ve nerede yaşayacağınıza karar veremez. Yalnızca sekiz seçiminizi bir şehir hikâyesine dönüştürür.",
-    "rule": "Kural: her harf çifti için iki soru var ve seçtiğin cevap bir harfe 1 ya da 2 puan veriyor. Toplamı yüksek olan kazanıyor; eşitlikte E, S, T ya da J kullanılıyor.",
-    "resultTitle": "Sonucu bağlamında tutun",
-    "resultText": "Şehir, yanıtlarınız için yaratıcı bir etikettir; psikolojik, taşınma veya seyahat tavsiyesi değildir."
+    "title": "Eğlencelik bir eşleşme, tanı değil",
+    "text": "Bu bağımsız etkinlik resmî bir MBTI değerlendirmesi değildir ve nerede yaşayacağına karar veremez. Yalnızca sekiz seçimini bir şehir hikâyesine dönüştürür.",
+    "rule": "Kural: her harf çifti için iki soru var ve seçtiğin cevap bir harfe 1 ya da 2 puan veriyor. Toplamı yüksek olan kazanıyor; eşitlikte ikinci soruya verdiğin cevap belirliyor.",
+    "resultTitle": "Sonucun sınırları",
+    "resultText": "Şehir, cevapların için yaratıcı bir etikettir; psikolojik tavsiye, taşınma ya da seyahat tavsiyesi değildir."
   },
   "places": {
     "tokyo": {
@@ -891,7 +891,7 @@
     "why": "Neden bu şehir çıktı",
     "score": "Her harfin puanı",
     "almost": "Az kalsın çıkacak şehir",
-    "tie": "İki harfin puanı eşitti. Eşitlikte E, S, T ya da J kullanılıyor. Tersi seçilseydi bu şehir çıkardı.",
+    "tie": "İki harfin puanı eşitti. Eşitlikte ikinci cevap belirliyor. Tersi olsaydı bu şehir çıkardı.",
     "close": "Bir harf tek puanla belirlendi. Tersi olsaydı bu şehir çıkardı.",
     "there": "Orada sabahın buradan başlardı",
     "odd": "Farklı yöne giden cevap",
@@ -899,7 +899,7 @@
     "packTitle": "Yola çıkmadan bir şey",
     "same": "İki cevap da aynı yönde",
     "near": "Cevaplar ayrıldı, 1 puan fark var",
-    "even": "Eşitlik, ilk harf geçerli",
+    "even": "Eşitlik, ikinci cevap belirledi",
     "noTitle": "Henüz bir gün planı yok",
     "noText": "Dört harfi seçerek geldin, bu yüzden okunacak cevap yok. Sekiz soruyu cevaplarsan sabahı, öğleni, akşamı ve az kalsın çıkacak şehri görürsün.",
     "noBtn": "Sekiz soruyu cevapla"

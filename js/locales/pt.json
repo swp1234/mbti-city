@@ -393,7 +393,7 @@
   "note": {
     "title": "Uma combinação lúdica, não um diagnóstico",
     "text": "Esta atividade independente não é uma avaliação MBTI oficial e não decide onde você deve morar. Ela transforma apenas suas oito escolhas em uma história de cidade.",
-    "rule": "Regra: cada par de letras tem duas perguntas, e sua resposta dá 1 ou 2 pontos a uma letra. Vence a soma maior; no empate vale E, S, T ou J.",
+    "rule": "Regra: cada par de letras tem duas perguntas, e sua resposta dá 1 ou 2 pontos a uma letra. Vence a soma maior; no empate, decide sua resposta à segunda pergunta.",
     "resultTitle": "Mantenha o resultado em contexto",
     "resultText": "A cidade é um rótulo criativo para suas respostas, não orientação psicológica, de mudança ou viagem."
   },
@@ -891,7 +891,7 @@
     "why": "Por que saiu esta cidade",
     "score": "Pontos de cada letra",
     "almost": "A cidade que quase saiu",
-    "tie": "Duas letras empataram. No empate vale E, S, T ou J. Se fosse o contrário, esta seria a sua cidade.",
+    "tie": "Duas letras empataram. No empate, decide a segunda resposta. Se fosse o contrário, esta seria a sua cidade.",
     "close": "Uma letra foi decidida por um único ponto. Se fosse o contrário, esta seria a sua cidade.",
     "there": "Lá, sua manhã começaria aqui",
     "odd": "A resposta que foi para outro lado",
@@ -899,7 +899,7 @@
     "packTitle": "Uma coisa antes de ir",
     "same": "As duas respostas concordam",
     "near": "Divididas, 1 ponto de diferença",
-    "even": "Empate, vale a primeira letra",
+    "even": "Empate, decide a segunda resposta",
     "noTitle": "Ainda não há um plano para o dia",
     "noText": "Você entrou escolhendo quatro letras, então não há respostas para ler. Responda às oito perguntas para ver uma manhã, um meio-dia, uma noite e a cidade que quase saiu.",
     "noBtn": "Responder às oito perguntas"

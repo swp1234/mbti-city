@@ -13,13 +13,13 @@
   "app": {
     "title": "Tes Kota MBTI",
     "startDesc": "Jawab 8 pertanyaan perjalanan untuk mendapat kotamu dan rencana sehari di sana dari jawabanmu.",
-    "startBtn": "Temukan Kota Saya",
+    "startBtn": "Temukan Kotaku",
     "questionLabel": "Pertanyaan",
     "retryBtn": "Coba Lagi"
   },
   "questions": {
     "q1": {
-      "text": "Anda baru tiba di kota baru. Bagaimana cara Anda menjelajah?",
+      "text": "Kamu baru tiba di kota baru. Bagaimana caramu menjelajah?",
       "options": {
         "0": {
           "icon": "🗣️",
@@ -27,11 +27,11 @@
         },
         "1": {
           "icon": "👫",
-          "text": "Jalan-jalan dengan teman perjalanan, penuh semangat"
+          "text": "Menyusuri jalanan dengan teman seperjalanan, penuh semangat"
         },
         "2": {
           "icon": "🎧",
-          "text": "Pakai headphone dan jalan-jalan sendiri"
+          "text": "Pakai earphone dan jalan-jalan sendiri dengan tenang"
         },
         "3": {
           "icon": "📖",
@@ -40,7 +40,7 @@
       }
     },
     "q2": {
-      "text": "Lingkungan seperti apa yang menarik bagi Anda?",
+      "text": "Kawasan seperti apa yang menarik bagimu?",
       "options": {
         "0": {
           "icon": "🏛️",
@@ -48,7 +48,7 @@
         },
         "1": {
           "icon": "🍜",
-          "text": "Warung makan lokal dan gang-gang yang hidup"
+          "text": "Warung makan lokal dan gang-gang yang penuh kehidupan"
         },
         "2": {
           "icon": "🎨",
@@ -61,49 +61,49 @@
       }
     },
     "q3": {
-      "text": "Penduduk lokal merekomendasikan dua restoran. Bagaimana Anda memilih?",
+      "text": "Penduduk lokal merekomendasikan dua restoran. Yang mana kamu pilih?",
       "options": {
         "0": {
           "icon": "⭐",
-          "text": "Yang memiliki rating lebih tinggi dan ulasan terverifikasi"
+          "text": "Yang ratingnya lebih tinggi dan ulasannya terverifikasi"
         },
         "1": {
           "icon": "📊",
-          "text": "Nilai terbaik untuk uang dan layanan efisien"
+          "text": "Yang sepadan dengan harganya dan pelayanannya cepat"
         },
         "2": {
           "icon": "💕",
-          "text": "Yang memiliki suasana dan mood lebih baik"
+          "text": "Yang suasananya lebih enak"
         },
         "3": {
           "icon": "🤗",
-          "text": "Favorit pribadi mereka, yang benar-benar mereka suka"
+          "text": "Tempat langganan yang benar-benar mereka suka"
         }
       }
     },
     "q4": {
-      "text": "Bagaimana gaya perencanaan perjalanan Anda?",
+      "text": "Bagaimana gayamu merencanakan perjalanan?",
       "options": {
         "0": {
           "icon": "📋",
-          "text": "Itinerary lengkap dengan slot waktu, semua dipetakan"
+          "text": "Jadwal lengkap sampai jam-jamnya, semua sudah diatur"
         },
         "1": {
           "icon": "📍",
-          "text": "Tempat utama ditandai, sisanya fleksibel"
+          "text": "Tempat utama ditentukan, sisanya fleksibel"
         },
         "2": {
           "icon": "🎲",
-          "text": "Arah kasar, putuskan saat berjalan"
+          "text": "Tentukan arah kasarnya, sisanya diputuskan di jalan"
         },
         "3": {
           "icon": "🌊",
-          "text": "Tanpa rencana adalah rencana terbaik"
+          "text": "Tanpa rencana adalah rencana terbaik, ikuti saja langkah kaki"
         }
       }
     },
     "q5": {
-      "text": "Malam sempurna Anda di kota baru?",
+      "text": "Seperti apa malam yang sempurna di kota baru?",
       "options": {
         "0": {
           "icon": "🎉",
@@ -124,7 +124,7 @@
       }
     },
     "q6": {
-      "text": "Berjalan di jalan, apa yang pertama menarik perhatian Anda?",
+      "text": "Saat berjalan di kota, apa yang pertama menarik perhatianmu?",
       "options": {
         "0": {
           "icon": "🏗️",
@@ -136,53 +136,53 @@
         },
         "2": {
           "icon": "🌈",
-          "text": "Mural tersembunyi dan seni jalanan"
+          "text": "Keindahan tersembunyi seperti mural dan seni jalanan"
         },
         "3": {
           "icon": "✨",
-          "text": "Energi dan atmosfer kota secara keseluruhan"
+          "text": "Suasana dan energi kota secara keseluruhan"
         }
       }
     },
     "q7": {
-      "text": "Anda melihat pengamen jalanan yang kesulitan. Apa yang Anda lakukan?",
+      "text": "Kamu melihat penampil jalanan yang kesulitan. Apa yang kamu lakukan?",
       "options": {
         "0": {
           "icon": "🧐",
-          "text": "Nilai kualitas pertunjukannya, lalu putuskan tip"
+          "text": "Menilai kualitas pertunjukannya, lalu memutuskan soal tip"
         },
         "1": {
           "icon": "💡",
-          "text": "Pikirkan untuk menyarankan lokasi atau pendekatan yang lebih baik"
+          "text": "Ingin menyarankan tempat atau cara yang lebih baik"
         },
         "2": {
           "icon": "💰",
-          "text": "Berikan tip dengan senyum menyemangati"
+          "text": "Memberi tip dengan senyum penyemangat"
         },
         "3": {
           "icon": "👏",
-          "text": "Berhenti dan benar-benar menghargai usaha mereka"
+          "text": "Berhenti sejenak dan sungguh-sungguh menikmati penampilannya"
         }
       }
     },
     "q8": {
-      "text": "Penerbangan Anda ditunda 6 jam. Apa yang Anda lakukan?",
+      "text": "Penerbanganmu ditunda 6 jam. Apa yang kamu lakukan?",
       "options": {
         "0": {
           "icon": "📅",
-          "text": "Segera cari penerbangan alternatif dan pesan ulang"
+          "text": "Segera mencari penerbangan lain dan menyusun ulang jadwal"
         },
         "1": {
           "icon": "📞",
-          "text": "Hubungi maskapai tentang kebijakan kompensasi"
+          "text": "Menghubungi maskapai dan menanyakan aturan kompensasi"
         },
         "2": {
           "icon": "🏙️",
-          "text": "Tinggalkan bandara dan jelajahi kota terdekat"
+          "text": "Keluar dari bandara dan menjelajahi kota terdekat"
         },
         "3": {
           "icon": "🎵",
-          "text": "Santai di lounge dengan musik dan nikmati waktu luang"
+          "text": "Santai di lounge sambil mendengar musik dan menikmati waktu luang"
         }
       }
     }
@@ -319,10 +319,10 @@
     "passionate": "Penuh Semangat"
   },
   "share": {
-    "title": "Bagikan Hasil Anda",
+    "title": "Bagikan Hasilmu",
     "copyLink": "Salin Tautan",
     "copied": "Disalin!",
-    "text": "Kota MBTI saya adalah {city} ({mbti})!",
+    "text": "Kota MBTI-ku adalah {city} ({mbti})!",
     "cta": "Temukan milikmu!"
   },
   "result": {
@@ -339,7 +339,7 @@
     },
     "animal_personality": {
       "name": "Tes Kepribadian Hewan",
-      "line": "Temukan hewan batin Anda"
+      "line": "Temukan hewan di dalam dirimu"
     },
     "kpop_position": {
       "name": "Tes Posisi K-POP",
@@ -393,7 +393,7 @@
   "note": {
     "title": "Pencocokan untuk hiburan, bukan diagnosis",
     "text": "Aktivitas independen ini bukan tes MBTI resmi dan tidak menentukan tempat tinggalmu. Aktivitas ini hanya mengubah delapan pilihanmu menjadi cerita kota.",
-    "rule": "Aturan: setiap pasangan huruf punya dua pertanyaan, dan jawabanmu memberi 1 atau 2 poin pada satu huruf. Jumlah tertinggi menang; jika seri, dipakai E, S, T, atau J.",
+    "rule": "Aturan: setiap pasangan huruf punya dua pertanyaan, dan jawabanmu memberi 1 atau 2 poin pada satu huruf. Jumlah tertinggi menang; jika seri, jawabanmu di pertanyaan kedua yang menentukan.",
     "resultTitle": "Pahami batas hasil",
     "resultText": "Kota ini hanya label kreatif untuk jawabanmu, bukan saran psikologis, pindah tempat, atau perjalanan."
   },
@@ -891,7 +891,7 @@
     "why": "Mengapa kota ini yang keluar",
     "score": "Poin tiap huruf",
     "almost": "Kota yang hampir kamu dapat",
-    "tie": "Dua huruf mendapat poin yang sama. Jika seri, dipakai E, S, T, atau J. Kalau sebaliknya, inilah kotamu.",
+    "tie": "Dua huruf mendapat poin yang sama. Jika seri, jawaban kedua yang menentukan. Kalau sebaliknya, inilah kotamu.",
     "close": "Satu huruf ditentukan oleh selisih satu poin. Kalau sebaliknya, inilah kotamu.",
     "there": "Di sana, pagimu akan dimulai dari sini",
     "odd": "Jawaban yang berbeda arah",
@@ -899,7 +899,7 @@
     "packTitle": "Satu hal sebelum berangkat",
     "same": "Kedua jawaban sejalan",
     "near": "Terbelah, selisih 1 poin",
-    "even": "Seri, huruf pertama yang dipakai",
+    "even": "Seri, jawaban kedua yang menentukan",
     "noTitle": "Belum ada rencana harian",
     "noText": "Kamu masuk dengan memilih empat huruf, jadi tidak ada jawaban yang bisa dibaca. Jawab delapan pertanyaan untuk melihat pagi, siang, malam, dan kota yang hampir kamu dapat.",
     "noBtn": "Jawab delapan pertanyaan"

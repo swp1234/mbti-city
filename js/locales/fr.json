@@ -13,7 +13,7 @@
   "app": {
     "title": "Test MBTI des villes",
     "startDesc": "Répondez à 8 questions de voyage pour obtenir votre ville et une journée sur place, tirée de vos réponses.",
-    "startBtn": "Découvre ta ville",
+    "startBtn": "Découvrir ma ville",
     "questionLabel": "Question",
     "retryBtn": "Réessayer"
   },
@@ -27,11 +27,11 @@
         },
         "1": {
           "icon": "👫",
-          "text": "Parcourir les rues avec des amis de voyage, plein d'énergie"
+          "text": "Parcourir les rues avec des amis de voyage, à fond d'énergie"
         },
         "2": {
           "icon": "🎧",
-          "text": "Mettre des écouteurs et se promener seul"
+          "text": "Mettre des écouteurs et se promener en solo"
         },
         "3": {
           "icon": "📖",
@@ -61,11 +61,11 @@
       }
     },
     "q3": {
-      "text": "Un local recommande deux restaurants. Comment choisissez-vous ?",
+      "text": "Quelqu’un du coin vous recommande deux restaurants. Comment choisissez-vous ?",
       "options": {
         "0": {
           "icon": "⭐",
-          "text": "Celui avec les meilleures notes et avis vérifiés"
+          "text": "Celui qui a les meilleures notes et des avis vérifiés"
         },
         "1": {
           "icon": "📊",
@@ -73,11 +73,11 @@
         },
         "2": {
           "icon": "💕",
-          "text": "Celui avec la meilleure ambiance et atmosphère"
+          "text": "Celui qui a la meilleure ambiance"
         },
         "3": {
           "icon": "🤗",
-          "text": "Leur favori personnel, celui qu'ils aiment vraiment"
+          "text": "Son adresse préférée, le vrai coup de cœur"
         }
       }
     },
@@ -90,7 +90,7 @@
         },
         "1": {
           "icon": "📍",
-          "text": "Points clés marqués, le reste reste flexible"
+          "text": "Points clés marqués, tout le reste est flexible"
         },
         "2": {
           "icon": "🎲",
@@ -98,7 +98,7 @@
         },
         "3": {
           "icon": "🌊",
-          "text": "Pas de plan est le meilleur plan — aller où le vent mène"
+          "text": "Le meilleur plan, c’est de ne pas en avoir : aller où le vent mène"
         }
       }
     },
@@ -111,11 +111,11 @@
         },
         "1": {
           "icon": "🍽️",
-          "text": "Dîner avec des amis locaux"
+          "text": "Dîner avec des amis qui vivent ici"
         },
         "2": {
           "icon": "🌙",
-          "text": "Contempler seul le panorama nocturne depuis un toit"
+          "text": "Contempler en solo le panorama nocturne depuis un toit"
         },
         "3": {
           "icon": "📝",
@@ -124,7 +124,7 @@
       }
     },
     "q6": {
-      "text": "En marchant dans la rue, qu'attire d'abord votre attention ?",
+      "text": "En marchant dans la rue, qu'est-ce qui attire d'abord votre regard ?",
       "options": {
         "0": {
           "icon": "🏗️",
@@ -145,7 +145,7 @@
       }
     },
     "q7": {
-      "text": "Vous voyez un artiste de rue en difficulté. Que faites-vous ?",
+      "text": "Vous voyez un spectacle de rue devant lequel presque personne ne s’arrête. Que faites-vous ?",
       "options": {
         "0": {
           "icon": "🧐",
@@ -161,7 +161,7 @@
         },
         "3": {
           "icon": "👏",
-          "text": "S'arrêter et vraiment apprécier leurs efforts"
+          "text": "S'arrêter et saluer sincèrement l'effort"
         }
       }
     },
@@ -174,7 +174,7 @@
         },
         "1": {
           "icon": "📞",
-          "text": "Contacter la compagnie aérienne pour la politique d'indemnisation"
+          "text": "Contacter la compagnie aérienne pour demander une indemnisation"
         },
         "2": {
           "icon": "🏙️",
@@ -191,7 +191,7 @@
     "INTJ": {
       "name": "Tokyo",
       "tagline": "Stratégique, efficace et futuriste",
-      "description": "On s’y promène seul sans gêne et les trains sont à l’heure. Vieux temples et tours neuves tiennent dans une journée. Elle revient à INTJ, qui prépare en silence et cherche du nouveau."
+      "description": "On s’y promène en solo sans gêne et les trains sont à l’heure. Vieux temples et tours neuves tiennent dans une journée. Elle revient à INTJ, qui prépare en silence et cherche du nouveau."
     },
     "ENFP": {
       "name": "Barcelona",
@@ -206,7 +206,7 @@
     "INFP": {
       "name": "Paris",
       "tagline": "Romantique, artistique et rêveur",
-      "description": "Quais, librairies et petits musées : on peut y rester seul longtemps. Elle revient à INFP, qui marche lentement et suit une impression."
+      "description": "Quais, librairies et petits musées : on peut y rester longtemps en solo. Elle revient à INFP, qui marche lentement et suit une impression."
     },
     "ENTP": {
       "name": "New York",
@@ -246,7 +246,7 @@
     "INTP": {
       "name": "Reykjavik",
       "tagline": "Intellectuel, unique et solitaire",
-      "description": "À quelques pas du petit centre, on voit la mer et les montagnes. Elle revient à INTP, qui réfléchit seul et suit sa curiosité."
+      "description": "À quelques pas du petit centre, on voit la mer et les montagnes. Elle revient à INTP, qui réfléchit au calme et suit sa curiosité."
     },
     "ESFP": {
       "name": "Rio de Janeiro",
@@ -256,7 +256,7 @@
     "ISTP": {
       "name": "Oslo",
       "tagline": "Minimaliste, indépendant et fonctionnel",
-      "description": "La forêt et le fjord sont tout près du centre. On prend le nécessaire et on part seul : c’est pour ISTP."
+      "description": "La forêt et le fjord sont tout près du centre. On prend le nécessaire et on part en solo : c’est pour ISTP."
     },
     "ESFJ": {
       "name": "Séoul",
@@ -343,7 +343,7 @@
     },
     "kpop_position": {
       "name": "Test Position K-POP",
-      "line": "Quelle est votre position d'idol ?"
+      "line": "Quelle est votre position d'idole ?"
     }
   },
   "head": {
@@ -393,7 +393,7 @@
   "note": {
     "title": "Une association ludique, pas un diagnostic",
     "text": "Cette activité indépendante n’est pas un test MBTI officiel et ne peut pas décider où vivre. Elle transforme seulement vos huit choix en récit urbain.",
-    "rule": "Règle : chaque paire de lettres a deux questions, et votre réponse donne 1 ou 2 points à une lettre. Le total le plus élevé gagne ; en cas d’égalité, on retient E, S, T ou J.",
+    "rule": "Règle : chaque paire de lettres a deux questions, et votre réponse donne 1 ou 2 points à une lettre. Le total le plus élevé gagne ; en cas d’égalité, votre réponse à la seconde question décide.",
     "resultTitle": "Gardez le résultat en contexte",
     "resultText": "La ville est une étiquette créative pour vos réponses, pas un conseil psychologique, de déménagement ou de voyage."
   },
@@ -891,7 +891,7 @@
     "why": "Pourquoi cette ville",
     "score": "Les points de chaque lettre",
     "almost": "La ville que vous avez failli obtenir",
-    "tie": "Deux lettres avaient le même total. En cas d’égalité, on retient E, S, T ou J. Dans l’autre sens, ce serait cette ville.",
+    "tie": "Deux lettres avaient le même total. En cas d’égalité, la seconde réponse décide. Dans l’autre sens, ce serait cette ville.",
     "close": "Une lettre s’est jouée à un seul point. Dans l’autre sens, ce serait cette ville.",
     "there": "Là-bas, votre matinée commencerait ici",
     "odd": "La réponse à contre-courant",
@@ -899,7 +899,7 @@
     "packTitle": "Une chose avant de partir",
     "same": "Vos deux réponses concordent",
     "near": "Réponses partagées, 1 point d’écart",
-    "even": "Égalité, la première lettre compte",
+    "even": "Égalité, la seconde réponse décide",
     "noTitle": "Pas encore de journée à proposer",
     "noText": "Vous avez choisi quatre lettres, il n’y a donc aucune réponse à lire. Répondez aux huit questions pour obtenir un matin, un midi, un soir et la ville que vous avez failli obtenir.",
     "noBtn": "Répondre aux huit questions"

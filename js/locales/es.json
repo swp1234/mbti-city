@@ -393,7 +393,7 @@
   "note": {
     "title": "Una coincidencia lúdica, no un diagnóstico",
     "text": "Esta actividad independiente no es una evaluación MBTI oficial ni puede decidir dónde vivir. Solo convierte tus ocho elecciones en una historia urbana.",
-    "rule": "Regla: cada par de letras tiene dos preguntas, y tu respuesta da 1 o 2 puntos a una letra. Gana la suma mayor; en los empates se usa E, S, T o J.",
+    "rule": "Regla: cada par de letras tiene dos preguntas, y tu respuesta da 1 o 2 puntos a una letra. Gana la suma mayor; si hay empate, decide tu respuesta a la segunda pregunta.",
     "resultTitle": "Pon el resultado en contexto",
     "resultText": "La ciudad es una etiqueta creativa para tus respuestas, no un consejo psicológico, de mudanza o de viaje."
   },
@@ -891,7 +891,7 @@
     "why": "Por qué te salió esta ciudad",
     "score": "Puntos de cada letra",
     "almost": "La ciudad que casi te toca",
-    "tie": "Dos letras empataron. En los empates se usa E, S, T o J. Si se decidiera al revés, esta sería tu ciudad.",
+    "tie": "Dos letras empataron. Si hay empate, decide la segunda respuesta. Si se decidiera al revés, esta sería tu ciudad.",
     "close": "Una letra se decidió por un solo punto. Al revés, esta sería tu ciudad.",
     "there": "Allí, tu mañana empezaría aquí",
     "odd": "La respuesta que fue por otro lado",
@@ -899,7 +899,7 @@
     "packTitle": "Una cosa antes de salir",
     "same": "Tus dos respuestas coinciden",
     "near": "Divididas, 1 punto de diferencia",
-    "even": "Empate, cuenta la primera letra",
+    "even": "Empate, decide la segunda respuesta",
     "noTitle": "Todavía no hay un plan para el día",
     "noText": "Entraste eligiendo cuatro letras, así que no hay respuestas que leer. Contesta las ocho preguntas y verás una mañana, un mediodía, una noche y la ciudad que casi te toca.",
     "noBtn": "Contestar las ocho preguntas"

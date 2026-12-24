@@ -16,7 +16,8 @@
       const total = [0, 0];
       const questions = [i, i + 4];
       questions.forEach((q) => { total[side(answers[q])] += points(answers[q]); });
-      const won = total[0] >= total[1] ? 0 : 1;
+      // A tie means the two answers disagree: the later question decides, so no letter is favoured.
+      const won = total[0] === total[1] ? side(answers[i + 4]) : total[0] > total[1] ? 0 : 1;
       return { axis, questions, total, won, letter: axis[won], gap: Math.abs(total[0] - total[1]), split: total[0] > 0 && total[1] > 0 };
     });
     const type = axes.map((a) => a.letter).join('');
