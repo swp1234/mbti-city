@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Teste MBTI de Cidades Grátis - DopaBrain",
-    "description": "Qual cidade combina com seu MBTI? Teste grátis com 8 cenários de viagem. Descubra sua cidade!",
+    "description": "Responda a oito perguntas de viagem e receba uma de 16 cidades, com manhã, meio-dia e noite montados com suas respostas. Para se divertir, não é um teste MBTI oficial.",
     "timeEstimate": "~2 min • 8 perguntas"
   },
   "a11y": {
@@ -11,8 +11,8 @@
     "loading": "Carregando..."
   },
   "app": {
-    "title": "Teste MBTI de Cidades - Encontre sua cidade",
-    "startDesc": "Responda 8 perguntas de viagem e descubra sua cidade MBTI!",
+    "title": "Teste MBTI de cidades",
+    "startDesc": "Responda a 8 perguntas de viagem e receba sua cidade e um dia lá, montado com suas respostas.",
     "startBtn": "Descubra sua cidade",
     "questionLabel": "Pergunta",
     "retryBtn": "Tentar novamente"
@@ -191,82 +191,82 @@
     "INTJ": {
       "name": "Tóquio (Tokyo)",
       "tagline": "Estratégico, eficiente e futurista",
-      "description": "Como Tóquio, você parece calmo por fora mas esconde estratégias meticulosas por dentro. Com a precisão do Shinkansen e a inovação incessante de Akihabara, você navega situações complexas como o cruzamento de Shibuya com clareza absoluta. Tóquio é onde sua mente estratégica se sente em casa."
+      "description": "Andar por conta própria é normal aqui e os trens são pontuais. Templos antigos e torres novas cabem em um dia. Ficou com INTJ, que planeja em silêncio e busca novidades."
     },
     "ENFP": {
       "name": "Barcelona",
       "tagline": "Colorida, criativa e espontânea",
-      "description": "Como Barcelona, você é tão original quanto a arquitetura de Gaudí. Transbordando a energia de La Rambla e misturando vibes de praia com charme urbano, você carrega um caleidoscópio de paixões por onde vai. Cada momento é uma festa — Barcelona é sua cidade."
+      "description": "Praia, vielas e prédios de Gaudí ficam bem perto. É fácil conhecer gente e mudar de rumo pela intuição, por isso ficou com ENFP."
     },
     "ISTJ": {
       "name": "Londres (London)",
       "tagline": "Tradicional, confiável e estruturado",
-      "description": "Como Londres, você é o Big Ben do seu mundo — preciso, confiável e de pé através dos séculos. Honra a tradição enquanto constrói conquistas sólidas. Como um guarda real, mantém seu posto em silêncio — sempre presente, sempre pontual."
+      "description": "Os prédios antigos continuam em uso, e museus e mercados são fáceis de visitar em ordem. Ficou com ISTJ, que prefere o que já foi testado, um passo por vez."
     },
     "INFP": {
       "name": "Paris",
       "tagline": "Romântico, artístico e sonhador",
-      "description": "Como Paris, você carrega na alma as ondas suaves do Sena. Pinta seu próprio mundo como os artistas de Montmartre e deixa uma impressão silenciosa mas inesquecível como a Torre Eiffel ao entardecer. Sua cidade da alma cheira a livrarias antigas e inspiração sussurrada."
+      "description": "Beira do rio, livrarias e museus pequenos: há muitos lugares para ficar um bom tempo a sós. Ficou com INFP, que anda devagar e segue o que sente."
     },
     "ENTP": {
       "name": "Nova York (New York)",
       "tagline": "Inovador, acelerado e amante de debates",
-      "description": "Como Nova York, você é a cidade que nunca dorme. Com a velocidade de Wall Street e a criatividade da Broadway, transforma cada desafio em oportunidade. Brilha com ideias novas como o neon da Times Square — sempre luminoso, sempre à frente."
+      "description": "Idioma, comida e clima mudam de um bairro para o outro. Uma conversa pode mudar o plano, por isso ficou com ENTP."
     },
     "ISFJ": {
       "name": "Copenhague (Copenhagen)",
       "tagline": "Aconchegante, cuidadoso e comunitário",
-      "description": "Como Copenhague, você encarna o calor do Hygge. Ilumina seus arredores como as casas coloridas de Nyhavn e cuida de todos com a suavidade de uma cidade ciclística. Perto de você é como estar na cidade mais feliz do mundo — calma, quente e segura."
+      "description": "A cidade tem um bom tamanho para andar de bicicleta, e nos cafés dá para ficar bastante tempo. Ficou com ISFJ, que vai com calma e cuida de quem está perto."
     },
     "ENTJ": {
       "name": "Cingapura (Singapore)",
       "tagline": "Ambicioso, organizado e poderoso",
-      "description": "Como Cingapura, você é pequeno mas poderoso. Define metas altíssimas como Marina Bay Sands e executa com a eficiência impecável do aeroporto Changi. Como Gardens by the Bay, funde visão com praticidade — um líder nato."
+      "description": "O transporte público se conecta bem, e vários bairros cabem em um dia. Ficou com ENTJ, que define uma meta e segue com os outros."
     },
     "INFJ": {
       "name": "Quioto (Kyoto)",
       "tagline": "Espiritual, profundo e harmonioso",
-      "description": "Como Quioto, você guarda sabedoria profunda sob uma fachada serena. Sua luz interior brilha suavemente como o reflexo dourado do Kinkaku-ji, e sua percepção é tão profunda quanto o silêncio de um jardim zen. Como o vento nos bambuzais — silencioso mas toca corações."
+      "description": "Templos, jardins e a beira do rio deixam espaço para ficar em silêncio. Ficou com INFJ, que procura sentido com calma e pensa nos outros."
     },
     "ESTP": {
       "name": "Dubai",
       "tagline": "Ousado, cheio de ação e luxuoso",
-      "description": "Como Dubai, você transforma o impossível em realidade. Com a ambição destemida do Burj Khalifa e a audácia de construir uma cidade na areia, vive a vida em velocidade máxima. De paraquedismo a safari — você é ação pura: ousado, rápido e inesquecível."
+      "description": "Deserto, mar e prédios altos ficam perto, e sempre há algo para experimentar na hora. Ficou com ESTP, que aprende fazendo."
     },
     "ISFP": {
       "name": "Florença (Florence)",
       "tagline": "Artístico, sensorial e belo",
-      "description": "Como Florença, você carrega a beleza da Renascença na alma. Observa o mundo com a sensibilidade de uma obra-prima dos Uffizi e emociona com a quietude de um pôr do sol toscano. Como o David de Michelangelo, vê o mundo através da sua própria lente estética perfeita."
+      "description": "Quadros e oficinas ficam a poucos passos uns dos outros. Ficou com ISFP, que escolhe devagar, com os olhos e as mãos."
     },
     "ESTJ": {
       "name": "Berlim (Berlin)",
       "tagline": "Prático, direto e líder nato",
-      "description": "Como Berlim, você se ergue da história e constrói algo novo. Sua presença é tão inconfundível quanto o Portão de Brandemburgo e suas soluções tão práticas quanto a engenharia alemã. Derruba muros e supera obstáculos — um líder forte, como Berlim."
+      "description": "A cidade deixa sua história à vista na rua. Os bairros são distantes e ter uma ordem ajuda, por isso ficou com ESTJ."
     },
     "INTP": {
       "name": "Reiquiavique (Reykjavik)",
       "tagline": "Intelectual, único e solitário",
-      "description": "Como Reiquiavique, você é verdadeiramente único. Seu pensamento é tão imprevisível quanto a aurora boreal e suas ideias irrompem como gêiseres. Nas paisagens silenciosas de uma ilha vulcânica, encontra as respostas que outros perdem — um pensador na solidão."
+      "description": "A poucos passos do pequeno centro já se veem o mar e as montanhas. Ficou com INTP, que pensa a sós e vai atrás do que intriga."
     },
     "ESFP": {
       "name": "Rio de Janeiro",
       "tagline": "Festeiro, vibrante e alegre",
-      "description": "Como o Rio, você carrega a energia do Carnaval nas veias. Brilhante e quente como o sol de Copacabana, ilumina cada espaço com ritmo de samba. Como o Cristo Redentor no Corcovado, seus braços estão abertos a todos — porque pra você, a vida é a maior celebração."
+      "description": "Praias, morros e ruas com música ficam lado a lado. Ficou com ESFP, que segue as pessoas e o humor do dia."
     },
     "ISTP": {
       "name": "Oslo",
       "tagline": "Minimalista, independente e funcional",
-      "description": "Como Oslo, você elimina o desnecessário e foca no que importa. Busca eficiência pura como os fiordes prístinos da Noruega e encarna a funcionalidade perfeita do design escandinavo. Funciona perfeitamente sozinho, seguindo seu próprio caminho — autossuficiente e forte."
+      "description": "A floresta e o fiorde ficam perto do centro. É fácil levar só o necessário e sair por conta própria, por isso ficou com ISTP."
     },
     "ESFJ": {
       "name": "Seul (Seoul)",
       "tagline": "Social, caloroso e moderno",
-      "description": "Como Seul, você mistura tradição e tendência com estilo natural. Abraça a todos como as margens largas do Han e sempre percebe o que vem a seguir como a energia criativa de Hongdae. Com o calor de Bukchon e o brilho de Gangnam, faz cada encontro brilhar."
+      "description": "Mercados, palácios e vielas movimentadas até tarde se ligam pelo metrô. Ficou com ESFJ, que cuida das pessoas e gosta de andar em grupo."
     },
     "ENFJ": {
       "name": "Amsterdã (Amsterdam)",
       "tagline": "Inclusivo, progressista e apaixonado",
-      "description": "Como Amsterdã, você celebra a diversidade em todas as formas. Conecta tudo como os canais da cidade e torna o mundo mais bonito como um festival de tulipas. Com a empatia profunda da Casa de Anne Frank, guia outros a serem verdadeiros — caloroso, apaixonado e inspirador."
+      "description": "Seguindo os canais, um bairro leva ao outro. Ficou com ENFJ, que se aproxima das pessoas e faz planos para dividir."
     }
   },
   "traits": {
@@ -347,8 +347,8 @@
     }
   },
   "head": {
-    "title": "Teste de Cidade MBTI | DopaBrain",
-    "description": "Qual cidade combina com seu MBTI? Teste grátis com 8 cenários de viagem. Descubra sua cidade!"
+    "title": "Teste MBTI de cidades - Qual cidade combina com você? | DopaBrain",
+    "description": "Responda a oito perguntas de viagem e receba uma de 16 cidades, com manhã, meio-dia e noite montados com suas respostas. Para se divertir, não é um teste MBTI oficial."
   },
   "help": {
     "title": "Como oito respostas levam a uma de 16 cidades",
@@ -393,8 +393,515 @@
   "note": {
     "title": "Uma combinação lúdica, não um diagnóstico",
     "text": "Esta atividade independente não é uma avaliação MBTI oficial e não decide onde você deve morar. Ela transforma apenas suas oito escolhas em uma história de cidade.",
-    "rule": "Regra: duas perguntas pontuam cada eixo E/I, S/N, T/F e J/P. O lado maior forma o resultado; empates usam E, S, T e J.",
+    "rule": "Regra: cada par de letras tem duas perguntas, e sua resposta dá 1 ou 2 pontos a uma letra. Vence a soma maior; no empate vale E, S, T ou J.",
     "resultTitle": "Mantenha o resultado em contexto",
     "resultText": "A cidade é um rótulo criativo para suas respostas, não orientação psicológica, de mudança ou viagem."
+  },
+  "places": {
+    "tokyo": {
+      "0": {
+        "name": "Senso-ji e Nakamise",
+        "line": "Lojinhas acompanham o caminho até um templo antigo em Asakusa."
+      },
+      "1": {
+        "name": "Yanaka Ginza",
+        "line": "Uma rua de comércio de bairro, com petiscos entre casas baixas."
+      },
+      "2": {
+        "name": "Jimbocho",
+        "line": "O bairro dos livros, cheio de sebos."
+      },
+      "3": {
+        "name": "Odaiba",
+        "line": "Área aterrada do outro lado da ponte, aonde se chega na linha sem condutor Yurikamome."
+      },
+      "E": {
+        "name": "Golden Gai, em Shinjuku",
+        "line": "Vielas de bares minúsculos que lotam com poucas pessoas."
+      },
+      "I": {
+        "name": "Calçadão do rio Sumida",
+        "line": "Do outro lado da água aparecem as luzes da Skytree."
+      }
+    },
+    "barcelona": {
+      "0": {
+        "name": "Bairro Gótico e La Boqueria",
+        "line": "Vielas medievais que saem no mercado da Rambla."
+      },
+      "1": {
+        "name": "Gràcia",
+        "line": "Um bairro onde os vizinhos se sentam em pracinhas."
+      },
+      "2": {
+        "name": "MACBA, no Raval",
+        "line": "Um museu branco de arte contemporânea no antigo bairro do Raval."
+      },
+      "3": {
+        "name": "Arredores da Torre Glòries",
+        "line": "Uma torre arredondada que se ilumina em cores, perto do Museu do Design."
+      },
+      "E": {
+        "name": "El Born",
+        "line": "Bares de tapas em vielas estreitas."
+      },
+      "I": {
+        "name": "Orla da Barceloneta",
+        "line": "Dá para caminhar junto à praia ouvindo as ondas."
+      }
+    },
+    "london": {
+      "0": {
+        "name": "Borough Market e a catedral de Southwark",
+        "line": "Um antigo mercado de comida bem ao lado de uma catedral."
+      },
+      "1": {
+        "name": "Brick Lane",
+        "line": "Lojas de bagel e restaurantes de curry na mesma rua."
+      },
+      "2": {
+        "name": "Bloomsbury",
+        "line": "Livrarias e pracinhas em volta do Museu Britânico."
+      },
+      "3": {
+        "name": "City de Londres",
+        "line": "Prédios modernos como o Lloyd’s e o Gherkin entre vielas antigas."
+      },
+      "E": {
+        "name": "Soho",
+        "line": "Pubs e teatros ficam juntos, e as ruas enchem à noite."
+      },
+      "I": {
+        "name": "South Bank",
+        "line": "Dá para andar pelo Tâmisa vendo as luzes do outro lado."
+      }
+    },
+    "paris": {
+      "0": {
+        "name": "Le Marais e a Place des Vosges",
+        "line": "Casas de tijolo vermelho cercam a praça."
+      },
+      "1": {
+        "name": "Rue Mouffetard",
+        "line": "Uma antiga rua de mercado com lojas de comida e pequenos restaurantes."
+      },
+      "2": {
+        "name": "Saint-Germain-des-Prés",
+        "line": "Pequenas galerias e livrarias, perto dos livreiros do Sena."
+      },
+      "3": {
+        "name": "La Défense",
+        "line": "Arranha-céus em volta do enorme portal da Grande Arche."
+      },
+      "E": {
+        "name": "Oberkampf",
+        "line": "Uma rua de bares que reúne gente à noite."
+      },
+      "I": {
+        "name": "Margens do Sena",
+        "line": "Dá para caminhar vendo as luzes das pontes na água."
+      }
+    },
+    "newYork": {
+      "0": {
+        "name": "Grand Central Terminal",
+        "line": "Uma estação sob um teto de constelações, com um mercado de comida dentro."
+      },
+      "1": {
+        "name": "Chinatown de Manhattan",
+        "line": "Macarrão, bolinhos e verdureiros em ruas estreitas."
+      },
+      "2": {
+        "name": "Galerias de Chelsea",
+        "line": "Galerias em antigos armazéns, ao lado da passarela High Line."
+      },
+      "3": {
+        "name": "Hudson Yards",
+        "line": "Um bairro novo de arranha-céus erguido sobre os trilhos."
+      },
+      "E": {
+        "name": "East Village",
+        "line": "Muitos bares pequenos onde é fácil puxar conversa."
+      },
+      "I": {
+        "name": "Calçadão de Brooklyn Heights",
+        "line": "As luzes de Manhattan se espalham do outro lado do rio."
+      }
+    },
+    "copenhagen": {
+      "0": {
+        "name": "Rundetårn e Torvehallerne",
+        "line": "Uma torre redonda do século XVII e, a poucos passos, um mercado de comida."
+      },
+      "1": {
+        "name": "Jægersborggade",
+        "line": "Uma rua de lojinhas e lugares para comer em Nørrebro."
+      },
+      "2": {
+        "name": "Kødbyen",
+        "line": "O antigo bairro dos matadouros, hoje com galerias e restaurantes."
+      },
+      "3": {
+        "name": "Diamante Negro",
+        "line": "Um prédio inclinado de vidro preto no porto, parte da Biblioteca Real."
+      },
+      "E": {
+        "name": "Nyhavn",
+        "line": "As pessoas se sentam à beira do canal, diante das casas coloridas."
+      },
+      "I": {
+        "name": "Islands Brygge",
+        "line": "Dá para sentar na grama junto à água e olhar o porto."
+      }
+    },
+    "singapore": {
+      "0": {
+        "name": "Kampong Glam",
+        "line": "Lojas de tecidos ao lado da cúpula dourada da Mesquita do Sultão."
+      },
+      "1": {
+        "name": "Tiong Bahru",
+        "line": "Um mercado entre prédios antigos, com barracas de comida no andar de cima."
+      },
+      "2": {
+        "name": "Bras Basah",
+        "line": "Vários museus e um prédio cheio de livrarias."
+      },
+      "3": {
+        "name": "Gardens by the Bay",
+        "line": "É onde ficam as Supertrees, estruturas gigantes em forma de árvore."
+      },
+      "E": {
+        "name": "Clarke Quay",
+        "line": "Restaurantes e bares em antigos armazéns à beira do rio."
+      },
+      "I": {
+        "name": "Calçadão da Marina Bay",
+        "line": "Dá para contornar a água vendo as luzes das torres."
+      }
+    },
+    "kyoto": {
+      "0": {
+        "name": "Mercado Nishiki",
+        "line": "Uma rua estreita e coberta com lojas de conservas, peixe e tofu."
+      },
+      "1": {
+        "name": "Demachi Masugata",
+        "line": "Uma pequena galeria comercial onde o bairro faz compras."
+      },
+      "2": {
+        "name": "Ichijoji",
+        "line": "Um bairro tranquilo de estudantes, com a livraria Keibunsha."
+      },
+      "3": {
+        "name": "Estação de Quioto",
+        "line": "Longas escadas sob um teto alto de vidro e aço."
+      },
+      "E": {
+        "name": "Pontocho",
+        "line": "Uma viela de restaurantes ao lado do rio Kamo."
+      },
+      "I": {
+        "name": "Margens do rio Kamo",
+        "line": "Dá para sentar na beira e ouvir a água."
+      }
+    },
+    "dubai": {
+      "0": {
+        "name": "Mercados do ouro e das especiarias, em Deira",
+        "line": "Atravesse o canal em um barquinho chamado abra."
+      },
+      "1": {
+        "name": "Al Karama",
+        "line": "Um bairro residencial antigo com muitos restaurantes do sul da Ásia."
+      },
+      "2": {
+        "name": "Alserkal Avenue",
+        "line": "Galerias e ateliês em antigos armazéns."
+      },
+      "3": {
+        "name": "Museu do Futuro",
+        "line": "Um prédio em forma de anel coberto de caligrafia árabe."
+      },
+      "E": {
+        "name": "The Walk, em JBR",
+        "line": "Uma rua à beira-mar com restaurantes e muita gente passeando."
+      },
+      "I": {
+        "name": "Al Seef",
+        "line": "Dá para andar à beira do canal vendo os barcos."
+      }
+    },
+    "florence": {
+      "0": {
+        "name": "San Lorenzo e o Mercato Centrale",
+        "line": "Perto da igreja há um mercado do século XIX de ferro e vidro."
+      },
+      "1": {
+        "name": "Mercado de Sant’Ambrogio",
+        "line": "É onde os moradores fazem compras e almoçam."
+      },
+      "2": {
+        "name": "Oltrarno",
+        "line": "Oficinas de artesãos e pequenas galerias ao sul do Arno."
+      },
+      "3": {
+        "name": "Teatro del Maggio",
+        "line": "Um teatro de ópera moderno ao lado do parque das Cascine."
+      },
+      "E": {
+        "name": "Piazza Santo Spirito",
+        "line": "No fim do dia as pessoas se reúnem em frente à igreja e nos bares."
+      },
+      "I": {
+        "name": "San Miniato al Monte",
+        "line": "Da colina se veem os telhados e o Duomo."
+      }
+    },
+    "berlin": {
+      "0": {
+        "name": "Markthalle Neun",
+        "line": "Um antigo mercado coberto em Kreuzberg."
+      },
+      "1": {
+        "name": "Sonnenallee, em Neukölln",
+        "line": "Uma rua de restaurantes e confeitarias do Oriente Médio."
+      },
+      "2": {
+        "name": "Auguststraße",
+        "line": "Uma rua de Mitte com galerias e o centro de arte KW."
+      },
+      "3": {
+        "name": "Potsdamer Platz",
+        "line": "Arranha-céus erguidos no terreno vazio por onde passava o Muro."
+      },
+      "E": {
+        "name": "Simon-Dach-Straße",
+        "line": "Uma rua de bares em Friedrichshain."
+      },
+      "I": {
+        "name": "Canal Landwehr",
+        "line": "Dá para passear junto à água sob uma fileira de árvores."
+      }
+    },
+    "reykjavik": {
+      "0": {
+        "name": "Museu ao ar livre de Árbær",
+        "line": "Casas antigas trazidas para cá e dispostas como uma vila."
+      },
+      "1": {
+        "name": "Porto antigo e Grandi",
+        "line": "Pequenos restaurantes e lojas em antigos prédios de pesca."
+      },
+      "2": {
+        "name": "Hafnarhús",
+        "line": "Uma das sedes do Museu de Arte de Reiquiavique, em um armazém do porto reformado."
+      },
+      "3": {
+        "name": "Harpa",
+        "line": "Uma sala de concertos à beira-mar, coberta de vidro em forma de colmeia."
+      },
+      "E": {
+        "name": "Laugavegur",
+        "line": "A rua principal, com lojas e bares."
+      },
+      "I": {
+        "name": "Orla do Viajante do Sol",
+        "line": "Dá para olhar o mar ao lado de uma escultura de aço em forma de barco."
+      }
+    },
+    "rio": {
+      "0": {
+        "name": "Saara",
+        "line": "Lojinhas apertadas nas ruas de pedestres do centro antigo."
+      },
+      "1": {
+        "name": "Santa Teresa",
+        "line": "Um bairro no morro, com um bonde amarelo e pequenos restaurantes."
+      },
+      "2": {
+        "name": "Centro Cultural Banco do Brasil",
+        "line": "Exposições dentro de um antigo prédio do banco."
+      },
+      "3": {
+        "name": "Museu do Amanhã",
+        "line": "Um prédio branco e comprido que avança em direção ao porto."
+      },
+      "E": {
+        "name": "Lapa",
+        "line": "Casas de samba perto dos arcos brancos do antigo aqueduto."
+      },
+      "I": {
+        "name": "Lagoa Rodrigo de Freitas",
+        "line": "Um caminho em volta da lagoa, cercada de montanhas."
+      }
+    },
+    "oslo": {
+      "0": {
+        "name": "Fortaleza de Akershus",
+        "line": "Um castelo medieval de frente para o porto."
+      },
+      "1": {
+        "name": "Grünerløkka",
+        "line": "Cafés e lojinhas, com o mercado gastronômico Mathallen do outro lado do rio."
+      },
+      "2": {
+        "name": "Tjuvholmen",
+        "line": "À beira d’água há galerias e o museu de arte Astrup Fearnley."
+      },
+      "3": {
+        "name": "Ópera de Oslo",
+        "line": "Dá para subir a pé pelo telhado branco inclinado."
+      },
+      "E": {
+        "name": "Arredores de Youngstorget",
+        "line": "Bares reunidos bem no centro da cidade."
+      },
+      "I": {
+        "name": "Sørenga",
+        "line": "Dá para sentar à beira do fiorde e olhar para a cidade."
+      }
+    },
+    "seoul": {
+      "0": {
+        "name": "Mercado Gwangjang e Jongmyo",
+        "line": "Do mercado dá para ir a pé ao santuário real da dinastia Joseon."
+      },
+      "1": {
+        "name": "Mercado Mangwon",
+        "line": "Um mercado de bairro perto do rio Han, com pequenos restaurantes em volta."
+      },
+      "2": {
+        "name": "Seochon",
+        "line": "Pequenas galerias e livrarias a oeste do palácio Gyeongbokgung."
+      },
+      "3": {
+        "name": "Dongdaemun Design Plaza",
+        "line": "Dá para andar dentro e em volta de um prédio de curvas prateadas."
+      },
+      "E": {
+        "name": "Euljiro",
+        "line": "Bares em vielas de gráficas e lojas de ferramentas."
+      },
+      "I": {
+        "name": "Parque Banpo, no rio Han",
+        "line": "Dá para sentar à beira do rio e ver as luzes da ponte."
+      }
+    },
+    "amsterdam": {
+      "0": {
+        "name": "Nieuwmarkt e De Waag",
+        "line": "Um antigo portão da cidade no meio da praça do mercado."
+      },
+      "1": {
+        "name": "Mercado Albert Cuyp",
+        "line": "Uma longa feira de rua no bairro De Pijp."
+      },
+      "2": {
+        "name": "Spui",
+        "line": "Uma pracinha cercada de livrarias."
+      },
+      "3": {
+        "name": "Eye Filmmuseum",
+        "line": "Um prédio branco e anguloso, do outro lado do IJ, aonde se vai de balsa."
+      },
+      "E": {
+        "name": "Leidseplein",
+        "line": "Uma praça de teatros e bares."
+      },
+      "I": {
+        "name": "Brouwersgracht",
+        "line": "Um canal tranquilo com antigos armazéns."
+      }
+    }
+  },
+  "read": {
+    "core": {
+      "EEJ": "Um dia com gente de manhã até a noite, com o essencial decidido antes.",
+      "EEP": "Um dia com gente de manhã até a noite, escolhendo a próxima parada na hora.",
+      "EIJ": "De dia você sai com os outros e à noite descansa a sós. O essencial já está decidido.",
+      "EIP": "De dia você passeia sem pressa com os outros, e a noite é só sua.",
+      "IEJ": "De dia você visita com calma os lugares escolhidos e à noite divide a mesa.",
+      "IEP": "Você caminha a sós, sem nada marcado, e à noite vai para o meio das pessoas.",
+      "IIJ": "Um dia tranquilo do começo ao fim, com o essencial decidido antes.",
+      "IIP": "Você caminha a sós, sem nada marcado, e a noite também termina em calma."
+    },
+    "clear": {
+      "0": "Um resultado claro: nas quatro letras, suas duas respostas concordaram.",
+      "1": "Três letras ficaram claras. Em uma, suas duas respostas se dividiram.",
+      "2": "Duas letras ficaram claras. Nas outras duas, suas respostas se dividiram.",
+      "3": "Só uma letra ficou clara. Nas outras três, suas respostas se dividiram.",
+      "4": "Suas respostas se dividiram nas quatro letras. Uma única resposta diferente poderia ter levado a outra cidade."
+    },
+    "split": {
+      "EI0": "De dia você vai para o meio das pessoas, mas guarda a noite para si. Se surgir um convite, decida antes a que horas vai embora.",
+      "EI1": "Você passa o dia em calma e encontra pessoas à noite. Com um dia leve, você chega à mesa com mais energia.",
+      "SN0": "Para o bairro, você escolheu mercados antigos ou vielas do dia a dia, mas na rua notou primeiro os murais ou o clima. Você procura algo diferente em lugares familiares.",
+      "SN1": "Para o bairro, você escolheu arte ou espaços novos, mas na rua notou primeiro os prédios ou as lojas. Mesmo em um lugar novo, você olha bem o que está à sua frente.",
+      "TF0": "Você escolheu o restaurante pelas avaliações ou pelo preço, mas diante do artista em dificuldade parou ou incentivou sem fazer contas.",
+      "TF1": "Você escolheu o restaurante pelo clima ou pelo carinho de alguém, mas diante do artista avaliou a qualidade ou pensou em um jeito melhor.",
+      "JP0": "Você deixa o essencial decidido, mas se o voo atrasa aproveita o tempo em vez de refazer o plano.",
+      "JP1": "Você mantém os planos soltos, mas se o voo atrasa procura logo outro voo ou as regras."
+    },
+    "pack": {
+      "0J": "Deixe duas horas vazias na programação. Você escolheu agir logo diante de um atraso, e um espaço livre facilita.",
+      "0P": "Marque o que poderia sair da programação. Você também escolheu curtir o atraso, e assim não precisa correr.",
+      "1J": "Junte em uma nota os números das reservas e o contato da companhia aérea. Se algo mudar, basta essa nota.",
+      "1P": "Agrupe por região o que você não quer perder. Se sobrar tempo, você já sabe aonde ir.",
+      "2J": "Procure outro jeito de voltar para casa. Você sai só com uma direção, mas quer uma solução rápida se algo der errado.",
+      "2P": "Baixe o mapa da cidade no celular. Suas duas respostas decidem na hora, e sem sinal ele fará mais falta.",
+      "3J": "Salve só duas coisas: o endereço da primeira noite e o contato da companhia aérea. Você viaja sem plano, mas quer resolver logo os problemas.",
+      "3P": "Programe um alarme para a hora de sair para o aeroporto. O resto pode ficar em aberto."
+    },
+    "q1": {
+      "0": "Entre em uma loja, pergunte aonde a pessoa gosta de ir e faça disso sua próxima parada.",
+      "1": "Cada pessoa escolhe uma rua que quer ver, e vocês se revezam na frente.",
+      "2": "Caminhe de fones, por conta própria. Em uma rua de que gostar, tire um lado e escute a cidade.",
+      "3": "Antes de andar, sente-se à janela de um café. Ver as pessoas passando ajuda a escolher a direção."
+    },
+    "q3": {
+      "0": "Para o almoço, leia avaliações antes e fique com dois lugares. Se a fila do primeiro estiver longa, vá ao segundo.",
+      "1": "Para o almoço, escolha um lugar rápido no caminho da próxima parada e use o tempo que sobrar para andar.",
+      "2": "Para o almoço, guarde o mapa e entre onde gostar da luz ou da mesa na janela.",
+      "3": "Para o almoço, pergunte a alguém do hotel ou de uma loja aonde sempre volta para comer."
+    },
+    "q5": {
+      "0": "Quando se sentar, pergunte a quem está ao lado de que lugar da região gosta.",
+      "1": "Se conhecer alguém na cidade, deixe a pessoa escolher a comida e peçam algo para dividir.",
+      "2": "Tire uma foto só e fique em silêncio, a sós, enquanto as luzes se acendem.",
+      "3": "Ande pouco, volte cedo e anote três coisas que você viu hoje."
+    },
+    "q6": {
+      "0": "Depois, escolha um prédio e olhe com calma: a porta, as janelas e o telhado.",
+      "1": "Depois, olhe as vitrines e procure algo que você nunca viu perto de casa.",
+      "2": "Depois, saia da avenida, entre em uma viela e procure um mural.",
+      "3": "Depois, ande 20 minutos sem destino e anote o clima da rua em uma palavra."
+    },
+    "q7": {
+      "0": "Se encontrar um artista de rua, ouça uma música inteira antes de decidir a gorjeta.",
+      "1": "Se encontrar um artista de rua, talvez você pense primeiro em um ponto melhor. Guarde o conselho até alguém pedir.",
+      "2": "Deixe moedas em um bolso separado, prontas para um artista que você queira apoiar.",
+      "3": "Deixe dez minutos livres à tarde para ver uma apresentação de rua até o fim."
+    },
+    "day": "Um dia montado com suas respostas",
+    "morning": "Manhã",
+    "noon": "Meio-dia",
+    "evening": "Noite",
+    "mine": "Sua resposta",
+    "why": "Por que saiu esta cidade",
+    "score": "Pontos de cada letra",
+    "almost": "A cidade que quase saiu",
+    "tie": "Duas letras empataram. No empate vale E, S, T ou J. Se fosse o contrário, esta seria a sua cidade.",
+    "close": "Uma letra foi decidida por um único ponto. Se fosse o contrário, esta seria a sua cidade.",
+    "there": "Lá, sua manhã começaria aqui",
+    "odd": "A resposta que foi para outro lado",
+    "aligned": "Desta vez nenhuma resposta foi para outro lado. Em cada par, suas duas respostas apontaram a mesma letra, então também não há uma cidade que quase saiu.",
+    "packTitle": "Uma coisa antes de ir",
+    "same": "As duas respostas concordam",
+    "near": "Divididas, 1 ponto de diferença",
+    "even": "Empate, vale a primeira letra",
+    "noTitle": "Ainda não há um plano para o dia",
+    "noText": "Você entrou escolhendo quatro letras, então não há respostas para ler. Responda às oito perguntas para ver uma manhã, um meio-dia, uma noite e a cidade que quase saiu.",
+    "noBtn": "Responder às oito perguntas"
   }
 }

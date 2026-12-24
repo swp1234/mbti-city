@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Ücretsiz MBTI Şehir Testi - DopaBrain",
-    "description": "Hangi şehir MBTI tipinizle eşleşiyor? 8 seyahat senaryolu ücretsiz test. Hemen deneyin!",
+    "description": "Sekiz seyahat sorusunu cevapla, 16 şehirden birini ve cevaplarına göre sabahı, öğleni, akşamı planlanmış bir günü gör. Eğlence içindir, resmî MBTI testi değildir.",
     "timeEstimate": "~2 dk • 8 soru"
   },
   "a11y": {
@@ -11,8 +11,8 @@
     "loading": "Yükleniyor..."
   },
   "app": {
-    "title": "MBTI Şehir Testi - Şehrinizi Bulun",
-    "startDesc": "MBTI şehir eşleşmenizi keşfetmek için 8 seyahat senaryosu sorusunu cevaplayın!",
+    "title": "MBTI Şehir Testi",
+    "startDesc": "8 seyahat sorusunu cevapla, şehrini ve cevaplarına göre orada geçecek bir günü gör.",
     "startBtn": "Şehrimi Keşfet",
     "questionLabel": "Soru",
     "retryBtn": "Tekrar Dene"
@@ -191,82 +191,82 @@
     "INTJ": {
       "name": "Tokyo",
       "tagline": "Stratejik, verimli ve fütüristik",
-      "description": "Tokyo gibi, yüzeyde sakin görünürsünüz ama içinizde titiz stratejiler barındırırsınız. Shinkansen tarifesinin hassasiyeti ve Akihabara'nın durmak bilmeyen yeniliğiyle en karmaşık durumları bile sarsılmaz bir netlikle yönetirsiniz."
+      "description": "Burada tek başına gezmek sıradan bir şey, trenler de dakik. Eski tapınaklar ve yeni kuleler bir güne sığıyor. Sessizce plan yapıp yeni şeyler arayan INTJ için seçtik."
     },
     "ENFP": {
-      "name": "Barcelona",
+      "name": "Barselona",
       "tagline": "Renkli, yaratıcı ve spontan",
-      "description": "Barcelona gibi, Gaudi mimarisi kadar özgünsünüz. La Rambla enerjisiyle patlayan ve plaj havasını kentsel cazibeyle harmanlayan, gittiğiniz her yere bir tutku kaleydoskopu taşırsınız."
+      "description": "Deniz, dar sokaklar ve Gaudí’nin binaları birbirine yakın. İnsanlarla tanışmak ve içinden geldiği gibi yön değiştirmek kolay, bu yüzden ENFP için seçtik."
     },
     "ISTJ": {
-      "name": "London",
+      "name": "Londra",
       "tagline": "Geleneksel, güvenilir ve yapılandırılmış",
-      "description": "Londra gibi, dünyanızın Big Ben'isiniz — hassas, güvenilir ve çağlar boyunca dimdik ayakta. Geleneği onurlandırırken sağlam başarılar inşa edersiniz."
+      "description": "Eski binalar hâlâ kullanılıyor, müzeler ve pazarlar sırayla gezmeye uygun. Bilinen şeyleri tek tek görmeyi seven ISTJ için seçtik."
     },
     "INFP": {
       "name": "Paris",
       "tagline": "Romantik, sanatsal ve hayalperest",
-      "description": "Paris gibi, ruhunuzda Seine'in nazik dalgalanmalarını taşırsınız. Dünyanızı Montmartre sanatçıları gibi boyar ve sessiz ama unutulmaz bir izlenim bırakırsınız."
+      "description": "Nehir kıyıları, kitapçılar ve küçük müzeler tek başına uzun uzun kalmaya elverişli. Yavaş yürüyüp hislerini izleyen INFP için seçtik."
     },
     "ENTP": {
       "name": "New York",
       "tagline": "Yenilikçi, hızlı tempolu ve tartışma sever",
-      "description": "New York gibi, hiç uyumayan şehirsiniz. Wall Street hızı ve Broadway yaratıcılığıyla her zorluğu fırsata çevirirsiniz."
+      "description": "Dil, yemek ve hava bir semtten ötekine değişiyor. Bir sohbet planı kolayca değiştirebilir, bu yüzden ENTP için seçtik."
     },
     "ISFJ": {
-      "name": "Copenhagen",
+      "name": "Kopenhag",
       "tagline": "Sıcak, şefkatli ve topluluk odaklı",
-      "description": "Kopenhag gibi, Hygge sıcaklığını somutlaştırırsınız. Çevrenizi Nyhavn'ın renkli evleri gibi aydınlatır ve herkese bisiklet şehrinin nazikliğiyle bakarsınız."
+      "description": "Şehir bisiklet için uygun büyüklükte, kafelerde uzun süre oturulabiliyor. Sakin gezen ve yanındakileri gözeten ISFJ için seçtik."
     },
     "ENTJ": {
-      "name": "Singapore",
+      "name": "Singapur",
       "tagline": "Hırslı, organize ve güçlü",
-      "description": "Singapur gibi, küçük ama güçlüsünüz. Marina Bay Sands gibi gökyüzüne uzanan hedefler koyar ve Changi Havalimanı'nın kusursuz verimliliğiyle uygularsınız."
+      "description": "Toplu taşıma iyi bağlanıyor, bir güne birkaç semt sığıyor. Hedef koyup başkalarıyla birlikte hareket eden ENTJ için seçtik."
     },
     "INFJ": {
       "name": "Kyoto",
       "tagline": "Ruhani, derin ve uyumlu",
-      "description": "Kyoto gibi, sakin dış görünüşünüzün altında derin bilgelik taşırsınız. İç ışığınız Kinkaku-ji'nin altın yansıması gibi yumuşak parlar."
+      "description": "Tapınaklar, bahçeler ve nehir kıyısı konuşmadan durmaya yer bırakıyor. Sessizce anlam arayan ve başkalarını düşünen INFJ için seçtik."
     },
     "ESTP": {
       "name": "Dubai",
       "tagline": "Cesur, aksiyon dolu ve lüks",
-      "description": "Dubai gibi, imkansızı gerçeğe dönüştürürsünüz. Burj Khalifa'nın korkusuz hırsıyla hayatı tam gazda yaşarsınız."
+      "description": "Çöl, deniz ve yüksek binalar yakın; hemen denenecek bir şey hep var. Yaşayarak öğrenen ESTP için seçtik."
     },
     "ISFP": {
-      "name": "Florence",
+      "name": "Floransa",
       "tagline": "Sanatsal, duyusal ve güzel",
-      "description": "Floransa gibi, ruhunuzda Rönesans güzelliğini taşırsınız. Dünyayı Uffizi başyapıtının hassasiyetiyle gözlemlersiniz."
+      "description": "Tablolar ve atölyeler yürüme mesafesinde. Gözleri ve elleriyle yavaş yavaş seçen ISFP için seçtik."
     },
     "ESTJ": {
       "name": "Berlin",
       "tagline": "Pratik, doğrudan ve doğuştan lider",
-      "description": "Berlin gibi, tarihten yükselir ve yeni bir şey inşa edersiniz. Varlığınız Brandenburg Kapısı kadar belirgindir."
+      "description": "Bu şehir tarihini sokakta görünür bırakıyor. Semtler birbirinden uzak, sıra belirlemek işe yarıyor; bu yüzden ESTJ için seçtik."
     },
     "INTP": {
       "name": "Reykjavik",
       "tagline": "Entelektüel, benzersiz ve yalnız",
-      "description": "Reykjavik gibi, gerçekten eşsizsiniz. Düşünceniz Kuzey Işıkları kadar öngörülemez ve fikirleriniz gayzerler gibi patlar."
+      "description": "Küçük merkezden biraz yürüyünce deniz ve dağlar görünüyor. Tek başına düşünüp merakının peşinden giden INTP için seçtik."
     },
     "ESFP": {
       "name": "Rio de Janeiro",
       "tagline": "Parti sever, canlı ve neşeli",
-      "description": "Rio gibi, damarlarınızda Karnaval enerjisi taşırsınız. Copacabana güneşi kadar parlak ve sıcak, her odayı aydınlatırsınız."
+      "description": "Kumsallar, tepeler ve müzikli sokaklar yan yana. İnsanlarla ve günün havasıyla hareket eden ESFP için seçtik."
     },
     "ISTP": {
       "name": "Oslo",
       "tagline": "Minimalist, bağımsız ve işlevsel",
-      "description": "Oslo gibi, gereksizi atar ve önemli olana odaklanırsınız. Norveç'in bozulmamış fiyortları gibi saf verimlilik peşinde koşarsınız."
+      "description": "Orman ve fiyort merkeze yakın. Yalnızca gerekeni alıp tek başına çıkmak kolay, bu yüzden ISTP için seçtik."
     },
     "ESFJ": {
-      "name": "Seoul",
+      "name": "Seul",
       "tagline": "Sosyal, sıcak ve trendy",
-      "description": "Seul gibi, gelenek ve trendi zahmetsiz bir tarzla harmanlarsınız. Han Nehri'nin geniş kıyıları gibi herkesi kucaklarsınız."
+      "description": "Pazarlar, saraylar ve geç saate kadar canlı sokaklar metroyla bağlanıyor. İnsanları gözeten ve birlikte gezmeyi seven ESFJ için seçtik."
     },
     "ENFJ": {
       "name": "Amsterdam",
       "tagline": "Kapsayıcı, ilerici ve tutkulu",
-      "description": "Amsterdam gibi, çeşitliliği her biçimde kutlarsınız. Şehrin kanalları gibi her şeyi birbirine bağlar ve dünyayı daha güzel yaparsınız."
+      "description": "Kanalları izleyince bir semt ötekine götürüyor. İnsanlarla buluşup ortak plan yapan ENFJ için seçtik."
     }
   },
   "traits": {
@@ -347,8 +347,8 @@
     }
   },
   "head": {
-    "title": "MBTI Şehir Testi | DopaBrain",
-    "description": "Hangi şehir MBTI tipinizle eşleşiyor? 8 seyahat senaryolu ücretsiz test. Hemen deneyin!"
+    "title": "MBTI Şehir Testi - Hangi şehir sana uyuyor? | DopaBrain",
+    "description": "Sekiz seyahat sorusunu cevapla, 16 şehirden birini ve cevaplarına göre sabahı, öğleni, akşamı planlanmış bir günü gör. Eğlence içindir, resmî MBTI testi değildir."
   },
   "help": {
     "title": "Sekiz yanıt 16 şehirden birine nasıl ulaşır",
@@ -393,8 +393,515 @@
   "note": {
     "title": "Eğlencelik eşleşme, tanı değil",
     "text": "Bu bağımsız etkinlik resmi bir MBTI değerlendirmesi değildir ve nerede yaşayacağınıza karar veremez. Yalnızca sekiz seçiminizi bir şehir hikâyesine dönüştürür.",
-    "rule": "Kural: E/I, S/N, T/F ve J/P eksenlerinin her biri iki soruyla puanlanır. Yüksek taraf sonucu oluşturur; eşitlikte E, S, T ve J kullanılır.",
+    "rule": "Kural: her harf çifti için iki soru var ve seçtiğin cevap bir harfe 1 ya da 2 puan veriyor. Toplamı yüksek olan kazanıyor; eşitlikte E, S, T ya da J kullanılıyor.",
     "resultTitle": "Sonucu bağlamında tutun",
     "resultText": "Şehir, yanıtlarınız için yaratıcı bir etikettir; psikolojik, taşınma veya seyahat tavsiyesi değildir."
+  },
+  "places": {
+    "tokyo": {
+      "0": {
+        "name": "Senso-ji ve Nakamise",
+        "line": "Asakusa’daki eski tapınağa giden yol küçük dükkânlarla dolu."
+      },
+      "1": {
+        "name": "Yanaka Ginza",
+        "line": "Alçak evlerin arasında, atıştırmalık satan dükkânlarla dolu bir mahalle çarşısı."
+      },
+      "2": {
+        "name": "Jimbocho",
+        "line": "Sahafların toplandığı kitap semti."
+      },
+      "3": {
+        "name": "Odaiba",
+        "line": "Köprünün öbür yanındaki dolgu alan; sürücüsüz Yurikamome hattıyla gidiliyor."
+      },
+      "E": {
+        "name": "Shinjuku Golden Gai",
+        "line": "Birkaç kişiyle dolan minik barların sokakları."
+      },
+      "I": {
+        "name": "Sumida Nehri yolu",
+        "line": "Suyun karşısında Skytree’nin ışıkları görünüyor."
+      }
+    },
+    "barcelona": {
+      "0": {
+        "name": "Gotik Mahalle ve La Boqueria",
+        "line": "Orta Çağ’dan kalma sokaklar La Rambla’daki pazara çıkıyor."
+      },
+      "1": {
+        "name": "Gràcia",
+        "line": "Komşuların küçük meydanlarda oturduğu bir semt."
+      },
+      "2": {
+        "name": "El Raval’daki MACBA",
+        "line": "Eski Raval semtinde beyaz bir çağdaş sanat müzesi."
+      },
+      "3": {
+        "name": "Torre Glòries çevresi",
+        "line": "Renkli ışıklarla aydınlanan yuvarlak bir kule; tasarım müzesi de yakında."
+      },
+      "E": {
+        "name": "El Born",
+        "line": "Dar sokaklara sıkışmış tapas barları."
+      },
+      "I": {
+        "name": "Barceloneta sahili",
+        "line": "Dalga sesleriyle kumsal boyunca yürünüyor."
+      }
+    },
+    "london": {
+      "0": {
+        "name": "Borough Market ve Southwark Katedrali",
+        "line": "Eski bir yiyecek pazarı ve hemen yanında bir katedral."
+      },
+      "1": {
+        "name": "Brick Lane",
+        "line": "Simit benzeri bagel satan dükkânlar ve köri lokantaları aynı sokakta."
+      },
+      "2": {
+        "name": "Bloomsbury",
+        "line": "British Museum çevresinde kitapçılar ve küçük meydanlar var."
+      },
+      "3": {
+        "name": "City of London",
+        "line": "Lloyd’s ve Gherkin gibi modern binalar eski sokakların arasında yükseliyor."
+      },
+      "E": {
+        "name": "Soho",
+        "line": "Publar ve tiyatrolar iç içe; akşamları sokaklar doluyor."
+      },
+      "I": {
+        "name": "South Bank",
+        "line": "Thames boyunca yürürken karşı kıyının ışıkları görünüyor."
+      }
+    },
+    "paris": {
+      "0": {
+        "name": "Le Marais ve Place des Vosges",
+        "line": "Kırmızı tuğlalı evler meydanı çevreliyor."
+      },
+      "1": {
+        "name": "Rue Mouffetard",
+        "line": "Yiyecek dükkânları ve küçük lokantalarla dolu eski bir pazar sokağı."
+      },
+      "2": {
+        "name": "Saint-Germain-des-Prés",
+        "line": "Küçük galeriler ve kitapçılar; Seine kıyısındaki sahaflar da yakın."
+      },
+      "3": {
+        "name": "La Défense",
+        "line": "Dev bir kapıya benzeyen Grande Arche’ın çevresindeki gökdelenler."
+      },
+      "E": {
+        "name": "Oberkampf",
+        "line": "Akşamları insanların toplandığı bir bar sokağı."
+      },
+      "I": {
+        "name": "Seine kıyısı",
+        "line": "Yürürken köprü ışıklarının suya vurduğu görülüyor."
+      }
+    },
+    "newYork": {
+      "0": {
+        "name": "Grand Central Terminal",
+        "line": "Tavanında takımyıldızlar olan bir gar; içinde yiyecek pazarı da var."
+      },
+      "1": {
+        "name": "Manhattan Chinatown",
+        "line": "Dar sokaklarda erişteciler, mantıcılar ve manavlar."
+      },
+      "2": {
+        "name": "Chelsea galerileri",
+        "line": "Eski depolardaki galeriler, High Line yürüyüş yolunun yanında."
+      },
+      "3": {
+        "name": "Hudson Yards",
+        "line": "Tren raylarının üstüne kurulmuş yeni bir gökdelen bölgesi."
+      },
+      "E": {
+        "name": "East Village",
+        "line": "Sohbete başlamanın kolay olduğu bir sürü küçük bar."
+      },
+      "I": {
+        "name": "Brooklyn Heights Promenade",
+        "line": "Nehrin karşısında Manhattan’ın ışıkları uzanıyor."
+      }
+    },
+    "copenhagen": {
+      "0": {
+        "name": "Rundetårn ve Torvehallerne",
+        "line": "17. yüzyıldan kalma yuvarlak kuleden yakındaki yiyecek pazarına yürünüyor."
+      },
+      "1": {
+        "name": "Jægersborggade",
+        "line": "Nørrebro’da küçük dükkânların ve lokantaların olduğu bir sokak."
+      },
+      "2": {
+        "name": "Kødbyen",
+        "line": "Eski et pazarı bölgesi; şimdi galeriler ve restoranlar var."
+      },
+      "3": {
+        "name": "Siyah Elmas",
+        "line": "Limanda eğimli, siyah camlı bir bina; Kraliyet Kütüphanesi’nin parçası."
+      },
+      "E": {
+        "name": "Nyhavn",
+        "line": "İnsanlar renkli evlerin önünde, kanal kenarında oturuyor."
+      },
+      "I": {
+        "name": "Islands Brygge",
+        "line": "Su kenarındaki çimlerde oturup limana bakılıyor."
+      }
+    },
+    "singapore": {
+      "0": {
+        "name": "Kampong Glam",
+        "line": "Sultan Camii’nin altın kubbesinin yanında kumaş dükkânları."
+      },
+      "1": {
+        "name": "Tiong Bahru",
+        "line": "Eski apartmanların arasında bir pazar; üst katında sokak yemekleri var."
+      },
+      "2": {
+        "name": "Bras Basah",
+        "line": "Müzeler ve kitapçılarla dolu bir çarşı binası."
+      },
+      "3": {
+        "name": "Gardens by the Bay",
+        "line": "Ağaç biçimindeki dev yapılar, yani Supertree’ler burada."
+      },
+      "E": {
+        "name": "Clarke Quay",
+        "line": "Nehir kıyısındaki eski depolarda restoranlar ve barlar."
+      },
+      "I": {
+        "name": "Marina Bay kıyı yolu",
+        "line": "Suyun çevresinde yürürken kulelerin ışıkları görünüyor."
+      }
+    },
+    "kyoto": {
+      "0": {
+        "name": "Nishiki Pazarı",
+        "line": "Turşucuların, balıkçıların ve tofucuların olduğu üstü kapalı dar bir sokak."
+      },
+      "1": {
+        "name": "Demachi Masugata",
+        "line": "Mahallelinin alışveriş yaptığı küçük bir çarşı."
+      },
+      "2": {
+        "name": "Ichijoji",
+        "line": "Keibunsha kitabevinin bulunduğu sakin bir öğrenci semti."
+      },
+      "3": {
+        "name": "Kyoto Garı",
+        "line": "Cam ve çelikten yüksek bir çatının altında uzun merdivenler."
+      },
+      "E": {
+        "name": "Pontocho",
+        "line": "Kamo Nehri’nin yanında, restoranlarla dolu dar bir sokak."
+      },
+      "I": {
+        "name": "Kamo Nehri kıyısı",
+        "line": "Kıyıda oturup suyun sesi dinleniyor."
+      }
+    },
+    "dubai": {
+      "0": {
+        "name": "Deira altın ve baharat çarşıları",
+        "line": "Abra denen küçük tekneyle karşı kıyıya geçiliyor."
+      },
+      "1": {
+        "name": "Al Karama",
+        "line": "Güney Asya lokantalarının çok olduğu eski bir semt."
+      },
+      "2": {
+        "name": "Alserkal Avenue",
+        "line": "Eski depolarda galeriler ve atölyeler."
+      },
+      "3": {
+        "name": "Gelecek Müzesi",
+        "line": "Arapça yazılarla kaplı, halka biçiminde bir bina."
+      },
+      "E": {
+        "name": "JBR’deki The Walk",
+        "line": "Restoranların ve gezinen insanların olduğu bir sahil caddesi."
+      },
+      "I": {
+        "name": "Al Seef",
+        "line": "Su kenarında yürüyüp geçen tekneler izleniyor."
+      }
+    },
+    "florence": {
+      "0": {
+        "name": "San Lorenzo ve Mercato Centrale",
+        "line": "Kilisenin yakınında demir ve camdan yapılmış 19. yüzyıl pazar binası var."
+      },
+      "1": {
+        "name": "Sant’Ambrogio Pazarı",
+        "line": "Mahallelinin alışveriş yapıp öğle yemeği yediği pazar."
+      },
+      "2": {
+        "name": "Oltrarno",
+        "line": "Arno’nun güneyinde zanaat atölyeleri ve küçük galeriler."
+      },
+      "3": {
+        "name": "Teatro del Maggio",
+        "line": "Cascine Parkı’nın yanında modern bir opera binası."
+      },
+      "E": {
+        "name": "Piazza Santo Spirito",
+        "line": "Akşamları insanlar kilisenin önünde ve barlarda toplanıyor."
+      },
+      "I": {
+        "name": "San Miniato al Monte",
+        "line": "Tepeden çatılar ve Duomo görünüyor."
+      }
+    },
+    "berlin": {
+      "0": {
+        "name": "Markthalle Neun",
+        "line": "Kreuzberg’de eski bir kapalı pazar."
+      },
+      "1": {
+        "name": "Neukölln’deki Sonnenallee",
+        "line": "Orta Doğu lokantaları ve tatlıcılarıyla dolu bir cadde."
+      },
+      "2": {
+        "name": "Auguststraße",
+        "line": "Mitte’de galerilerin ve KW sanat merkezinin olduğu sokak."
+      },
+      "3": {
+        "name": "Potsdamer Platz",
+        "line": "Eskiden Duvar’ın geçtiği boş araziye yapılmış gökdelenler."
+      },
+      "E": {
+        "name": "Simon-Dach-Straße",
+        "line": "Friedrichshain’da bir bar sokağı."
+      },
+      "I": {
+        "name": "Landwehr Kanalı",
+        "line": "Ağaçların altında, su kenarında yürünüyor."
+      }
+    },
+    "reykjavik": {
+      "0": {
+        "name": "Árbær Açık Hava Müzesi",
+        "line": "Eski evler buraya taşınıp bir köy gibi yerleştirilmiş."
+      },
+      "1": {
+        "name": "Eski Liman ve Grandi",
+        "line": "Eski balıkçılık binalarında küçük lokantalar ve dükkânlar."
+      },
+      "2": {
+        "name": "Hafnarhús",
+        "line": "Reykjavik Sanat Müzesi’nin liman deposundan dönüştürülmüş binası."
+      },
+      "3": {
+        "name": "Harpa",
+        "line": "Deniz kıyısında, petek gibi camlarla kaplı bir konser salonu."
+      },
+      "E": {
+        "name": "Laugavegur",
+        "line": "Dükkânların ve barların olduğu ana cadde."
+      },
+      "I": {
+        "name": "Güneş Yolcusu’nun yanındaki kıyı yolu",
+        "line": "Gemiye benzeyen çelik heykelin yanında denize bakılıyor."
+      }
+    },
+    "rio": {
+      "0": {
+        "name": "Saara",
+        "line": "Eski merkezin yaya sokaklarına sıkışmış küçük dükkânlar."
+      },
+      "1": {
+        "name": "Santa Teresa",
+        "line": "Sarı tramvayın geçtiği, küçük lokantaları olan bir tepe semti."
+      },
+      "2": {
+        "name": "Centro Cultural Banco do Brasil",
+        "line": "Eski bir banka binasında sergiler."
+      },
+      "3": {
+        "name": "Yarının Müzesi",
+        "line": "Limana doğru uzanan uzun, beyaz bir bina."
+      },
+      "E": {
+        "name": "Lapa",
+        "line": "Eski su kemerinin beyaz kemerleri yakınında samba mekânları."
+      },
+      "I": {
+        "name": "Rodrigo de Freitas Lagünü",
+        "line": "Dağlarla çevrili lagünün etrafında bir yürüyüş yolu."
+      }
+    },
+    "oslo": {
+      "0": {
+        "name": "Akershus Kalesi",
+        "line": "Limana bakan bir Orta Çağ kalesi."
+      },
+      "1": {
+        "name": "Grünerløkka",
+        "line": "Kafeler ve küçük dükkânlar; nehrin karşısında yiyecek salonu Mathallen var."
+      },
+      "2": {
+        "name": "Tjuvholmen",
+        "line": "Su kenarında galeriler ve Astrup Fearnley sanat müzesi."
+      },
+      "3": {
+        "name": "Oslo Opera Binası",
+        "line": "Eğimli beyaz çatısında yürüyerek yukarı çıkılabiliyor."
+      },
+      "E": {
+        "name": "Youngstorget çevresi",
+        "line": "Şehrin ortasında barların toplandığı yer."
+      },
+      "I": {
+        "name": "Sørenga",
+        "line": "Fiyort kıyısında oturup şehre bakılıyor."
+      }
+    },
+    "seoul": {
+      "0": {
+        "name": "Gwangjang Pazarı ve Jongmyo",
+        "line": "Pazardan Joseon hanedanının kraliyet tapınağına yürünebiliyor."
+      },
+      "1": {
+        "name": "Mangwon Pazarı",
+        "line": "Han Nehri’ne yakın bir mahalle pazarı; çevresinde küçük lokantalar var."
+      },
+      "2": {
+        "name": "Seochon",
+        "line": "Gyeongbokgung Sarayı’nın batısındaki sokaklarda küçük galeriler ve kitapçılar."
+      },
+      "3": {
+        "name": "Dongdaemun Design Plaza",
+        "line": "Gümüş renkli kıvrımlı binanın içinde ve çevresinde yürünüyor."
+      },
+      "E": {
+        "name": "Euljiro",
+        "line": "Matbaaların ve aletçilerin arasındaki sokaklarda barlar."
+      },
+      "I": {
+        "name": "Banpo Hangang Parkı",
+        "line": "Nehir kıyısında oturup köprü ışıklarına bakılıyor."
+      }
+    },
+    "amsterdam": {
+      "0": {
+        "name": "Nieuwmarkt ve De Waag",
+        "line": "Pazar meydanının ortasında eski bir şehir kapısı duruyor."
+      },
+      "1": {
+        "name": "Albert Cuyp Pazarı",
+        "line": "De Pijp semtinde uzun bir sokak pazarı."
+      },
+      "2": {
+        "name": "Spui",
+        "line": "Çevresinde kitapçılar olan küçük bir meydan."
+      },
+      "3": {
+        "name": "Eye Filmmuseum",
+        "line": "IJ’nin karşısında, feribotla gidilen köşeli beyaz bir bina."
+      },
+      "E": {
+        "name": "Leidseplein",
+        "line": "Tiyatroların ve barların olduğu bir meydan."
+      },
+      "I": {
+        "name": "Brouwersgracht",
+        "line": "Eski depoların sıralandığı sakin bir kanal."
+      }
+    }
+  },
+  "read": {
+    "core": {
+      "EEJ": "Sabahtan geceye insanlarla geçen, mutlaka görülecek yerleri önceden belli bir gün.",
+      "EEP": "Sabahtan geceye insanlarla geçen, sıradaki durağı o anda seçtiğin bir gün.",
+      "EIJ": "Gündüz başkalarıyla geziyor, gece tek başına dinleniyorsun. Mutlaka görülecek yerler önceden belli.",
+      "EIP": "Gündüz başkalarıyla içinden geldiği gibi geziyorsun, gece sana kalıyor.",
+      "IEJ": "Gündüz seçtiğin yerleri sessizce geziyor, akşam başkalarıyla aynı masaya oturuyorsun.",
+      "IEP": "Tek başına plansız yürüyor, akşam olunca insanların arasına karışıyorsun.",
+      "IIJ": "Baştan sona sakin, mutlaka görülecek yerleri önceden belli bir gün.",
+      "IIP": "Hiçbir şeyi belirlemeden tek başına yürüyorsun, gece de sessizce bitiyor."
+    },
+    "clear": {
+      "0": "Net bir sonuç: dört harfte de iki cevabın aynı yönü gösterdi.",
+      "1": "Üç harf netti. Birinde iki cevabın ayrıldı.",
+      "2": "İki harf netti. Diğer ikisinde cevapların ayrıldı.",
+      "3": "Yalnızca bir harf netti. Diğer üçünde cevapların ayrıldı.",
+      "4": "Dört harfte de cevapların ayrıldı. Tek bir farklı cevap seni başka bir şehre götürebilirdi."
+    },
+    "split": {
+      "EI0": "Gündüz insanların arasına giriyor, akşamı kendine saklıyorsun. Akşam davet gelirse önce kaçta kalkacağını belirle.",
+      "EI1": "Gündüzü sakin geçirip akşam insanlarla buluşuyorsun. Gündüz programı hafif olursa akşam daha az yorulursun.",
+      "SN0": "Semt için eski pazarları ya da gündelik sokakları seçtin, ama yürürken önce duvar resimlerini ya da havayı fark ettin. Tanıdık yerlerde farklı bir şey arıyorsun.",
+      "SN1": "Semt için sanatı ya da yeni mekânları seçtin, ama yürürken önce binaları ya da dükkânları fark ettin. Yeni bir yerde de gözünün önündekine dikkatle bakıyorsun.",
+      "TF0": "Lokantayı yorumlara ya da fiyata göre seçtin, ama zorlanan sanatçının önünde hesap yapmadan durdun ya da destek verdin.",
+      "TF1": "Lokantayı havasına ya da birinin sevgisine göre seçtin, ama sanatçının önünde kaliteyi tarttın ya da daha iyi bir yol düşündün.",
+      "JP0": "Mutlaka görülecekleri belirliyorsun, ama uçuş gecikince planı yeniden kurmak yerine o zamanı kullanıyorsun.",
+      "JP1": "Planların gevşek, ama uçuş gecikince hemen başka uçuşa ya da kurallara bakıyorsun."
+    },
+    "pack": {
+      "0J": "Programında iki saati boş bırak. Gecikmede hemen harekete geçmeyi seçtin, boş bir aralık bunu kolaylaştırır.",
+      "0P": "Programından çıkarabileceğin yerleri işaretle. Gecikmenin tadını çıkarmayı da seçtin, böylece acele etmezsin.",
+      "1J": "Rezervasyon numaralarını ve havayolunun iletişim bilgisini tek bir nota yaz. Plan kayarsa o not yeter.",
+      "1P": "Mutlaka göreceğin yerleri yakınlığa göre grupla. Birden zaman açılırsa nereye gideceğini hemen bilirsin.",
+      "2J": "Eve dönmek için ikinci bir yol bul. Yalnızca bir yönle yola çıkıyorsun, ama sorun olunca hızlı çözüm istiyorsun.",
+      "2P": "Şehir haritasını telefonuna indir. İki cevabın da o anda karar vermekten yana, en çok çekmediği yerde işine yarar.",
+      "3J": "Yalnızca iki şeyi kaydet: ilk gecenin adresi ve havayolunun iletişim bilgisi. Plansız gidiyorsun, ama sorunu hemen çözmek istiyorsun.",
+      "3P": "Havalimanına çıkman gereken saate bir alarm kur. Gerisi boş kalabilir."
+    },
+    "q1": {
+      "0": "Bir dükkâna gir, sahibine nereye gitmeyi sevdiğini sor ve orayı sıradaki durağın yap.",
+      "1": "Herkes görmek istediği bir sokak seçsin, sırayla öne geçin.",
+      "2": "Kulaklığını takıp tek başına yürü. Sevdiğin bir sokakta bir tarafını çıkar ve şehri dinle.",
+      "3": "Yürümeden önce bir kafede cam kenarına otur. Geçenleri izlerken hangi yöne gideceğin belli olur."
+    },
+    "q3": {
+      "0": "Öğle yemeği için yorumlara önceden bak ve iki yer belirle. İlkinde sıra uzunsa ikinciye git.",
+      "1": "Öğle yemeği için yolunun üstünde hızlı bir yer seç, kazandığın zamanı yürüyüşe ayır.",
+      "2": "Öğle yemeği için haritayı kaldır, ışığını ya da cam kenarını sevdiğin yere gir.",
+      "3": "Öğle yemeği için otelde ya da bir dükkânda tanıştığın birine hep gittiği yeri sor."
+    },
+    "q5": {
+      "0": "Oturunca yanındaki kişiye bu semtte nereyi sevdiğini sor.",
+      "1": "Şehirde tanıdığın biri varsa yemeği o seçsin, paylaşılacak bir şeyler söyleyin.",
+      "2": "Tek bir fotoğraf çek, sonra ışıklar yanarken tek başına sessizce dur.",
+      "3": "Kısa yürü, erken dön ve bugün gördüğün üç şeyi yaz."
+    },
+    "q6": {
+      "0": "Sonra bir bina seç ve yavaşça bak: önce kapı, sonra pencereler, sonra çatı.",
+      "1": "Sonra vitrinlere bak ve evinin yakınında hiç görmediğin bir şey ara.",
+      "2": "Sonra ana caddeden bir ara sokağa gir ve duvar resmi ara.",
+      "3": "Sonra 20 dakika hedefsiz yürü ve sokağın havasını tek kelimeyle yaz."
+    },
+    "q7": {
+      "0": "Bir sokak sanatçısına rastlarsan bahşişe karar vermeden önce bir parçayı sonuna kadar dinle.",
+      "1": "Bir sokak sanatçısına rastlarsan aklına önce daha iyi bir yer gelebilir. Tavsiyeni sorulana kadar sakla.",
+      "2": "Ayrı bir cebe bozuk para koy, desteklemek istediğin bir sanatçı çıkınca hazır olsun.",
+      "3": "Öğleden sonra on dakikayı boş bırak, bir sokak gösterisini sonuna kadar izleyebilirsin."
+    },
+    "day": "Cevaplarından çıkan bir gün",
+    "morning": "Sabah",
+    "noon": "Öğle",
+    "evening": "Akşam",
+    "mine": "Senin cevabın",
+    "why": "Neden bu şehir çıktı",
+    "score": "Her harfin puanı",
+    "almost": "Az kalsın çıkacak şehir",
+    "tie": "İki harfin puanı eşitti. Eşitlikte E, S, T ya da J kullanılıyor. Tersi seçilseydi bu şehir çıkardı.",
+    "close": "Bir harf tek puanla belirlendi. Tersi olsaydı bu şehir çıkardı.",
+    "there": "Orada sabahın buradan başlardı",
+    "odd": "Farklı yöne giden cevap",
+    "aligned": "Bu kez farklı yöne giden cevap yok. Her çiftte iki cevabın da aynı harfi gösterdi, bu yüzden az kalsın çıkacak bir şehir de yok.",
+    "packTitle": "Yola çıkmadan bir şey",
+    "same": "İki cevap da aynı yönde",
+    "near": "Cevaplar ayrıldı, 1 puan fark var",
+    "even": "Eşitlik, ilk harf geçerli",
+    "noTitle": "Henüz bir gün planı yok",
+    "noText": "Dört harfi seçerek geldin, bu yüzden okunacak cevap yok. Sekiz soruyu cevaplarsan sabahı, öğleni, akşamı ve az kalsın çıkacak şehri görürsün.",
+    "noBtn": "Sekiz soruyu cevapla"
   }
 }

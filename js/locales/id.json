@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Tes Kota MBTI Gratis Online - DopaBrain",
-    "description": "Kota mana yang cocok dengan MBTI Anda? Tes gratis dengan 8 skenario perjalanan. Coba sekarang!",
+    "description": "Jawab delapan pertanyaan perjalanan dan dapatkan satu dari 16 kota, lengkap dengan pagi, siang, dan malam dari jawabanmu. Untuk hiburan, bukan tes MBTI resmi.",
     "timeEstimate": "~2 menit • 8 pertanyaan"
   },
   "a11y": {
@@ -11,8 +11,8 @@
     "loading": "Memuat..."
   },
   "app": {
-    "title": "Tes Kota MBTI - Temukan Kotamu",
-    "startDesc": "Jawab 8 pertanyaan skenario perjalanan untuk menemukan kota MBTI Anda!",
+    "title": "Tes Kota MBTI",
+    "startDesc": "Jawab 8 pertanyaan perjalanan untuk mendapat kotamu dan rencana sehari di sana dari jawabanmu.",
     "startBtn": "Temukan Kota Saya",
     "questionLabel": "Pertanyaan",
     "retryBtn": "Coba Lagi"
@@ -191,82 +191,82 @@
     "INTJ": {
       "name": "Tokyo",
       "tagline": "Strategis, efisien, dan futuristik",
-      "description": "Seperti Tokyo, Anda terlihat tenang di permukaan tetapi menyimpan strategi yang teliti di dalamnya. Dengan ketepatan jadwal Shinkansen dan inovasi tanpa henti Akihabara, Anda menavigasi situasi paling kompleks sekalipun dengan kejelasan yang tak tergoyahkan."
+      "description": "Berjalan sendirian terasa wajar di sini dan keretanya tepat waktu. Kuil tua dan menara baru bisa dilihat dalam sehari. Kota ini untuk INTJ, yang merencanakan dengan tenang dan mencari hal baru."
     },
     "ENFP": {
       "name": "Barcelona",
       "tagline": "Penuh warna, kreatif, dan spontan",
-      "description": "Seperti Barcelona, Anda seorisinal arsitektur Gaudi. Meledak dengan energi La Rambla dan memadukan suasana pantai dengan pesona urban, Anda membawa kaleidoskop hasrat ke mana pun Anda pergi."
+      "description": "Pantai, gang, dan bangunan Gaudí saling berdekatan. Mudah bertemu orang dan berganti arah menurut perasaan, jadi kota ini untuk ENFP."
     },
     "ISTJ": {
       "name": "London",
       "tagline": "Tradisional, andal, dan terstruktur",
-      "description": "Seperti London, Anda adalah Big Ben dunia Anda — tepat, dapat diandalkan, dan berdiri tegak sepanjang masa. Anda menghormati tradisi sambil membangun pencapaian yang solid."
+      "description": "Bangunan tua masih dipakai, dan museum serta pasar enak dikunjungi berurutan. Kota ini untuk ISTJ, yang suka hal teruji satu per satu."
     },
     "INFP": {
       "name": "Paris",
       "tagline": "Romantis, artistik, dan penuh mimpi",
-      "description": "Seperti Paris, Anda membawa riak lembut Seine dalam jiwa Anda. Anda melukis dunia Anda sendiri seperti seniman Montmartre, dan meninggalkan kesan yang tenang namun tak terlupakan."
+      "description": "Tepi sungai, toko buku, dan museum kecil memberi banyak tempat untuk berlama-lama sendiri. Kota ini untuk INFP, yang berjalan pelan mengikuti perasaan."
     },
     "ENTP": {
       "name": "New York",
       "tagline": "Inovatif, serba cepat, dan suka berdebat",
-      "description": "Seperti New York, Anda adalah kota yang tidak pernah tidur. Dengan kecepatan Wall Street dan kreativitas Broadway, Anda mengubah setiap tantangan menjadi peluang."
+      "description": "Bahasa, makanan, dan suasana berubah dari satu kawasan ke kawasan lain. Satu obrolan bisa mengubah rencana, jadi kota ini untuk ENTP."
     },
     "ISFJ": {
-      "name": "Copenhagen",
+      "name": "Kopenhagen",
       "tagline": "Nyaman, peduli, dan berorientasi komunitas",
-      "description": "Seperti Copenhagen, Anda mewujudkan kehangatan Hygge. Anda mencerahkan lingkungan seperti rumah-rumah berwarna Nyhavn dan merawat semua orang dengan kelembutan kota sepeda."
+      "description": "Ukuran kotanya pas untuk bersepeda, dan kita bisa duduk lama di kafe. Kota ini untuk ISFJ, yang bergerak tenang dan memperhatikan orang terdekat."
     },
     "ENTJ": {
-      "name": "Singapore",
+      "name": "Singapura",
       "tagline": "Ambisius, terorganisir, dan kuat",
-      "description": "Seperti Singapura, Anda kecil tapi perkasa. Anda menetapkan tujuan setinggi langit seperti Marina Bay Sands dan mengeksekusi dengan efisiensi sempurna Changi Airport."
+      "description": "Angkutan umumnya terhubung baik, jadi beberapa kawasan muat dalam sehari. Kota ini untuk ENTJ, yang menetapkan tujuan dan bergerak bersama."
     },
     "INFJ": {
       "name": "Kyoto",
       "tagline": "Spiritual, mendalam, dan harmonis",
-      "description": "Seperti Kyoto, Anda menyimpan kebijaksanaan mendalam di balik eksterior yang tenang. Cahaya batin Anda bersinar lembut seperti pantulan emas Kinkaku-ji."
+      "description": "Kuil, taman, dan tepi sungai memberi ruang untuk diam. Kota ini untuk INFJ, yang mencari makna dengan tenang dan memikirkan orang lain."
     },
     "ESTP": {
       "name": "Dubai",
       "tagline": "Berani, penuh aksi, dan mewah",
-      "description": "Seperti Dubai, Anda mengubah yang mustahil menjadi kenyataan. Dengan ambisi tanpa takut dari Burj Khalifa, Anda menjalani hidup dengan kecepatan penuh."
+      "description": "Gurun, laut, dan gedung tinggi berdekatan, jadi selalu ada yang bisa langsung dicoba. Kota ini untuk ESTP, yang belajar dengan mengalami."
     },
     "ISFP": {
       "name": "Florence",
       "tagline": "Artistik, sensorik, dan indah",
-      "description": "Seperti Florence, Anda membawa keindahan Renaissance dalam jiwa Anda. Anda mengamati dunia dengan sensitivitas mahakarya Uffizi."
+      "description": "Lukisan dan bengkel perajin bisa dicapai dengan berjalan kaki. Kota ini untuk ISFP, yang memilih pelan-pelan dengan mata dan tangan."
     },
     "ESTJ": {
       "name": "Berlin",
       "tagline": "Praktis, tegas, dan pemimpin alami",
-      "description": "Seperti Berlin, Anda bangkit dari sejarah dan membangun sesuatu yang baru. Kehadiran Anda setegas Gerbang Brandenburg."
+      "description": "Kota ini membiarkan sejarahnya terlihat di jalan. Jarak antarkawasannya jauh sehingga urutan sangat membantu, jadi kota ini untuk ESTJ."
     },
     "INTP": {
       "name": "Reykjavik",
       "tagline": "Intelektual, unik, dan penyendiri",
-      "description": "Seperti Reykjavik, Anda benar-benar unik. Pemikiran Anda tak terduga seperti Aurora Borealis, dan ide-ide Anda meletus seperti geyser."
+      "description": "Beberapa langkah dari pusat kota yang kecil, laut dan gunung sudah terlihat. Kota ini untuk INTP, yang berpikir sendiri dan mengikuti rasa ingin tahu."
     },
     "ESFP": {
       "name": "Rio de Janeiro",
       "tagline": "Suka pesta, semarak, dan penuh kegembiraan",
-      "description": "Seperti Rio, Anda membawa energi Karnaval dalam darah Anda. Cerah dan hangat seperti matahari Copacabana, Anda menerangi setiap ruangan."
+      "description": "Pantai, bukit, dan jalan penuh musik saling bersebelahan. Kota ini untuk ESFP, yang bergerak bersama orang dan suasana hati hari itu."
     },
     "ISTP": {
       "name": "Oslo",
       "tagline": "Minimalis, mandiri, dan fungsional",
-      "description": "Seperti Oslo, Anda menyingkirkan yang tidak perlu dan fokus pada yang penting. Anda mengejar efisiensi murni seperti fjord Norwegia yang murni."
+      "description": "Hutan dan fjord dekat dengan pusat kota. Mudah membawa seperlunya dan berangkat sendiri, jadi kota ini untuk ISTP."
     },
     "ESFJ": {
       "name": "Seoul",
       "tagline": "Sosial, hangat, dan trendi",
-      "description": "Seperti Seoul, Anda memadukan tradisi dan tren dengan gaya yang mudah. Anda merangkul semua orang seperti tepi Sungai Han yang luas."
+      "description": "Pasar, istana, dan gang yang ramai sampai larut terhubung kereta bawah tanah. Kota ini untuk ESFJ, yang memperhatikan orang dan suka bergerak bersama."
     },
     "ENFJ": {
       "name": "Amsterdam",
       "tagline": "Inklusif, progresif, dan penuh semangat",
-      "description": "Seperti Amsterdam, Anda merayakan keberagaman dalam segala bentuknya. Anda menghubungkan segalanya seperti kanal-kanal kota dan membuat dunia lebih indah."
+      "description": "Menyusuri kanal, satu kawasan membawa ke kawasan berikutnya. Kota ini untuk ENFJ, yang menemui orang dan membuat rencana bersama."
     }
   },
   "traits": {
@@ -347,8 +347,8 @@
     }
   },
   "head": {
-    "title": "Tes Kota MBTI | DopaBrain",
-    "description": "Kota mana yang cocok dengan MBTI Anda? Tes gratis dengan 8 skenario perjalanan. Coba sekarang!"
+    "title": "Tes Kota MBTI - Kota Mana yang Cocok Denganmu? | DopaBrain",
+    "description": "Jawab delapan pertanyaan perjalanan dan dapatkan satu dari 16 kota, lengkap dengan pagi, siang, dan malam dari jawabanmu. Untuk hiburan, bukan tes MBTI resmi."
   },
   "help": {
     "title": "Bagaimana delapan jawaban menuju satu dari 16 kota",
@@ -393,8 +393,515 @@
   "note": {
     "title": "Pencocokan untuk hiburan, bukan diagnosis",
     "text": "Aktivitas independen ini bukan tes MBTI resmi dan tidak menentukan tempat tinggalmu. Aktivitas ini hanya mengubah delapan pilihanmu menjadi cerita kota.",
-    "rule": "Aturan: dua pertanyaan menilai tiap sumbu E/I, S/N, T/F, dan J/P. Sisi tertinggi membentuk hasil; seri memakai E, S, T, dan J.",
+    "rule": "Aturan: setiap pasangan huruf punya dua pertanyaan, dan jawabanmu memberi 1 atau 2 poin pada satu huruf. Jumlah tertinggi menang; jika seri, dipakai E, S, T, atau J.",
     "resultTitle": "Pahami batas hasil",
     "resultText": "Kota ini hanya label kreatif untuk jawabanmu, bukan saran psikologis, pindah tempat, atau perjalanan."
+  },
+  "places": {
+    "tokyo": {
+      "0": {
+        "name": "Senso-ji dan Nakamise",
+        "line": "Toko-toko kecil berjajar menuju kuil tua di Asakusa."
+      },
+      "1": {
+        "name": "Yanaka Ginza",
+        "line": "Jalan belanja warga dengan toko camilan di antara rumah-rumah rendah."
+      },
+      "2": {
+        "name": "Jimbocho",
+        "line": "Kawasan buku yang penuh toko buku bekas."
+      },
+      "3": {
+        "name": "Odaiba",
+        "line": "Lahan reklamasi di seberang jembatan, dicapai dengan kereta tanpa masinis Yurikamome."
+      },
+      "E": {
+        "name": "Shinjuku Golden Gai",
+        "line": "Gang berisi bar mungil yang penuh hanya dengan beberapa orang."
+      },
+      "I": {
+        "name": "Tepi Sungai Sumida",
+        "line": "Cahaya Skytree terlihat di seberang air."
+      }
+    },
+    "barcelona": {
+      "0": {
+        "name": "Kawasan Gotik dan La Boqueria",
+        "line": "Gang abad pertengahan yang berujung di pasar La Rambla."
+      },
+      "1": {
+        "name": "Gràcia",
+        "line": "Kawasan permukiman tempat warga duduk di alun-alun kecil."
+      },
+      "2": {
+        "name": "MACBA di El Raval",
+        "line": "Museum seni kontemporer berwarna putih di kawasan lama Raval."
+      },
+      "3": {
+        "name": "Sekitar Torre Glòries",
+        "line": "Menara bulat yang menyala warna-warni, dekat museum desain."
+      },
+      "E": {
+        "name": "El Born",
+        "line": "Bar tapas berkumpul di gang-gang sempit."
+      },
+      "I": {
+        "name": "Tepi pantai Barceloneta",
+        "line": "Berjalan di sepanjang pantai sambil mendengar ombak."
+      }
+    },
+    "london": {
+      "0": {
+        "name": "Borough Market dan Katedral Southwark",
+        "line": "Pasar makanan lama tepat di sebelah katedral."
+      },
+      "1": {
+        "name": "Brick Lane",
+        "line": "Toko bagel dan restoran kari ada di jalan yang sama."
+      },
+      "2": {
+        "name": "Bloomsbury",
+        "line": "Toko buku dan taman alun-alun kecil di sekitar British Museum."
+      },
+      "3": {
+        "name": "City of London",
+        "line": "Gedung modern seperti Lloyd’s dan Gherkin menjulang di antara gang tua."
+      },
+      "E": {
+        "name": "Soho",
+        "line": "Pub dan teater berdekatan, jadi jalannya ramai saat malam."
+      },
+      "I": {
+        "name": "South Bank",
+        "line": "Berjalan di tepi Sungai Thames sambil melihat cahaya di seberang."
+      }
+    },
+    "paris": {
+      "0": {
+        "name": "Le Marais dan Place des Vosges",
+        "line": "Rumah bata merah mengelilingi alun-alunnya."
+      },
+      "1": {
+        "name": "Rue Mouffetard",
+        "line": "Jalan pasar lama dengan toko makanan dan restoran kecil."
+      },
+      "2": {
+        "name": "Saint-Germain-des-Prés",
+        "line": "Galeri kecil dan toko buku, dekat kios buku di tepi Seine."
+      },
+      "3": {
+        "name": "La Défense",
+        "line": "Gedung tinggi di sekitar gerbang raksasa Grande Arche."
+      },
+      "E": {
+        "name": "Oberkampf",
+        "line": "Jalan penuh bar yang ramai pada malam hari."
+      },
+      "I": {
+        "name": "Tepi Sungai Seine",
+        "line": "Berjalan sambil melihat cahaya jembatan di permukaan air."
+      }
+    },
+    "newYork": {
+      "0": {
+        "name": "Grand Central Terminal",
+        "line": "Stasiun dengan langit-langit bergambar rasi bintang dan pasar makanan di dalamnya."
+      },
+      "1": {
+        "name": "Chinatown Manhattan",
+        "line": "Kedai mi, pangsit, dan toko sayur di jalan-jalan sempit."
+      },
+      "2": {
+        "name": "Galeri di Chelsea",
+        "line": "Galeri di bekas gudang, di sebelah jalur pejalan kaki High Line."
+      },
+      "3": {
+        "name": "Hudson Yards",
+        "line": "Kawasan gedung tinggi baru yang dibangun di atas rel kereta."
+      },
+      "E": {
+        "name": "East Village",
+        "line": "Banyak bar kecil tempat mudah memulai obrolan."
+      },
+      "I": {
+        "name": "Brooklyn Heights Promenade",
+        "line": "Cahaya Manhattan terbentang di seberang sungai."
+      }
+    },
+    "copenhagen": {
+      "0": {
+        "name": "Rundetårn dan Torvehallerne",
+        "line": "Menara bulat abad ke-17, lalu pasar makanan yang bisa dicapai dengan berjalan kaki."
+      },
+      "1": {
+        "name": "Jægersborggade",
+        "line": "Jalan dengan toko kecil dan tempat makan di Nørrebro."
+      },
+      "2": {
+        "name": "Kødbyen",
+        "line": "Bekas kawasan pasar daging yang kini berisi galeri dan restoran."
+      },
+      "3": {
+        "name": "Black Diamond",
+        "line": "Gedung kaca hitam yang miring di pelabuhan, bagian dari Perpustakaan Kerajaan."
+      },
+      "E": {
+        "name": "Nyhavn",
+        "line": "Orang-orang duduk di tepi kanal di depan rumah warna-warni."
+      },
+      "I": {
+        "name": "Islands Brygge",
+        "line": "Duduk di rumput tepi air sambil memandang pelabuhan."
+      }
+    },
+    "singapore": {
+      "0": {
+        "name": "Kampong Glam",
+        "line": "Toko kain di samping kubah emas Masjid Sultan."
+      },
+      "1": {
+        "name": "Tiong Bahru",
+        "line": "Pasar di antara rumah susun lama, dengan jajanan hawker di lantai atas."
+      },
+      "2": {
+        "name": "Bras Basah",
+        "line": "Beberapa museum dan satu gedung yang penuh toko buku."
+      },
+      "3": {
+        "name": "Gardens by the Bay",
+        "line": "Tempat Supertree, struktur raksasa berbentuk pohon."
+      },
+      "E": {
+        "name": "Clarke Quay",
+        "line": "Restoran dan bar di bekas gudang tepi sungai."
+      },
+      "I": {
+        "name": "Promenade Marina Bay",
+        "line": "Berjalan mengelilingi air sambil melihat cahaya gedung tinggi."
+      }
+    },
+    "kyoto": {
+      "0": {
+        "name": "Pasar Nishiki",
+        "line": "Jalan sempit beratap dengan toko acar, ikan, dan tahu."
+      },
+      "1": {
+        "name": "Demachi Masugata",
+        "line": "Deretan toko kecil tempat warga berbelanja."
+      },
+      "2": {
+        "name": "Ichijoji",
+        "line": "Kawasan mahasiswa yang tenang, tempat toko buku Keibunsha."
+      },
+      "3": {
+        "name": "Stasiun Kyoto",
+        "line": "Tangga panjang di bawah atap tinggi dari kaca dan baja."
+      },
+      "E": {
+        "name": "Pontocho",
+        "line": "Gang sempit berisi restoran di samping Sungai Kamo."
+      },
+      "I": {
+        "name": "Tepi Sungai Kamo",
+        "line": "Duduk di tepian sambil mendengar suara air."
+      }
+    },
+    "dubai": {
+      "0": {
+        "name": "Pasar emas dan rempah Deira",
+        "line": "Menyeberangi sungai kecil dengan perahu bernama abra."
+      },
+      "1": {
+        "name": "Al Karama",
+        "line": "Permukiman lama dengan banyak restoran Asia Selatan."
+      },
+      "2": {
+        "name": "Alserkal Avenue",
+        "line": "Galeri dan studio di bekas gudang."
+      },
+      "3": {
+        "name": "Museum Masa Depan",
+        "line": "Gedung berbentuk cincin yang dihiasi tulisan Arab."
+      },
+      "E": {
+        "name": "The Walk di JBR",
+        "line": "Jalan tepi laut dengan restoran dan banyak pejalan kaki."
+      },
+      "I": {
+        "name": "Al Seef",
+        "line": "Berjalan di tepi air sambil melihat perahu lewat."
+      }
+    },
+    "florence": {
+      "0": {
+        "name": "San Lorenzo dan Mercato Centrale",
+        "line": "Di dekat gereja ada gedung pasar abad ke-19 dari besi dan kaca."
+      },
+      "1": {
+        "name": "Pasar Sant’Ambrogio",
+        "line": "Tempat warga berbelanja dan makan siang."
+      },
+      "2": {
+        "name": "Oltrarno",
+        "line": "Bengkel perajin dan galeri kecil di selatan Sungai Arno."
+      },
+      "3": {
+        "name": "Teatro del Maggio",
+        "line": "Gedung opera modern di sebelah taman Cascine."
+      },
+      "E": {
+        "name": "Piazza Santo Spirito",
+        "line": "Saat malam tiba, orang berkumpul di depan gereja dan di bar."
+      },
+      "I": {
+        "name": "San Miniato al Monte",
+        "line": "Dari bukit terlihat atap-atap kota dan Duomo."
+      }
+    },
+    "berlin": {
+      "0": {
+        "name": "Markthalle Neun",
+        "line": "Pasar dalam ruangan lama di Kreuzberg."
+      },
+      "1": {
+        "name": "Sonnenallee di Neukölln",
+        "line": "Jalan dengan restoran dan toko kue Timur Tengah."
+      },
+      "2": {
+        "name": "Auguststraße",
+        "line": "Jalan di Mitte dengan galeri dan pusat seni KW."
+      },
+      "3": {
+        "name": "Potsdamer Platz",
+        "line": "Gedung tinggi di lahan kosong yang dulu dilewati Tembok Berlin."
+      },
+      "E": {
+        "name": "Simon-Dach-Straße",
+        "line": "Jalan penuh bar di Friedrichshain."
+      },
+      "I": {
+        "name": "Kanal Landwehr",
+        "line": "Berjalan di tepi air di bawah deretan pohon."
+      }
+    },
+    "reykjavik": {
+      "0": {
+        "name": "Museum Terbuka Árbær",
+        "line": "Rumah-rumah tua yang dipindahkan ke sini dan ditata seperti desa."
+      },
+      "1": {
+        "name": "Pelabuhan Lama dan Grandi",
+        "line": "Restoran kecil dan toko di bekas gedung perikanan."
+      },
+      "2": {
+        "name": "Hafnarhús",
+        "line": "Salah satu gedung Museum Seni Reykjavik, di bekas gudang pelabuhan."
+      },
+      "3": {
+        "name": "Harpa",
+        "line": "Gedung konser di tepi laut dengan dinding kaca seperti sarang lebah."
+      },
+      "E": {
+        "name": "Laugavegur",
+        "line": "Jalan utama dengan toko dan bar."
+      },
+      "I": {
+        "name": "Jalur pantai di dekat Sun Voyager",
+        "line": "Memandang laut di samping patung baja berbentuk kapal."
+      }
+    },
+    "rio": {
+      "0": {
+        "name": "Saara",
+        "line": "Toko-toko kecil berdesakan di jalan pejalan kaki pusat kota lama."
+      },
+      "1": {
+        "name": "Santa Teresa",
+        "line": "Kawasan di lereng bukit dengan trem kuning dan tempat makan kecil."
+      },
+      "2": {
+        "name": "Centro Cultural Banco do Brasil",
+        "line": "Pameran di dalam bekas gedung bank."
+      },
+      "3": {
+        "name": "Museum Hari Esok",
+        "line": "Gedung putih panjang yang menjorok ke arah pelabuhan."
+      },
+      "E": {
+        "name": "Lapa",
+        "line": "Tempat musik samba di dekat lengkungan putih akuaduk lama."
+      },
+      "I": {
+        "name": "Laguna Rodrigo de Freitas",
+        "line": "Jalur mengelilingi laguna yang dikepung gunung."
+      }
+    },
+    "oslo": {
+      "0": {
+        "name": "Benteng Akershus",
+        "line": "Kastel abad pertengahan yang menghadap pelabuhan."
+      },
+      "1": {
+        "name": "Grünerløkka",
+        "line": "Kafe dan toko kecil, dengan pusat kuliner Mathallen di seberang sungai."
+      },
+      "2": {
+        "name": "Tjuvholmen",
+        "line": "Di tepi air ada galeri dan museum seni Astrup Fearnley."
+      },
+      "3": {
+        "name": "Gedung Opera Oslo",
+        "line": "Kita bisa berjalan naik di atap putihnya yang miring."
+      },
+      "E": {
+        "name": "Sekitar Youngstorget",
+        "line": "Bar-bar berkumpul di tengah kota."
+      },
+      "I": {
+        "name": "Sørenga",
+        "line": "Duduk di tepi fjord sambil memandang kota."
+      }
+    },
+    "seoul": {
+      "0": {
+        "name": "Pasar Gwangjang dan Jongmyo",
+        "line": "Dari pasar kita bisa berjalan ke kuil leluhur kerajaan Joseon."
+      },
+      "1": {
+        "name": "Pasar Mangwon",
+        "line": "Pasar warga dekat Sungai Han, dikelilingi restoran kecil."
+      },
+      "2": {
+        "name": "Seochon",
+        "line": "Galeri kecil dan toko buku di gang sebelah barat Istana Gyeongbokgung."
+      },
+      "3": {
+        "name": "Dongdaemun Design Plaza",
+        "line": "Berjalan di dalam dan di sekitar gedung berlekuk warna perak."
+      },
+      "E": {
+        "name": "Euljiro",
+        "line": "Bar di gang-gang percetakan dan toko perkakas."
+      },
+      "I": {
+        "name": "Taman Sungai Han Banpo",
+        "line": "Duduk di tepi sungai sambil melihat cahaya jembatan."
+      }
+    },
+    "amsterdam": {
+      "0": {
+        "name": "Nieuwmarkt dan De Waag",
+        "line": "Bekas gerbang kota berdiri di tengah alun-alun pasar."
+      },
+      "1": {
+        "name": "Pasar Albert Cuyp",
+        "line": "Pasar jalanan panjang di kawasan De Pijp."
+      },
+      "2": {
+        "name": "Spui",
+        "line": "Alun-alun kecil yang dikelilingi toko buku."
+      },
+      "3": {
+        "name": "Eye Filmmuseum",
+        "line": "Gedung putih bersudut tajam di seberang IJ, dicapai dengan feri."
+      },
+      "E": {
+        "name": "Leidseplein",
+        "line": "Alun-alun dengan teater dan bar."
+      },
+      "I": {
+        "name": "Brouwersgracht",
+        "line": "Kanal tenang dengan deretan gudang tua."
+      }
+    }
+  },
+  "read": {
+    "core": {
+      "EEJ": "Sehari bersama orang dari pagi sampai malam, dengan tempat wajib yang sudah ditentukan.",
+      "EEP": "Sehari bersama orang dari pagi sampai malam, dan tujuan berikutnya dipilih di tempat.",
+      "EIJ": "Siang kamu berkeliling bersama orang lain, malam beristirahat sendiri. Tempat wajib sudah ditentukan.",
+      "EIP": "Siang kamu berjalan santai bersama orang lain, lalu malam menjadi waktumu sendiri.",
+      "IEJ": "Siang kamu mengunjungi tempat pilihanmu dengan tenang, malam duduk semeja dengan orang lain.",
+      "IEP": "Kamu berjalan sendiri tanpa jadwal, lalu bergabung dengan keramaian saat malam.",
+      "IIJ": "Sehari yang tenang dari awal sampai akhir, dengan tempat wajib yang sudah ditentukan.",
+      "IIP": "Kamu berjalan sendiri tanpa jadwal, dan malamnya pun berakhir tenang."
+    },
+    "clear": {
+      "0": "Hasil yang jelas: untuk keempat huruf, kedua jawabanmu sejalan.",
+      "1": "Tiga huruf jelas. Untuk satu huruf, kedua jawabanmu terbelah.",
+      "2": "Dua huruf jelas. Untuk dua lainnya, jawabanmu terbelah.",
+      "3": "Hanya satu huruf yang jelas. Untuk tiga lainnya, jawabanmu terbelah.",
+      "4": "Jawabanmu terbelah di keempat huruf. Satu jawaban berbeda saja bisa membawamu ke kota lain."
+    },
+    "split": {
+      "EI0": "Siang kamu masuk ke keramaian, tetapi malam kamu simpan untuk diri sendiri. Kalau ada ajakan malam, tentukan dulu jam pulangnya.",
+      "EI1": "Siang kamu lalui dengan tenang dan malamnya bertemu orang. Rencana siang yang ringan membuatmu tidak cepat lelah saat malam.",
+      "SN0": "Untuk kawasan, kamu memilih pasar lama atau gang sehari-hari, tetapi di jalan yang pertama terlihat adalah mural atau suasananya. Kamu mencari hal tak biasa di tempat yang akrab.",
+      "SN1": "Untuk kawasan, kamu memilih seni atau ruang baru, tetapi di jalan yang pertama terlihat adalah bangunan atau toko. Di tempat baru pun kamu mengamati apa yang ada di depan mata.",
+      "TF0": "Kamu memilih restoran dari ulasan atau harga, tetapi di depan penampil yang kesulitan kamu memberi semangat atau berhenti tanpa menimbang-nimbang.",
+      "TF1": "Kamu memilih restoran dari suasana atau rasa sayang seseorang, tetapi di depan penampil kamu menilai kualitasnya atau memikirkan cara yang lebih baik.",
+      "JP0": "Tempat wajib sudah kamu tentukan, tetapi saat penerbangan terlambat kamu memakai waktunya, bukan menyusun ulang rencana.",
+      "JP1": "Rencanamu longgar, tetapi saat penerbangan terlambat kamu langsung mencari penerbangan lain atau aturannya."
+    },
+    "pack": {
+      "0J": "Kosongkan dua jam di jadwalmu. Kamu memilih langsung bertindak saat terlambat, dan slot kosong membuatnya lebih mudah.",
+      "0P": "Tandai tempat yang boleh dicoret dari jadwal. Kamu juga memilih menikmati keterlambatan, jadi kamu tidak perlu terburu-buru.",
+      "1J": "Kumpulkan nomor pemesanan dan kontak maskapai dalam satu catatan. Kalau rencana bergeser, cukup lihat catatan itu.",
+      "1P": "Kelompokkan tempat wajib menurut kawasan. Kalau tiba-tiba ada waktu, kamu langsung tahu harus ke mana.",
+      "2J": "Cari satu cara lain untuk pulang. Kamu berangkat hanya dengan arah kasar, tetapi ingin solusi cepat saat ada masalah.",
+      "2P": "Unduh peta kota ke ponselmu. Kedua jawabanmu sama-sama memutuskan di tempat, jadi peta paling berguna saat tidak ada sinyal.",
+      "3J": "Simpan dua hal saja: alamat malam pertama dan kontak maskapai. Kamu pergi tanpa rencana, tetapi ingin masalah cepat selesai.",
+      "3P": "Pasang satu alarm untuk jam berangkat ke bandara. Sisanya boleh dibiarkan kosong."
+    },
+    "q1": {
+      "0": "Masuklah ke satu toko, tanyakan tempat favorit pemiliknya, dan jadikan itu tujuan berikutnya.",
+      "1": "Minta setiap orang memilih satu gang, lalu bergantian memimpin jalan.",
+      "2": "Jalan sendiri dengan earphone. Di gang yang kamu suka, lepas satu sisi dan dengarkan suara kota.",
+      "3": "Sebelum berjalan, duduklah di dekat jendela kafe. Melihat orang lewat membantumu memilih arah."
+    },
+    "q3": {
+      "0": "Untuk makan siang, baca ulasan lebih dulu dan simpan dua tempat. Kalau antrean pertama panjang, pergi ke yang kedua.",
+      "1": "Untuk makan siang, pilih tempat yang cepat di jalan menuju tujuan berikutnya, lalu pakai sisa waktu untuk berjalan.",
+      "2": "Untuk makan siang, simpan petanya dan masuklah ke tempat yang cahaya atau kursi jendelanya kamu suka.",
+      "3": "Untuk makan siang, tanyakan tempat langganan kepada orang di penginapan atau toko."
+    },
+    "q5": {
+      "0": "Setelah dapat tempat duduk, tanyakan kepada orang di sebelahmu tempat mana yang ia suka di sekitar situ.",
+      "1": "Kalau punya kenalan di kota itu, biarkan ia memilih menu dan pesan makanan untuk dibagi.",
+      "2": "Ambil satu foto saja, lalu diam sendiri sementara lampu-lampu mulai menyala.",
+      "3": "Jalan sebentar saja, pulang lebih awal, dan tulis tiga hal yang kamu lihat hari ini."
+    },
+    "q6": {
+      "0": "Setelah itu, pilih satu bangunan dan amati pelan-pelan: pintu, jendela, lalu atap.",
+      "1": "Setelah itu, lihat etalase toko dan cari satu benda yang belum pernah kamu lihat di dekat rumah.",
+      "2": "Setelah itu, masuk ke satu gang dari jalan besar dan cari mural.",
+      "3": "Setelah itu, jalan 20 menit tanpa tujuan dan tulis suasananya dalam satu kata."
+    },
+    "q7": {
+      "0": "Kalau bertemu penampil jalanan, dengarkan satu lagu penuh sebelum memutuskan soal tip.",
+      "1": "Kalau bertemu penampil jalanan, mungkin yang terpikir lebih dulu adalah tempat yang lebih baik. Simpan saranmu sampai diminta.",
+      "2": "Simpan uang receh di saku terpisah, siap untuk penampil yang ingin kamu dukung.",
+      "3": "Kosongkan sepuluh menit di sore hari agar bisa menonton pertunjukan jalanan sampai selesai."
+    },
+    "day": "Sehari dari jawabanmu",
+    "morning": "Pagi",
+    "noon": "Siang",
+    "evening": "Malam",
+    "mine": "Jawabanmu",
+    "why": "Mengapa kota ini yang keluar",
+    "score": "Poin tiap huruf",
+    "almost": "Kota yang hampir kamu dapat",
+    "tie": "Dua huruf mendapat poin yang sama. Jika seri, dipakai E, S, T, atau J. Kalau sebaliknya, inilah kotamu.",
+    "close": "Satu huruf ditentukan oleh selisih satu poin. Kalau sebaliknya, inilah kotamu.",
+    "there": "Di sana, pagimu akan dimulai dari sini",
+    "odd": "Jawaban yang berbeda arah",
+    "aligned": "Kali ini tidak ada jawaban yang berbeda arah. Di setiap pasangan, kedua jawabanmu menunjuk huruf yang sama, jadi tidak ada kota yang hampir kamu dapat.",
+    "packTitle": "Satu hal sebelum berangkat",
+    "same": "Kedua jawaban sejalan",
+    "near": "Terbelah, selisih 1 poin",
+    "even": "Seri, huruf pertama yang dipakai",
+    "noTitle": "Belum ada rencana harian",
+    "noText": "Kamu masuk dengan memilih empat huruf, jadi tidak ada jawaban yang bisa dibaca. Jawab delapan pertanyaan untuk melihat pagi, siang, malam, dan kota yang hampir kamu dapat.",
+    "noBtn": "Jawab delapan pertanyaan"
   }
 }

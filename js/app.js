@@ -2,15 +2,10 @@
 (function () {
   'use strict';
 
-  const AXES = ['EI', 'SN', 'TF', 'JP'];
+  const { AXES, CITY, points, read } = window.MBTI_CITY_READING;
   const QUESTIONS = ['q1', 'q2', 'q3', 'q4', 'q5', 'q6', 'q7', 'q8'].map((key, i) => ({ key, axis: AXES[i % 4] }));
-  // Options 0 and 1 belong to the first letter, 2 and 3 to the second; 0 and 2 count double.
   // The order on screen changes per question so that a position never gives the letter away.
   const ORDER = [[0, 2, 1, 3], [2, 0, 3, 1], [1, 3, 0, 2], [3, 1, 2, 0]];
-  const CITY = {
-    INTJ: 'tokyo', ENFP: 'barcelona', ISTJ: 'london', INFP: 'paris', ENTP: 'newYork', ISFJ: 'copenhagen', ENTJ: 'singapore', INFJ: 'kyoto',
-    ESTP: 'dubai', ISFP: 'florence', ESTJ: 'berlin', INTP: 'reykjavik', ESFP: 'rio', ISTP: 'oslo', ESFJ: 'seoul', ENFJ: 'amsterdam',
-  };
   const PAGE = 'https://dopabrain.com/mbti-city/';
   const $ = (id) => document.getElementById(id);
   const t = (key) => (window.i18n ? window.i18n.t(key, '') : '');
@@ -21,6 +16,8 @@
   let index = 0;
   let locked = false;
   let mine = '';
+  // The answers behind the result on screen, or null for someone who only gave four letters. Kept in memory only.
+  let given = null;
   let buddy = ['', '', '', ''];
   let openCity = '';
 
@@ -76,17 +73,8 @@
       index += 1;
       if (index < QUESTIONS.length) { history.pushState({ step: index }, ''); renderQuestion(true); return; }
       track('mbti_city_complete');
-      openResult(typeFromAnswers());
+      openResult(read(answers).type, answers.slice());
     }, 260);
-  }
-
-  function typeFromAnswers() {
-    const score = {};
-    answers.forEach((n, i) => {
-      const letter = QUESTIONS[i].axis[n < 2 ? 0 : 1];
-      score[letter] = (score[letter] || 0) + (n % 2 ? 1 : 2);
-    });
-    return AXES.map((a) => ((score[a[0]] || 0) >= (score[a[1]] || 0) ? a[0] : a[1])).join('');
   }
 
   // Four letter pairs as buttons; `picked` is changed in place.
@@ -118,8 +106,9 @@
     return list;
   }
 
-  function openResult(type) {
+  function openResult(type, from) {
     mine = type;
+    given = from;
     buddy = ['', '', '', ''];
     openCity = '';
     history.pushState({ step: 'result' }, '');
@@ -127,12 +116,103 @@
     show('result-screen');
   }
 
+  const answerText = (q) => t(`questions.q${q + 1}.options.${given[q]}.text`);
+
+  // The visitor's own answer, quoted next to the lines it led to.
+  function quote(q, note) {
+    const p = make('p', 'mine');
+    p.append(make('span', 'mine-label', t('read.mine')), make('q', '', answerText(q)));
+    if (note) p.append(make('b', 'mine-points', note));
+    return p;
+  }
+
+  function place(city, key) {
+    const p = make('p', 'place');
+    p.append(make('strong', '', t(`places.${city}.${key}.name`)), make('span', '', t(`places.${city}.${key}.line`)));
+    return p;
+  }
+
+  function panel(title, ...children) {
+    const box = make('section', 'panel');
+    box.append(make('h2', '', t(title)), ...children);
+    return box;
+  }
+
+  function reading(box) {
+    box.setAttribute('data-answer-reading', '');
+    return box;
+  }
+
+  function renderCore(r) {
+    const box = reading(make('div', 'core'));
+    box.append(make('p', 'core-line', t(`read.core.${r.core}`)), make('p', '', t(`read.clear.${r.splits}`)));
+    return box;
+  }
+
+  function renderDay(r) {
+    const city = CITY[mine];
+    const advice = (q) => make('p', '', t(`read.q${q + 1}.${given[q]}`));
+    const part = (title, ...children) => {
+      const box = make('div', 'day-part');
+      box.append(make('h3', '', t(title)), ...children);
+      return box;
+    };
+    return reading(panel('read.day',
+      part('read.morning', place(city, given[1]), quote(1), advice(0), quote(0)),
+      part('read.noon', advice(2), quote(2), advice(5), quote(5), advice(6), quote(6)),
+      part('read.evening', place(city, r.evening), advice(4), quote(4))));
+  }
+
+  function renderAlmost(r) {
+    const picture = make('div', 'buddy-city');
+    picture.innerHTML = scene(r.almost.type);
+    picture.firstChild.setAttribute('aria-hidden', 'true');
+    const label = make('div');
+    label.append(make('strong', '', t(`results.${r.almost.type}.name`)), make('span', '', `${mine} → ${r.almost.type}`));
+    picture.append(label);
+    return reading(panel('read.almost', picture, make('p', '', t(r.almost.tie ? 'read.tie' : 'read.close')),
+      make('h3', '', t('read.there')), place(CITY[r.almost.type], given[1])));
+  }
+
+  function renderOdd(r) {
+    if (!r.odd) return reading(panel('read.odd', make('p', '', t('read.aligned'))));
+    return reading(panel('read.odd', quote(r.odd.question), make('p', '', t(`read.split.${r.odd.key}`))));
+  }
+
+  function renderWhy(r) {
+    const box = panel('read.why', make('p', 'story', t(`results.${mine}.description`)));
+    if (!r) return box;
+    const more = reading(make('details', 'score'));
+    more.append(make('summary', '', t('read.score')));
+    r.axes.forEach((a) => {
+      const row = make('div', 'score-row');
+      const head = make('p', 'score-head');
+      head.append(make('b', '', `${a.axis[0]} ${a.total[0]} : ${a.total[1]} ${a.axis[1]}`),
+        make('span', '', t(!a.split ? 'read.same' : a.gap ? 'read.near' : 'read.even')));
+      row.append(head, ...a.questions.map((q) => quote(q, `${a.axis[window.MBTI_CITY_READING.side(given[q])]} +${points(given[q])}`)));
+      more.append(row);
+    });
+    box.append(more);
+    return box;
+  }
+
+  // Four letters without answers: say so and offer the questions.
+  function renderNoAnswers() {
+    const go = make('button', 'btn primary', t('read.noBtn'));
+    go.id = 'answer-btn';
+    go.type = 'button';
+    go.addEventListener('click', startQuestions);
+    return panel('read.noTitle', make('p', '', t('read.noText')), go);
+  }
+
   function renderResult() {
+    const r = given && read(given);
     const card = make('article', 'postcard');
     card.innerHTML = scene(mine);
     card.firstChild.setAttribute('aria-hidden', 'true');
     const text = make('div', 'postcard-text');
-    text.append(make('p', 'eyebrow', t('v2.eyebrow')), make('h1', '', t(`results.${mine}.name`)), make('div', 'postmark', mine), make('p', 'tagline', t(`results.${mine}.tagline`)));
+    text.append(make('p', 'eyebrow', t('v2.eyebrow')), make('h1', '', t(`results.${mine}.name`)), make('div', 'postmark', mine));
+    if (r) text.append(renderCore(r));
     card.append(text);
 
     const actions = make('div', 'actions');
@@ -143,9 +223,10 @@
     save.addEventListener('click', savePostcard);
     actions.append(send, save);
 
-    const how = make('section', 'panel');
-    how.append(make('h2', '', t('v2.how')), rows([...mine].map((l) => [l, t(`v2.${l}`)])));
-    $('result-container').replaceChildren(card, make('p', 'story', t(`results.${mine}.description`)), actions, how);
+    const parts = r
+      ? [renderDay(r), ...(r.almost ? [renderAlmost(r)] : []), renderOdd(r), reading(panel('read.packTitle', make('p', '', t(`read.pack.${r.pack}`)), quote(3), quote(7))), renderWhy(r)]
+      : [renderNoAnswers(), renderWhy(null), panel('v2.how', rows([...mine].map((l) => [l, t(`v2.${l}`)])))];
+    $('result-container').replaceChildren(card, actions, ...parts);
     renderLetters($('buddy-letters'), buddy, renderBuddy);
     renderBuddy();
     renderCities();
@@ -228,7 +309,8 @@
     const lines = [''];
     parts.forEach((part) => {
       const next = lines[lines.length - 1] + part;
-      if (ctx.measureText(next.trimEnd()).width > width && lines[lines.length - 1]) lines.push(part); else lines[lines.length - 1] = next;
+      // Closing marks stay on the line they end.
+      if (ctx.measureText(next.trimEnd()).width > width && lines[lines.length - 1] && !/^[、。，！？：；」）]$/.test(part)) lines.push(part); else lines[lines.length - 1] = next;
     });
     return lines.map((l) => l.trim());
   }
@@ -258,10 +340,16 @@
     do { size -= 4; x.font = `800 ${size}px ${family}`; } while (x.measureText(name).width > 640 && size > 40);
     x.fillText(name, 104, 850);
     x.fillStyle = '#54283A'; x.font = '600 38px system-ui, sans-serif';
-    let y = 930;
-    wrapText(x, t(`results.${mine}.tagline`), 660).slice(0, 2).forEach((line) => { x.fillText(line, 104, y); y += 52; });
-    y = Math.max(y + 24, 1010); x.font = '400 32px system-ui, sans-serif';
-    wrapText(x, t(`v2.${mine[0]}`), 870).slice(0, 3).forEach((line) => { x.fillText(line, 104, y); y += 48; });
+    let y = 965;
+    const r = given && read(given);
+    x.font = '400 36px system-ui, sans-serif';
+    wrapText(x, t(r ? `read.core.${r.core}` : `v2.${mine[0]}`), 870).forEach((line) => { x.fillText(line, 104, y); y += 50; });
+    if (r) {
+      const stops = [given[1], r.evening].map((k) => t(`places.${CITY[mine]}.${k}.name`)).join(' → ');
+      size = 34;
+      do { size -= 2; x.font = `700 ${size}px system-ui, sans-serif`; } while (x.measureText(stops).width > 870 && size > 18);
+      x.fillText(stops, 104, y + 10);
+    }
     x.fillStyle = '#A81236'; x.font = '700 34px system-ui, sans-serif'; x.fillText('dopabrain.com/mbti-city', 104, 1230);
     return c;
   }
@@ -283,31 +371,40 @@
     } catch (e) { console.warn('postcard', e); }
   }
 
+  // Nothing of the last round may survive: not the answers, not the text and picture made from them.
+  function clearRound() {
+    answers = []; index = 0; locked = false; mine = ''; given = null;
+    $('result-container').replaceChildren();
+    $('card-image').removeAttribute('src');
+  }
+
+  function startQuestions() {
+    clearRound();
+    history.pushState({ step: 0 }, '');
+    renderQuestion(false);
+    show('question-screen');
+    track('mbti_city_start');
+  }
+
   function init() {
     const known = ['', '', '', ''];
-    $('start-btn').addEventListener('click', () => {
-      answers = []; index = 0; locked = false;
-      history.pushState({ step: 0 }, '');
-      renderQuestion(false);
-      show('question-screen');
-      track('mbti_city_start');
-    });
+    $('start-btn').addEventListener('click', startQuestions);
     $('know-btn').addEventListener('click', () => {
       const open = $('know-panel').hidden;
       $('know-panel').hidden = !open;
       $('know-btn').setAttribute('aria-expanded', String(open));
     });
     renderLetters($('know-letters'), known, () => { $('know-go').disabled = known.includes(''); });
-    $('know-go').addEventListener('click', () => { track('mbti_city_known_type'); openResult(known.join('')); });
+    $('know-go').addEventListener('click', () => { track('mbti_city_known_type'); clearRound(); openResult(known.join(''), null); });
     // Each step is one history entry, so the phone's back button goes to the previous question.
     $('back-btn').addEventListener('click', () => { if (!locked) history.back(); });
     window.addEventListener('popstate', (event) => {
       const step = event.state && event.state.step;
-      if (step === 'result' && mine) { show('result-screen'); return; }
+      if (step === 'result' && mine) { renderResult(); show('result-screen'); return; }
       if (typeof step === 'number' && answers.length >= step) { index = step; renderQuestion(false); show('question-screen'); return; }
       show('start-screen');
     });
-    $('retry-btn').addEventListener('click', () => show('start-screen'));
+    $('retry-btn').addEventListener('click', () => { clearRound(); show('start-screen'); });
     $('card-close').addEventListener('click', () => $('card-dialog').close());
     document.querySelectorAll('[data-target-slug]').forEach((a) => a.addEventListener('click', () => track('mbti_city_related_click', { target_slug: a.dataset.targetSlug })));
 

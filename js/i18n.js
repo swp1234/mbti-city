@@ -31,7 +31,7 @@
 
       async loadTranslations(lang) {
         try {
-          const res = await fetch(`js/locales/${lang}.json`);
+          const res = await fetch(`js/locales/${lang}.json?v=20261225b`);
           if (!res.ok) throw new Error(`HTTP ${res.status}`);
           this.translations = await res.json();
         } catch (e) {
