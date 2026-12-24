@@ -12,13 +12,10 @@
   },
   "app": {
     "title": "MBTI Stadt-Test - Finde deine Stadt",
-    "subtitle": "Welche Stadt passt zu deinem MBTI?",
     "startDesc": "Beantworte 8 Reiseszenario-Fragen und entdecke deine MBTI-Stadt!",
     "startBtn": "Entdecke meine Stadt",
     "questionLabel": "Frage",
-    "retryBtn": "Nochmal",
-    "sampleQuestion": "Beispielfrage",
-    "sampleQuestionText": "Du bist gerade in einer neuen Stadt angekommen. Wie erkundest du sie?"
+    "retryBtn": "Nochmal"
   },
   "questions": {
     "q1": {
@@ -332,13 +329,22 @@
     "moreTests": "Mehr entdecken"
   },
   "related": {
-    "mbtiCoffee": "MBTI Kaffee",
-    "mbtiLove": "MBTI Liebes-Match",
-    "mbtiCareer": "MBTI Karriere",
-    "emotionIceberg": "Emotions-Eisberg",
-    "burnoutTest": "Burnout-Test",
-    "stressResponse": "Stressreaktion",
-    "anxietyType": "Angsttyp"
+    "mbti_love": {
+      "name": "MBTI Liebes-Match",
+      "line": "Was ist dein Liebesstil?"
+    },
+    "attachment_style": {
+      "name": "Bindungsstil",
+      "line": "Bindungsstil-Test"
+    },
+    "animal_personality": {
+      "name": "Tier-Persönlichkeitstest",
+      "line": "Finde dein inneres Tier"
+    },
+    "kpop_position": {
+      "name": "K-POP Positionstest",
+      "line": "Was ist deine Idol-Position?"
+    }
   },
   "head": {
     "title": "MBTI-Stadt-Test | DopaBrain",
@@ -348,5 +354,47 @@
     "title": "Wie acht Antworten zu einer von 16 Städten führen",
     "p1": "Zu jedem Buchstabenpaar gibt es zwei Fragen: wie du erkundest und Abende verbringst (E/I), was dir auffällt (S/N), wie du entscheidest (T/F) und wie du planst (J/P). Die vier Buchstaben führen zu einer von 16 Städten.",
     "p2": "Nimm das Ergebnis als Gesprächsstoff fürs Reisen, nicht als Umzugstipp. Vergleiche mit deiner Reisebegleitung: Plant ihr unterschiedlich, klärt früh, was gebucht wird und was offen bleibt."
+  },
+  "v2": {
+    "know": "Ich kenne meine vier Buchstaben schon",
+    "show": "Meine Stadt zeigen",
+    "back": "Vorherige Frage",
+    "eyebrow": "Deine Stadt",
+    "how": "So reist du",
+    "E": "Unter Menschen tankst du auf. Sprich früh mit Einheimischen und plane einen lebhaften Abend ein.",
+    "I": "Ruhe gehört zur Reise. Halte dir einen langsamen Morgen oder einen Spaziergang allein frei.",
+    "S": "Du merkst dir Einzelheiten: Märkte, Essen, alte Straßen. Geh dorthin, wo du anfassen und probieren kannst.",
+    "N": "Du folgst Ideen und Stimmungen. Lass Platz für eine Galerie, ein Wandbild oder eine schräge Gasse.",
+    "T": "Du vergleichst, bevor du wählst. Bewertungen, Preise und Wege geben dir Ruhe.",
+    "F": "Du wählst nach Gefühl. Ein Lieblingsort zieht dich mehr an als der bestbewertete.",
+    "J": "Mit Plan kannst du entspannen. Buche, was sein muss, und notiere die Reihenfolge.",
+    "P": "Du magst Ungeplantes. Lege pro Tag eine Sache fest und lass den Rest offen.",
+    "buddy": "Mit wem reist du?",
+    "lead": "Wähle die vier Buchstaben der anderen Person. Du siehst, wo ihr zusammenpasst und was ihr vorher klären solltet.",
+    "score": "{n} von 4 Buchstaben gleich",
+    "their": "Die Stadt der anderen Person",
+    "sEI": "Ihr braucht ähnlich viel Gesellschaft und Ruhe, Abende sind schnell abgemacht.",
+    "dEI": "Eine Person will Gesellschaft, die andere Ruhe. Plant einen Abend getrennt.",
+    "sSN": "Euch fallen dieselben Dinge auf, Ziele sind schnell gewählt.",
+    "dSN": "Eine Person sucht Essen und Geschichte, die andere Kunst und Neues. Wählt das Viertel abwechselnd.",
+    "sTF": "Ihr entscheidet auf dieselbe Art, beim Abendessen gibt es wenig Diskussion.",
+    "dTF": "Eine Person liest Bewertungen, die andere folgt der Stimmung. Teilt euch Mittag- und Abendessen auf.",
+    "sJP": "Ihr seid euch einig, wie viel ihr plant.",
+    "dJP": "Eine Person will einen Zeitplan, die andere Freiheit. Bucht das Wichtigste zusammen und lasst den halben Tag offen.",
+    "send": "An Freunde schicken",
+    "save": "Als Postkarte speichern",
+    "hold": "Zum Speichern das Bild gedrückt halten.",
+    "close": "Schließen",
+    "next": "Probier als Nächstes",
+    "all": "Alle 16 Städte ansehen",
+    "home": "Alle DopaBrain-Tests",
+    "letters": "Deine vier Buchstaben"
+  },
+  "note": {
+    "title": "Spielerische Zuordnung, keine Diagnose",
+    "text": "Diese unabhängige Aktivität ist kein offizieller MBTI-Test und bestimmt nicht, wo du leben solltest. Sie ordnet nur deine acht Antworten einer Stadtgeschichte zu.",
+    "rule": "Regel: Je zwei Fragen bewerten E/I, S/N, T/F und J/P. Die höhere Seite bildet das Ergebnis; Gleichstände nutzen E, S, T und J.",
+    "resultTitle": "Ergebnis richtig einordnen",
+    "resultText": "Die Stadt ist ein kreatives Etikett für deine Antworten, keine psychologische, Umzugs- oder Reiseberatung."
   }
 }

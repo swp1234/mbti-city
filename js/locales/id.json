@@ -12,13 +12,10 @@
   },
   "app": {
     "title": "Tes Kota MBTI - Temukan Kotamu",
-    "subtitle": "Kota mana yang cocok dengan MBTI Anda?",
     "startDesc": "Jawab 8 pertanyaan skenario perjalanan untuk menemukan kota MBTI Anda!",
     "startBtn": "Temukan Kota Saya",
     "questionLabel": "Pertanyaan",
-    "retryBtn": "Coba Lagi",
-    "sampleQuestion": "Contoh Pertanyaan",
-    "sampleQuestionText": "Kamu baru tiba di kota baru. Bagaimana cara kamu menjelajah?"
+    "retryBtn": "Coba Lagi"
   },
   "questions": {
     "q1": {
@@ -332,13 +329,22 @@
     "moreTests": "Jelajahi lagi"
   },
   "related": {
-    "mbtiCoffee": "Kopi MBTI",
-    "mbtiLove": "Kecocokan Cinta MBTI",
-    "mbtiCareer": "Karier MBTI",
-    "emotionIceberg": "Gunung es emosi",
-    "burnoutTest": "Tes Burnout",
-    "stressResponse": "Respons Stres",
-    "anxietyType": "Tipe Kecemasan"
+    "mbti_love": {
+      "name": "Tes Cinta MBTI",
+      "line": "Apa gaya cintamu?"
+    },
+    "attachment_style": {
+      "name": "Gaya Kelekatan",
+      "line": "Tes gaya kelekatan"
+    },
+    "animal_personality": {
+      "name": "Tes Kepribadian Hewan",
+      "line": "Temukan hewan batin Anda"
+    },
+    "kpop_position": {
+      "name": "Tes Posisi K-POP",
+      "line": "Apa posisi idolmu?"
+    }
   },
   "head": {
     "title": "Tes Kota MBTI | DopaBrain",
@@ -348,5 +354,47 @@
     "title": "Bagaimana delapan jawaban menuju satu dari 16 kota",
     "p1": "Ada dua pertanyaan untuk tiap pasangan huruf: cara menjelajah dan menghabiskan malam (E/I), hal yang menarik perhatian (S/N), cara memutuskan (T/F), dan cara merencanakan (J/P). Empat huruf itu mengarah ke satu dari 16 kota.",
     "p2": "Anggap hasilnya bahan obrolan perjalanan, bukan saran pindah. Bandingkan jawaban dengan teman seperjalanan: jika cara merencanakan berbeda, sepakati lebih awal apa yang dipesan dan apa yang dibiarkan bebas."
+  },
+  "v2": {
+    "know": "Aku sudah tahu empat hurufku",
+    "show": "Lihat kotaku",
+    "back": "Pertanyaan sebelumnya",
+    "eyebrow": "Kotamu",
+    "how": "Caramu bepergian",
+    "E": "Kamu bersemangat saat bersama orang lain. Kenalan dengan warga setempat dan siapkan satu malam yang ramai.",
+    "I": "Waktu tenang juga bagian dari perjalanan. Sisakan pagi yang santai atau jalan sendirian.",
+    "S": "Kamu ingat hal-hal kecil: pasar, makanan, jalan tua. Pergilah ke tempat yang bisa disentuh dan dicicipi.",
+    "N": "Kamu mengikuti ide dan suasana. Sisakan waktu untuk galeri, mural, atau gang yang unik.",
+    "T": "Kamu membandingkan sebelum memilih. Cek ulasan, harga, dan rute agar tenang.",
+    "F": "Kamu memilih dengan perasaan. Tempat favorit seseorang lebih menarik daripada yang ratingnya tertinggi.",
+    "J": "Rencana membuatmu santai. Pesan tempat wajib dan catat urutannya.",
+    "P": "Kamu menikmati hal tak terduga. Tentukan satu hal per hari dan biarkan sisanya kosong.",
+    "buddy": "Kamu pergi dengan siapa?",
+    "lead": "Pilih empat hurufnya untuk melihat kecocokan kalian dan apa yang perlu disepakati sebelum berangkat.",
+    "score": "{n} dari 4 huruf sama",
+    "their": "Kotanya",
+    "sEI": "Kebutuhan kalian akan keramaian dan ketenangan mirip, jadi rencana malam mudah disepakati.",
+    "dEI": "Yang satu ingin ramai, yang lain ingin tenang. Coba satu malam terpisah.",
+    "sSN": "Hal yang menarik perhatian kalian sama, jadi cepat memilih tujuan.",
+    "dSN": "Yang satu mencari makanan dan sejarah, yang lain seni dan hal baru. Bergantianlah memilih kawasan.",
+    "sTF": "Cara kalian memilih sama, jadi soal makan malam jarang berdebat.",
+    "dTF": "Yang satu membaca ulasan, yang lain mengikuti suasana. Bagi tugas memilih makan siang dan malam.",
+    "sJP": "Kalian sepakat soal seberapa banyak rencana.",
+    "dJP": "Yang satu ingin jadwal, yang lain ingin bebas. Pesan tempat wajib bersama dan kosongkan separuh hari.",
+    "send": "Kirim ke teman",
+    "save": "Simpan sebagai kartu pos",
+    "hold": "Tekan lama gambar untuk menyimpannya.",
+    "close": "Tutup",
+    "next": "Coba salah satu ini",
+    "all": "Lihat semua 16 kota",
+    "home": "Semua tes DopaBrain",
+    "letters": "Empat hurufmu"
+  },
+  "note": {
+    "title": "Pencocokan untuk hiburan, bukan diagnosis",
+    "text": "Aktivitas independen ini bukan tes MBTI resmi dan tidak menentukan tempat tinggalmu. Aktivitas ini hanya mengubah delapan pilihanmu menjadi cerita kota.",
+    "rule": "Aturan: dua pertanyaan menilai tiap sumbu E/I, S/N, T/F, dan J/P. Sisi tertinggi membentuk hasil; seri memakai E, S, T, dan J.",
+    "resultTitle": "Pahami batas hasil",
+    "resultText": "Kota ini hanya label kreatif untuk jawabanmu, bukan saran psikologis, pindah tempat, atau perjalanan."
   }
 }

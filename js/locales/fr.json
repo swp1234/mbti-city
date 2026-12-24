@@ -12,13 +12,10 @@
   },
   "app": {
     "title": "Test MBTI Ville - Trouvez votre ville",
-    "subtitle": "Quelle ville correspond à votre MBTI ?",
     "startDesc": "Répondez à 8 questions de scénarios de voyage pour découvrir votre ville MBTI !",
     "startBtn": "Découvre ta ville",
     "questionLabel": "Question",
-    "retryBtn": "Réessayer",
-    "sampleQuestion": "Exemple de question",
-    "sampleQuestionText": "Tu viens d'arriver dans une nouvelle ville. Comment l'explores-tu ?"
+    "retryBtn": "Réessayer"
   },
   "questions": {
     "q1": {
@@ -332,13 +329,22 @@
     "moreTests": "Explorer plus"
   },
   "related": {
-    "mbtiCoffee": "Café MBTI",
-    "mbtiLove": "Compatibilité MBTI",
-    "mbtiCareer": "Carrière MBTI",
-    "emotionIceberg": "Iceberg émotionnel",
-    "burnoutTest": "Test de Burnout",
-    "stressResponse": "Réponse au Stress",
-    "anxietyType": "Type d'Anxiété"
+    "mbti_love": {
+      "name": "Test Amour MBTI",
+      "line": "Quel est votre style amoureux ?"
+    },
+    "attachment_style": {
+      "name": "Style d'Attachement",
+      "line": "Test de style d'attachement"
+    },
+    "animal_personality": {
+      "name": "Test de Personnalité Animale",
+      "line": "Trouvez votre animal intérieur"
+    },
+    "kpop_position": {
+      "name": "Test Position K-POP",
+      "line": "Quelle est votre position d'idol ?"
+    }
   },
   "head": {
     "title": "Test Ville MBTI | DopaBrain",
@@ -348,5 +354,47 @@
     "title": "Comment huit réponses mènent à l’une des 16 villes",
     "p1": "Deux questions portent sur chaque paire de lettres : votre façon d’explorer et de passer la soirée (E/I), ce qui attire votre regard (S/N), votre façon de décider (T/F) et de planifier (J/P). Les quatre lettres désignent l’une des 16 villes.",
     "p2": "Voyez-y un sujet de conversation de voyage, pas un conseil de déménagement. Comparez avec la personne qui vous accompagne : si vous planifiez différemment, décidez tôt de ce qu’il faut réserver et de ce qui reste libre."
+  },
+  "v2": {
+    "know": "Je connais déjà mes quatre lettres",
+    "show": "Voir ma ville",
+    "back": "Question précédente",
+    "eyebrow": "Votre ville",
+    "how": "Votre façon de voyager",
+    "E": "Les autres vous donnent de l’énergie. Parlez vite aux habitants et gardez une soirée animée.",
+    "I": "Le calme fait partie du voyage. Gardez une matinée lente ou une balade en solo.",
+    "S": "Vous retenez les détails : marchés, cuisine, vieilles rues. Allez là où l’on peut toucher et goûter.",
+    "N": "Vous suivez les idées et les ambiances. Gardez du temps pour une galerie, une fresque ou une ruelle étrange.",
+    "T": "Vous comparez avant de choisir. Avis, prix et trajets vous rassurent.",
+    "F": "Vous choisissez au ressenti. Le lieu préféré de quelqu’un vous attire plus que le mieux noté.",
+    "J": "Un plan vous permet de souffler. Réservez l’essentiel et notez l’ordre.",
+    "P": "Vous aimez l’imprévu. Fixez une chose par jour et laissez le reste libre.",
+    "buddy": "Avec qui partez-vous ?",
+    "lead": "Choisissez ses quatre lettres pour voir vos points communs et ce qu’il vaut mieux décider avant le départ.",
+    "score": "{n} lettres sur 4 en commun",
+    "their": "Sa ville",
+    "sEI": "Vous avez besoin de compagnie et de calme à parts semblables : les soirées se décident facilement.",
+    "dEI": "L’un veut du monde, l’autre du calme. Prévoyez une soirée chacun de son côté.",
+    "sSN": "Les mêmes choses attirent votre regard : les visites se choisissent vite.",
+    "dSN": "L’un cherche la cuisine et l’histoire, l’autre l’art et la nouveauté. Choisissez le quartier à tour de rôle.",
+    "sTF": "Vous choisissez de la même façon : le dîner se décide sans débat.",
+    "dTF": "L’un lit les avis, l’autre suit l’ambiance. À l’un le déjeuner, à l’autre le dîner.",
+    "sJP": "Vous êtes d’accord sur la part de préparation.",
+    "dJP": "L’un veut un programme, l’autre de la liberté. Réservez l’essentiel ensemble et laissez la moitié de la journée libre.",
+    "send": "Envoyer à un ami",
+    "save": "Enregistrer en carte postale",
+    "hold": "Appuyez longuement sur l’image pour l’enregistrer.",
+    "close": "Fermer",
+    "next": "Essayez ensuite",
+    "all": "Voir les 16 villes",
+    "home": "Tous les tests DopaBrain",
+    "letters": "Vos quatre lettres"
+  },
+  "note": {
+    "title": "Une association ludique, pas un diagnostic",
+    "text": "Cette activité indépendante n’est pas un test MBTI officiel et ne peut pas décider où vivre. Elle transforme seulement vos huit choix en récit urbain.",
+    "rule": "Règle : deux questions notent chaque axe E/I, S/N, T/F et J/P. Le côté le plus élevé gagne ; les égalités utilisent E, S, T et J.",
+    "resultTitle": "Gardez le résultat en contexte",
+    "resultText": "La ville est une étiquette créative pour vos réponses, pas un conseil psychologique, de déménagement ou de voyage."
   }
 }

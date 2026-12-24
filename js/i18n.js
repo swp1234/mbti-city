@@ -3,7 +3,7 @@
   'use strict';
   try {
     const SUPPORTED_LANGS = ['ko','en','zh','hi','ru','ja','es','pt','id','tr','de','fr'];
-    const DEFAULT_LANG = 'ko';
+    const DEFAULT_LANG = 'en';
 
     const i18n = {
       translations: {},
@@ -52,6 +52,7 @@
       },
 
       applyTranslations() {
+        document.querySelectorAll('[data-i18n-label]').forEach(el => el.setAttribute('aria-label', this.t(el.dataset.i18nLabel)));
         document.querySelectorAll('[data-i18n]').forEach(el => {
           const key = el.getAttribute('data-i18n');
           const text = this.t(key);

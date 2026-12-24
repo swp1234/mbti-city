@@ -12,13 +12,10 @@
   },
   "app": {
     "title": "MBTI City Match Test - Find Your Perfect City",
-    "subtitle": "Which city matches your MBTI?",
     "startDesc": "Answer 8 travel scenario questions to discover your MBTI city match!",
     "startBtn": "Discover My City",
     "questionLabel": "Question",
-    "retryBtn": "Try Again",
-    "sampleQuestion": "Sample Question",
-    "sampleQuestionText": "You've just arrived in a new city. How do you explore?"
+    "retryBtn": "Try Again"
   },
   "questions": {
     "q1": {
@@ -325,13 +322,22 @@
     "moreTests": "Explore More"
   },
   "related": {
-    "mbtiCoffee": "MBTI Coffee",
-    "mbtiLove": "MBTI Love Match",
-    "mbtiCareer": "MBTI Career",
-    "emotionIceberg": "Emotion Iceberg",
-    "burnoutTest": "Burnout Test",
-    "stressResponse": "Stress Response",
-    "anxietyType": "Anxiety Type"
+    "mbti_love": {
+      "name": "MBTI Love Match",
+      "line": "What's your love style?"
+    },
+    "attachment_style": {
+      "name": "Attachment Style",
+      "line": "Attachment style test"
+    },
+    "animal_personality": {
+      "name": "Animal Personality Test",
+      "line": "Find your inner animal"
+    },
+    "kpop_position": {
+      "name": "K-POP Position Test",
+      "line": "What's your idol position?"
+    }
   },
   "share": {
     "title": "Share Your Results",
@@ -348,5 +354,47 @@
     "title": "How eight answers become one of 16 cities",
     "p1": "Two questions cover each pair of letters: how you explore and spend evenings (E or I), what catches your eye (S or N), how you decide (T or F) and how you plan (J or P). The four letters point to one of 16 cities.",
     "p2": "Use the match as a travel conversation, not a relocation plan. Compare your answers with the person you travel with: a difference on the planning questions is a good reason to agree early on what to book and what to leave open."
+  },
+  "v2": {
+    "know": "I already know my four letters",
+    "show": "Show my city",
+    "back": "Previous question",
+    "eyebrow": "Your city",
+    "how": "How you travel",
+    "E": "You recharge around people. Meet locals early and keep one lively evening.",
+    "I": "Quiet time is part of the trip. Leave a slow morning or a solo walk open.",
+    "S": "You remember details: markets, food, old streets. Go where you can touch and taste.",
+    "N": "You follow ideas and moods. Leave room for a gallery, a mural or an odd side street.",
+    "T": "You compare before you choose. Reviews, prices and routes calm you down.",
+    "F": "You choose by feeling. A place someone loves beats the top-rated one.",
+    "J": "A plan lets you relax. Book the must-sees and write down the order.",
+    "P": "You enjoy the unplanned. Fix one thing a day and leave the rest open.",
+    "buddy": "Who are you travelling with?",
+    "lead": "Choose their four letters to see where you match and what to settle before you go.",
+    "score": "{n} of 4 letters in common",
+    "their": "Their city",
+    "sEI": "You need company and quiet in similar amounts, so evenings are easy to agree on.",
+    "dEI": "One of you wants company, the other wants quiet. Plan one evening apart.",
+    "sSN": "The same things catch your eye, so choosing sights is quick.",
+    "dSN": "One looks for food and history, the other for art and new ideas. Take turns picking the area.",
+    "sTF": "You choose places in the same way, so dinner needs little debate.",
+    "dTF": "One checks reviews, the other follows the mood. Let one pick lunch and the other dinner.",
+    "sJP": "You agree on how much to plan.",
+    "dJP": "One wants a schedule, the other wants freedom. Book the must-sees together and leave half of each day open.",
+    "send": "Send to a friend",
+    "save": "Save as a postcard",
+    "hold": "Press and hold the picture to save it.",
+    "close": "Close",
+    "next": "Try one of these next",
+    "all": "See all 16 cities",
+    "home": "All DopaBrain tests",
+    "letters": "Your four letters"
+  },
+  "note": {
+    "title": "Playful match, not a diagnosis",
+    "text": "This independent activity is not an official MBTI assessment and cannot determine where you should live. It maps only the eight choices you make here.",
+    "rule": "Rule: two questions score each E/I, S/N, T/F and J/P axis. The higher side forms the four-letter result; ties use E, S, T and J.",
+    "resultTitle": "Keep the result in context",
+    "resultText": "This city is a creative label for your answers, not psychological, relocation or travel advice."
   }
 }

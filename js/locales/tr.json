@@ -12,13 +12,10 @@
   },
   "app": {
     "title": "MBTI Şehir Testi - Şehrinizi Bulun",
-    "subtitle": "Hangi şehir MBTI'nizle eşleşiyor?",
     "startDesc": "MBTI şehir eşleşmenizi keşfetmek için 8 seyahat senaryosu sorusunu cevaplayın!",
     "startBtn": "Şehrimi Keşfet",
     "questionLabel": "Soru",
-    "retryBtn": "Tekrar Dene",
-    "sampleQuestion": "Örnek Soru",
-    "sampleQuestionText": "Yeni bir şehre vardın. Nasıl keşfedersin?"
+    "retryBtn": "Tekrar Dene"
   },
   "questions": {
     "q1": {
@@ -332,13 +329,22 @@
     "moreTests": "Daha fazla keşfet"
   },
   "related": {
-    "mbtiCoffee": "MBTI Kahve",
-    "mbtiLove": "MBTI Aşk Uyumu",
-    "mbtiCareer": "MBTI Kariyer",
-    "emotionIceberg": "Duygu buzdağı",
-    "burnoutTest": "Tükenmişlik Testi",
-    "stressResponse": "Stres Tepkisi",
-    "anxietyType": "Kaygı Tipi"
+    "mbti_love": {
+      "name": "MBTI Aşk Testi",
+      "line": "Aşk tarzın ne?"
+    },
+    "attachment_style": {
+      "name": "Bağlanma Stili",
+      "line": "Bağlanma stili testi"
+    },
+    "animal_personality": {
+      "name": "Hayvan Kişilik Testi",
+      "line": "İç hayvanınızı bulun"
+    },
+    "kpop_position": {
+      "name": "K-POP Pozisyon Testi",
+      "line": "İdol pozisyonun ne?"
+    }
   },
   "head": {
     "title": "MBTI Şehir Testi | DopaBrain",
@@ -348,5 +354,47 @@
     "title": "Sekiz yanıt 16 şehirden birine nasıl ulaşır",
     "p1": "Her harf çifti için iki soru vardır: şehri nasıl keşfedip akşamı nasıl geçirdiğiniz (E/I), neyin dikkatinizi çektiği (S/N), nasıl karar verdiğiniz (T/F) ve nasıl plan yaptığınız (J/P). Dört harf 16 şehirden birini gösterir.",
     "p2": "Sonucu taşınma önerisi değil, seyahat sohbeti olarak görün. Yol arkadaşınızla yanıtları karşılaştırın: planlamada ayrışıyorsanız neyin ayrılacağını, neyin açık kalacağını baştan konuşun."
+  },
+  "v2": {
+    "know": "Dört harfimi zaten biliyorum",
+    "show": "Şehrimi göster",
+    "back": "Önceki soru",
+    "eyebrow": "Senin şehrin",
+    "how": "Nasıl geziyorsun",
+    "E": "İnsanlarla birlikteyken enerji topluyorsun. Yerel halkla erken tanış ve bir akşamı hareketli geçir.",
+    "I": "Sessizlik de gezinin parçası. Yavaş bir sabaha ya da tek başına bir yürüyüşe yer bırak.",
+    "S": "Ayrıntıları hatırlarsın: pazarlar, yemekler, eski sokaklar. Dokunup tadabileceğin yerlere git.",
+    "N": "Fikirlerin ve havanın peşinden gidersin. Bir galeriye, duvar resmine ya da ilginç bir sokağa zaman bırak.",
+    "T": "Seçmeden önce karşılaştırırsın. Yorumlara, fiyatlara ve yola bakmak seni rahatlatır.",
+    "F": "Hissederek seçersin. Birinin çok sevdiği yer, en yüksek puanlı yerden daha çekicidir.",
+    "J": "Plan yapınca rahatlarsın. Mutlaka görülecek yerleri ayırt ve sırasını yaz.",
+    "P": "Beklenmedik şeyleri seversin. Günde tek bir şey belirle, gerisini boş bırak.",
+    "buddy": "Kiminle geziyorsun?",
+    "lead": "Onun dört harfini seç; nerede uyuştuğunuzu ve yola çıkmadan neyi konuşmanız gerektiğini gör.",
+    "score": "4 harften {n} tanesi ortak",
+    "their": "Onun şehri",
+    "sEI": "Kalabalığa ve sessizliğe ihtiyacınız benzer, akşamları kararlaştırmak kolay.",
+    "dEI": "Biriniz kalabalık, diğeriniz sessizlik istiyor. Bir akşamı ayrı geçirin.",
+    "sSN": "Aynı şeyler dikkatinizi çekiyor, gezilecek yerleri çabuk seçersiniz.",
+    "dSN": "Biriniz yemek ve tarih, diğeriniz sanat ve yenilik arıyor. Semti sırayla seçin.",
+    "sTF": "Aynı şekilde karar veriyorsunuz, akşam yemeği pek tartışma çıkarmaz.",
+    "dTF": "Biriniz yorumlara bakıyor, diğeriniz havaya uyuyor. Öğle yemeğini biri, akşamı diğeri seçsin.",
+    "sJP": "Ne kadar plan yapılacağı konusunda anlaşıyorsunuz.",
+    "dJP": "Biriniz program, diğeriniz özgürlük istiyor. Mutlaka görülecekleri birlikte ayırtın, günün yarısını boş bırakın.",
+    "send": "Arkadaşına gönder",
+    "save": "Kartpostal olarak kaydet",
+    "hold": "Kaydetmek için resme basılı tut.",
+    "close": "Kapat",
+    "next": "Sırada bunlardan biri olsun",
+    "all": "16 şehrin hepsini gör",
+    "home": "Tüm DopaBrain testleri",
+    "letters": "Dört harfin"
+  },
+  "note": {
+    "title": "Eğlencelik eşleşme, tanı değil",
+    "text": "Bu bağımsız etkinlik resmi bir MBTI değerlendirmesi değildir ve nerede yaşayacağınıza karar veremez. Yalnızca sekiz seçiminizi bir şehir hikâyesine dönüştürür.",
+    "rule": "Kural: E/I, S/N, T/F ve J/P eksenlerinin her biri iki soruyla puanlanır. Yüksek taraf sonucu oluşturur; eşitlikte E, S, T ve J kullanılır.",
+    "resultTitle": "Sonucu bağlamında tutun",
+    "resultText": "Şehir, yanıtlarınız için yaratıcı bir etikettir; psikolojik, taşınma veya seyahat tavsiyesi değildir."
   }
 }

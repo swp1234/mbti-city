@@ -12,13 +12,10 @@
   },
   "app": {
     "title": "Teste MBTI de Cidades - Encontre sua cidade",
-    "subtitle": "Qual cidade do mundo combina com seu MBTI?",
     "startDesc": "Responda 8 perguntas de viagem e descubra sua cidade MBTI!",
     "startBtn": "Descubra sua cidade",
     "questionLabel": "Pergunta",
-    "retryBtn": "Tentar novamente",
-    "sampleQuestion": "Exemplo de pergunta",
-    "sampleQuestionText": "Você acabou de chegar a uma cidade nova. Como explora?"
+    "retryBtn": "Tentar novamente"
   },
   "questions": {
     "q1": {
@@ -332,13 +329,22 @@
     "moreTests": "Explorar mais"
   },
   "related": {
-    "mbtiCoffee": "Café MBTI",
-    "mbtiLove": "Combinação MBTI",
-    "mbtiCareer": "Carreira MBTI",
-    "emotionIceberg": "Iceberg emocional",
-    "burnoutTest": "Teste de Burnout",
-    "stressResponse": "Resposta ao Estresse",
-    "anxietyType": "Tipo de Ansiedade"
+    "mbti_love": {
+      "name": "Teste de Amor MBTI",
+      "line": "Qual é seu estilo de amor?"
+    },
+    "attachment_style": {
+      "name": "Estilo de Apego",
+      "line": "Teste de estilo de apego"
+    },
+    "animal_personality": {
+      "name": "Teste de Personalidade Animal",
+      "line": "Encontre seu animal interior"
+    },
+    "kpop_position": {
+      "name": "Teste de Posição K-POP",
+      "line": "Qual é sua posição de idol?"
+    }
   },
   "head": {
     "title": "Teste de Cidade MBTI | DopaBrain",
@@ -348,5 +354,47 @@
     "title": "Como oito respostas levam a uma de 16 cidades",
     "p1": "Há duas perguntas para cada par de letras: como você explora e passa a noite (E/I), o que chama sua atenção (S/N), como decide (T/F) e como planeja (J/P). As quatro letras apontam para uma de 16 cidades.",
     "p2": "Use o resultado como conversa de viagem, não como conselho de mudança. Compare com quem viaja com você: se vocês diferem no planejamento, combinem cedo o que reservar e o que deixar livre."
+  },
+  "v2": {
+    "know": "Já sei as minhas quatro letras",
+    "show": "Ver minha cidade",
+    "back": "Pergunta anterior",
+    "eyebrow": "Sua cidade",
+    "how": "Seu jeito de viajar",
+    "E": "Você ganha energia com gente. Converse cedo com moradores e reserve uma noite animada.",
+    "I": "O silêncio faz parte da viagem. Deixe livre uma manhã lenta ou um passeio a sós.",
+    "S": "Você lembra dos detalhes: mercados, comida, ruas antigas. Vá aonde dá para tocar e provar.",
+    "N": "Você segue ideias e climas. Deixe espaço para uma galeria, um mural ou uma rua diferente.",
+    "T": "Você compara antes de escolher. Ver avaliações, preços e rotas traz tranquilidade.",
+    "F": "Você escolhe pelo que sente. O lugar favorito de alguém atrai mais que o mais bem avaliado.",
+    "J": "Um plano ajuda você a relaxar. Reserve o essencial e anote a ordem.",
+    "P": "Você curte o imprevisto. Defina uma coisa por dia e deixe o resto livre.",
+    "buddy": "Com quem você vai viajar?",
+    "lead": "Escolha as quatro letras da pessoa e veja no que vocês combinam e o que acertar antes de ir.",
+    "score": "{n} de 4 letras em comum",
+    "their": "A cidade da outra pessoa",
+    "sEI": "Vocês precisam de companhia e de sossego em medidas parecidas, então é fácil combinar as noites.",
+    "dEI": "Um quer companhia, o outro quer sossego. Passem uma noite separados.",
+    "sSN": "As mesmas coisas chamam a atenção de vocês, então escolher passeios é rápido.",
+    "dSN": "Um procura comida e história; o outro, arte e novidades. Revezem na escolha do bairro.",
+    "sTF": "Vocês escolhem do mesmo jeito, então o jantar se decide sem muita conversa.",
+    "dTF": "Um olha as avaliações, o outro segue o clima. Um escolhe o almoço e o outro, o jantar.",
+    "sJP": "Vocês concordam sobre o quanto planejar.",
+    "dJP": "Um quer roteiro, o outro quer liberdade. Reservem juntos o essencial e deixem metade do dia livre.",
+    "send": "Enviar para um amigo",
+    "save": "Salvar como cartão-postal",
+    "hold": "Toque e segure a imagem para salvar.",
+    "close": "Fechar",
+    "next": "Experimente um destes",
+    "all": "Ver as 16 cidades",
+    "home": "Todos os testes do DopaBrain",
+    "letters": "Suas quatro letras"
+  },
+  "note": {
+    "title": "Uma combinação lúdica, não um diagnóstico",
+    "text": "Esta atividade independente não é uma avaliação MBTI oficial e não decide onde você deve morar. Ela transforma apenas suas oito escolhas em uma história de cidade.",
+    "rule": "Regra: duas perguntas pontuam cada eixo E/I, S/N, T/F e J/P. O lado maior forma o resultado; empates usam E, S, T e J.",
+    "resultTitle": "Mantenha o resultado em contexto",
+    "resultText": "A cidade é um rótulo criativo para suas respostas, não orientação psicológica, de mudança ou viagem."
   }
 }
