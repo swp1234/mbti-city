@@ -5,7 +5,7 @@
     "timeEstimate": "~2 min • 8 perguntas"
   },
   "a11y": {
-    "skipToContent": "Pular para o conteudo"
+    "skipToContent": "Pular para o conteúdo"
   },
   "loader": {
     "loading": "Carregando..."
@@ -22,11 +22,11 @@
   },
   "questions": {
     "q1": {
-      "text": "Voce acabou de chegar em uma cidade nova. Como explora?",
+      "text": "Você acabou de chegar em uma cidade nova. Como explora?",
       "options": {
         "0": {
           "icon": "🗣️",
-          "text": "Puxo conversa com locais e peco dicas dos melhores lugares"
+          "text": "Puxo conversa com locais e peço dicas dos melhores lugares"
         },
         "1": {
           "icon": "👫",
@@ -38,7 +38,7 @@
         },
         "3": {
           "icon": "📖",
-          "text": "Sento num cafe e absorvo a vibe da cidade devagar"
+          "text": "Sento num café e absorvo a vibe da cidade devagar"
         }
       }
     },
@@ -47,7 +47,7 @@
       "options": {
         "0": {
           "icon": "🏛️",
-          "text": "Predios historicos e mercados tradicionais"
+          "text": "Prédios históricos e mercados tradicionais"
         },
         "1": {
           "icon": "🍜",
@@ -55,24 +55,24 @@
         },
         "2": {
           "icon": "🎨",
-          "text": "Bairros artisticos com galerias e livrarias independentes"
+          "text": "Bairros artísticos com galerias e livrarias independentes"
         },
         "3": {
           "icon": "🚀",
-          "text": "Arquitetura futurista e espacos inovadores"
+          "text": "Arquitetura futurista e espaços inovadores"
         }
       }
     },
     "q3": {
-      "text": "Um local recomenda dois restaurantes. Como voce escolhe?",
+      "text": "Um local recomenda dois restaurantes. Como você escolhe?",
       "options": {
         "0": {
           "icon": "⭐",
-          "text": "O que tem melhor avaliacao e reviews confiaveis"
+          "text": "O que tem melhor avaliação e reviews confiáveis"
         },
         "1": {
           "icon": "📊",
-          "text": "Melhor custo-beneficio e servico eficiente"
+          "text": "Melhor custo-benefício e serviço eficiente"
         },
         "2": {
           "icon": "💕",
@@ -85,23 +85,23 @@
       }
     },
     "q4": {
-      "text": "Qual e seu estilo de planejar viagens?",
+      "text": "Qual é seu estilo de planejar viagens?",
       "options": {
         "0": {
           "icon": "📋",
-          "text": "Roteiro completo com horarios, tudo mapeado"
+          "text": "Roteiro completo com horários, tudo mapeado"
         },
         "1": {
           "icon": "📍",
-          "text": "Pontos principais marcados, o resto e flexivel"
+          "text": "Pontos principais marcados, o resto é flexível"
         },
         "2": {
           "icon": "🎲",
-          "text": "Direcao geral, decido na hora"
+          "text": "Direção geral, decido na hora"
         },
         "3": {
           "icon": "🌊",
-          "text": "Sem plano e o melhor plano! Vou pra onde o vento levar"
+          "text": "Sem plano é o melhor plano! Vou pra onde o vento levar"
         }
       }
     },
@@ -118,20 +118,20 @@
         },
         "2": {
           "icon": "🌙",
-          "text": "Ver o horizonte noturno sozinho/a de um terraco"
+          "text": "Ver o horizonte noturno sozinho/a de um terraço"
         },
         "3": {
           "icon": "📝",
-          "text": "Escrever meu diario de viagem tranquilamente no hotel"
+          "text": "Escrever meu diário de viagem tranquilamente no hotel"
         }
       }
     },
     "q6": {
-      "text": "Andando pela rua, o que chama sua atencao primeiro?",
+      "text": "Andando pela rua, o que chama sua atenção primeiro?",
       "options": {
         "0": {
           "icon": "🏗️",
-          "text": "O estilo arquitetonico e a estrutura dos predios"
+          "text": "O estilo arquitetônico e a estrutura dos prédios"
         },
         "1": {
           "icon": "🛍️",
@@ -148,7 +148,7 @@
       }
     },
     "q7": {
-      "text": "Voce ve um artista de rua com dificuldades. O que faz?",
+      "text": "Você vê um artista de rua com dificuldades. O que faz?",
       "options": {
         "0": {
           "icon": "🧐",
@@ -164,12 +164,12 @@
         },
         "3": {
           "icon": "👏",
-          "text": "Paro e aprecio genuinamente o esforco"
+          "text": "Paro e aprecio genuinamente o esforço"
         }
       }
     },
     "q8": {
-      "text": "Seu voo atrasou 6 horas. O que voce faz?",
+      "text": "Seu voo atrasou 6 horas. O que você faz?",
       "options": {
         "0": {
           "icon": "📅",
@@ -177,120 +177,120 @@
         },
         "1": {
           "icon": "📞",
-          "text": "Entro em contato com a companhia sobre compensacao"
+          "text": "Entro em contato com a companhia sobre compensação"
         },
         "2": {
           "icon": "🏙️",
-          "text": "Saio do aeroporto e exploro a cidade proxima"
+          "text": "Saio do aeroporto e exploro a cidade próxima"
         },
         "3": {
           "icon": "🎵",
-          "text": "Relaxo na sala VIP ouvindo musica e aproveitando a folga"
+          "text": "Relaxo na sala VIP ouvindo música e aproveitando a folga"
         }
       }
     }
   },
   "results": {
     "INTJ": {
-      "name": "Toquio (Tokyo)",
-      "tagline": "Estrategico, eficiente e futurista",
-      "description": "Como Toquio, voce parece calmo por fora mas esconde estrategias meticulosas por dentro. Com a precisao do Shinkansen e a inovacao incessante de Akihabara, voce navega situacoes complexas como o cruzamento de Shibuya com clareza absoluta. Toquio e onde sua mente estrategica se sente em casa."
+      "name": "Tóquio (Tokyo)",
+      "tagline": "Estratégico, eficiente e futurista",
+      "description": "Como Tóquio, você parece calmo por fora mas esconde estratégias meticulosas por dentro. Com a precisão do Shinkansen e a inovação incessante de Akihabara, você navega situações complexas como o cruzamento de Shibuya com clareza absoluta. Tóquio é onde sua mente estratégica se sente em casa."
     },
     "ENFP": {
       "name": "Barcelona",
-      "tagline": "Colorida, criativa e espontanea",
-      "description": "Como Barcelona, voce e tao original quanto a arquitetura de Gaudi. Transbordando a energia de La Rambla e misturando vibes de praia com charme urbano, voce carrega um caleidoscopio de paixoes por onde vai. Cada momento e uma festa — Barcelona e sua cidade."
+      "tagline": "Colorida, criativa e espontânea",
+      "description": "Como Barcelona, você é tão original quanto a arquitetura de Gaudí. Transbordando a energia de La Rambla e misturando vibes de praia com charme urbano, você carrega um caleidoscópio de paixões por onde vai. Cada momento é uma festa — Barcelona é sua cidade."
     },
     "ISTJ": {
       "name": "Londres (London)",
-      "tagline": "Tradicional, confiavel e estruturado",
-      "description": "Como Londres, voce e o Big Ben do seu mundo — preciso, confiavel e de pe atraves dos seculos. Honra a tradicao enquanto constroi conquistas solidas. Como um guarda real, mantem seu posto em silencio — sempre presente, sempre pontual."
+      "tagline": "Tradicional, confiável e estruturado",
+      "description": "Como Londres, você é o Big Ben do seu mundo — preciso, confiável e de pé através dos séculos. Honra a tradição enquanto constrói conquistas sólidas. Como um guarda real, mantém seu posto em silêncio — sempre presente, sempre pontual."
     },
     "INFP": {
       "name": "Paris",
-      "tagline": "Romantico, artistico e sonhador",
-      "description": "Como Paris, voce carrega na alma as ondas suaves do Sena. Pinta seu proprio mundo como os artistas de Montmartre e deixa uma impressao silenciosa mas inesquecivel como a Torre Eiffel ao entardecer. Sua cidade da alma cheira a livrarias antigas e inspiracao sussurrada."
+      "tagline": "Romântico, artístico e sonhador",
+      "description": "Como Paris, você carrega na alma as ondas suaves do Sena. Pinta seu próprio mundo como os artistas de Montmartre e deixa uma impressão silenciosa mas inesquecível como a Torre Eiffel ao entardecer. Sua cidade da alma cheira a livrarias antigas e inspiração sussurrada."
     },
     "ENTP": {
       "name": "Nova York (New York)",
       "tagline": "Inovador, acelerado e amante de debates",
-      "description": "Como Nova York, voce e a cidade que nunca dorme. Com a velocidade de Wall Street e a criatividade da Broadway, transforma cada desafio em oportunidade. Brilha com ideias novas como o neon da Times Square — sempre luminoso, sempre a frente."
+      "description": "Como Nova York, você é a cidade que nunca dorme. Com a velocidade de Wall Street e a criatividade da Broadway, transforma cada desafio em oportunidade. Brilha com ideias novas como o neon da Times Square — sempre luminoso, sempre à frente."
     },
     "ISFJ": {
       "name": "Copenhague (Copenhagen)",
-      "tagline": "Aconchegante, cuidadoso e comunitario",
-      "description": "Como Copenhague, voce encarna o calor do Hygge. Ilumina seus arredores como as casas coloridas de Nyhavn e cuida de todos com a suavidade de uma cidade ciclistica. Perto de voce e como estar na cidade mais feliz do mundo — calma, quente e segura."
+      "tagline": "Aconchegante, cuidadoso e comunitário",
+      "description": "Como Copenhague, você encarna o calor do Hygge. Ilumina seus arredores como as casas coloridas de Nyhavn e cuida de todos com a suavidade de uma cidade ciclística. Perto de você é como estar na cidade mais feliz do mundo — calma, quente e segura."
     },
     "ENTJ": {
       "name": "Cingapura (Singapore)",
       "tagline": "Ambicioso, organizado e poderoso",
-      "description": "Como Cingapura, voce e pequeno mas poderoso. Define metas altissimas como Marina Bay Sands e executa com a eficiencia impecavel do aeroporto Changi. Como Gardens by the Bay, funde visao com praticidade — um lider nato."
+      "description": "Como Cingapura, você é pequeno mas poderoso. Define metas altíssimas como Marina Bay Sands e executa com a eficiência impecável do aeroporto Changi. Como Gardens by the Bay, funde visão com praticidade — um líder nato."
     },
     "INFJ": {
       "name": "Quioto (Kyoto)",
       "tagline": "Espiritual, profundo e harmonioso",
-      "description": "Como Quioto, voce guarda sabedoria profunda sob uma fachada serena. Sua luz interior brilha suavemente como o reflexo dourado do Kinkaku-ji, e sua percepcao e tao profunda quanto o silencio de um jardim zen. Como o vento nos bambuzais — silencioso mas toca coracoes."
+      "description": "Como Quioto, você guarda sabedoria profunda sob uma fachada serena. Sua luz interior brilha suavemente como o reflexo dourado do Kinkaku-ji, e sua percepção é tão profunda quanto o silêncio de um jardim zen. Como o vento nos bambuzais — silencioso mas toca corações."
     },
     "ESTP": {
       "name": "Dubai",
-      "tagline": "Ousado, cheio de acao e luxuoso",
-      "description": "Como Dubai, voce transforma o impossivel em realidade. Com a ambicao destemida do Burj Khalifa e a audacia de construir uma cidade na areia, vive a vida em velocidade maxima. De paraquedismo a safari — voce e acao pura: ousado, rapido e inesquecivel."
+      "tagline": "Ousado, cheio de ação e luxuoso",
+      "description": "Como Dubai, você transforma o impossível em realidade. Com a ambição destemida do Burj Khalifa e a audácia de construir uma cidade na areia, vive a vida em velocidade máxima. De paraquedismo a safari — você é ação pura: ousado, rápido e inesquecível."
     },
     "ISFP": {
-      "name": "Florenca (Florence)",
-      "tagline": "Artistico, sensorial e belo",
-      "description": "Como Florenca, voce carrega a beleza da Renascenca na alma. Observa o mundo com a sensibilidade de uma obra-prima dos Uffizi e emociona com a quietude de um por do sol toscano. Como o David de Michelangelo, ve o mundo atraves da sua propria lente estetica perfeita."
+      "name": "Florença (Florence)",
+      "tagline": "Artístico, sensorial e belo",
+      "description": "Como Florença, você carrega a beleza da Renascença na alma. Observa o mundo com a sensibilidade de uma obra-prima dos Uffizi e emociona com a quietude de um pôr do sol toscano. Como o David de Michelangelo, vê o mundo através da sua própria lente estética perfeita."
     },
     "ESTJ": {
       "name": "Berlim (Berlin)",
-      "tagline": "Pratico, direto e lider nato",
-      "description": "Como Berlim, voce se ergue da historia e constroi algo novo. Sua presenca e tao inconfundivel quanto o Portao de Brandemburgo e suas solucoes tao praticas quanto a engenharia alema. Derruba muros e supera obstaculos — um lider forte, como Berlim."
+      "tagline": "Prático, direto e líder nato",
+      "description": "Como Berlim, você se ergue da história e constrói algo novo. Sua presença é tão inconfundível quanto o Portão de Brandemburgo e suas soluções tão práticas quanto a engenharia alemã. Derruba muros e supera obstáculos — um líder forte, como Berlim."
     },
     "INTP": {
       "name": "Reiquiavique (Reykjavik)",
-      "tagline": "Intelectual, unico e solitario",
-      "description": "Como Reiquiavique, voce e verdadeiramente unico. Seu pensamento e tao imprevisivel quanto a aurora boreal e suas ideias irrompem como geiseres. Nas paisagens silenciosas de uma ilha vulcanica, encontra as respostas que outros perdem — um pensador na solidao."
+      "tagline": "Intelectual, único e solitário",
+      "description": "Como Reiquiavique, você é verdadeiramente único. Seu pensamento é tão imprevisível quanto a aurora boreal e suas ideias irrompem como gêiseres. Nas paisagens silenciosas de uma ilha vulcânica, encontra as respostas que outros perdem — um pensador na solidão."
     },
     "ESFP": {
       "name": "Rio de Janeiro",
       "tagline": "Festeiro, vibrante e alegre",
-      "description": "Como o Rio, voce carrega a energia do Carnaval nas veias. Brilhante e quente como o sol de Copacabana, ilumina cada espaco com ritmo de samba. Como o Cristo Redentor no Corcovado, seus bracos estao abertos a todos — porque pra voce, a vida e a maior celebracao."
+      "description": "Como o Rio, você carrega a energia do Carnaval nas veias. Brilhante e quente como o sol de Copacabana, ilumina cada espaço com ritmo de samba. Como o Cristo Redentor no Corcovado, seus braços estão abertos a todos — porque pra você, a vida é a maior celebração."
     },
     "ISTP": {
       "name": "Oslo",
       "tagline": "Minimalista, independente e funcional",
-      "description": "Como Oslo, voce elimina o desnecessario e foca no que importa. Busca eficiencia pura como os fiordes pristinos da Noruega e encarna a funcionalidade perfeita do design escandinavo. Funciona perfeitamente sozinho, seguindo seu proprio caminho — autossuficiente e forte."
+      "description": "Como Oslo, você elimina o desnecessário e foca no que importa. Busca eficiência pura como os fiordes prístinos da Noruega e encarna a funcionalidade perfeita do design escandinavo. Funciona perfeitamente sozinho, seguindo seu próprio caminho — autossuficiente e forte."
     },
     "ESFJ": {
       "name": "Seul (Seoul)",
       "tagline": "Social, caloroso e moderno",
-      "description": "Como Seul, voce mistura tradicao e tendencia com estilo natural. Abraca a todos como as margens largas do Han e sempre percebe o que vem a seguir como a energia criativa de Hongdae. Com o calor de Bukchon e o brilho de Gangnam, faz cada encontro brilhar."
+      "description": "Como Seul, você mistura tradição e tendência com estilo natural. Abraça a todos como as margens largas do Han e sempre percebe o que vem a seguir como a energia criativa de Hongdae. Com o calor de Bukchon e o brilho de Gangnam, faz cada encontro brilhar."
     },
     "ENFJ": {
-      "name": "Amsterda (Amsterdam)",
+      "name": "Amsterdã (Amsterdam)",
       "tagline": "Inclusivo, progressista e apaixonado",
-      "description": "Como Amsterda, voce celebra a diversidade em todas as formas. Conecta tudo como os canais da cidade e torna o mundo mais bonito como um festival de tulipas. Com a empatia profunda da Casa de Anne Frank, guia outros a serem verdadeiros — caloroso, apaixonado e inspirador."
+      "description": "Como Amsterdã, você celebra a diversidade em todas as formas. Conecta tudo como os canais da cidade e torna o mundo mais bonito como um festival de tulipas. Com a empatia profunda da Casa de Anne Frank, guia outros a serem verdadeiros — caloroso, apaixonado e inspirador."
     }
   },
   "traits": {
-    "strategic": "Estrategico",
+    "strategic": "Estratégico",
     "efficient": "Eficiente",
     "futuristic": "Futurista",
     "colorful": "Colorido",
     "creative": "Criativo",
-    "spontaneous": "Espontaneo",
+    "spontaneous": "Espontâneo",
     "traditional": "Tradicional",
-    "reliable": "Confiavel",
+    "reliable": "Confiável",
     "structured": "Estruturado",
-    "romantic": "Romantico",
-    "artistic": "Artistico",
+    "romantic": "Romântico",
+    "artistic": "Artístico",
     "dreamy": "Sonhador",
     "innovative": "Inovador",
     "fastPaced": "Acelerado",
     "debateLover": "Debatedor",
     "cozy": "Aconchegante",
     "caring": "Cuidadoso",
-    "community": "Comunitario",
+    "community": "Comunitário",
     "ambitious": "Ambicioso",
     "organized": "Organizado",
     "powerful": "Poderoso",
@@ -298,16 +298,16 @@
     "deep": "Profundo",
     "harmonious": "Harmonioso",
     "bold": "Ousado",
-    "action": "Acao",
+    "action": "Ação",
     "luxury": "Luxo",
     "sensory": "Sensorial",
     "beautiful": "Belo",
-    "practical": "Pratico",
+    "practical": "Prático",
     "direct": "Direto",
-    "leader": "Lider",
+    "leader": "Líder",
     "intellectual": "Intelectual",
-    "unique": "Unico",
-    "solitary": "Solitario",
+    "unique": "Único",
+    "solitary": "Solitário",
     "party": "Festa",
     "vibrant": "Vibrante",
     "joyful": "Alegre",
@@ -325,7 +325,7 @@
     "title": "Compartilhe seus resultados",
     "copyLink": "Copiar link",
     "copied": "Copiado!",
-    "text": "Minha cidade MBTI e {city} ({mbti})!",
+    "text": "Minha cidade MBTI é {city} ({mbti})!",
     "cta": "Descubra a sua!"
   },
   "result": {
